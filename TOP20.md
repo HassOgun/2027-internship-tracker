@@ -29,4 +29,4 @@ Ranked by MIS role relevance, posting freshness, and location (Greater Houston, 
 | 19 | Myhrabc | Intern,Technical Business Analyst / Product Owner | Business Analysis | Carrollton, TX | Other Texas | 2026-09-26 | [Apply](https://myhrabc.wd5.myworkdayjobs.com/Global/job/Carrollton-TX/Intern-Technical-Business-Analyst---Product-Owner_R2613660) |
 | 20 | Jack Henry | Enterprise Pricing & Data Analytics Intern | Data / BI | Allen, TX, Birmingham, AL, Monett, MO, Lenexa, KS, Springfield, MO, Overland Park, KS | Other Texas | 2026-11-25 | [Apply](https://jackhenry.avature.net/careers/JobDetail/17682) |
 
-*Generated 2026-11-28 20:47 UTC.*
+*Generated 2026-11-28 22:38 UTC.*

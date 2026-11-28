@@ -4,6 +4,7 @@
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [Pinterest](https://go.vansh.nyc/1M4) | Software Engineer Intern | United States | Summer | 2026-11-28 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Pinterest](https://weworkremotely.com/remote-jobs/pinterest-software-engineer-intern-2027-usa) | Software Engineer Intern 2027 (USA) |  |  | 2026-11-28 | 0 | dreamwork-2027 |
 | [Citi](https://go.vansh.nyc/1LL) | Markets Analyst Intern, Quantitative Analysis | New York, NY | Summer | 2026-11-28 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Amazon](https://go.vansh.nyc/1M0) | Associate Delivery Consultant Intern, AIML, AWS Professional Services | Toronto, Canada | Summer | 2026-11-28 | 0 | vanshb03-2026, vanshb03-2027 |
@@ -1963,7 +1964,6 @@
 | [Applied Materials](https://amat.wd1.myworkdayjobs.com/external/job/AustinTX/Summer-2027-Data-Scientist-Intern--Bachelor-s--Austin--TX-_R2627409) | Summer 2027 Data Scientist Intern -Bachelor's (Austin, TX) | Austin,TX |  | 2026-10-28 | 31 | dreamwork-2027 |
 | [GardaWorld](https://go.vansh.nyc/Zc) | Software Engineer Intern, C# | Wayzata, MN | Summer | 2026-10-28 | 31 | vanshb03-2026, vanshb03-2027 |
 | [Gardacp](https://job-boards.greenhouse.io/gardacp/jobs/6238021004) | Software Engineer Intern (C#) | Wayzata, Minnesota, United States |  | 2026-10-28 | 31 | dreamwork-2027 |
-| [ASML](https://go.vansh.nyc/Y2) | Software Development Engineer in Test Intern | San Diego, CA | Summer | 2026-10-28 | 31 | vanshb03-2026, vanshb03-2027 |
 | [SeatGeek](https://go.vansh.nyc/1p0) | Software Engineer Intern | New York, NY | Summer | 2026-10-28 | 31 | vanshb03-2026, vanshb03-2027 |
 | [RTX (Raytheon)](https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-MA-CAMBRIDGE-BBN01--10--50-Moulton-St--MOULTON-B2/Hardware-Electrical-Engineering-Co-Op--Spring-2027-_01883598) | Hardware Electrical Engineering Co-Op (Spring 2027) | US-MA-CAMBRIDGE-BBN01 ~ 10 & 50 Moulton St ~ MOULTON B2 |  | 2026-10-28 | 31 | dreamwork-2027 |
 | [Beli](https://go.vansh.nyc/11U) | Data Science Intern | New York, NY | Summer | 2026-10-28 | 31 | vanshb03-2026, vanshb03-2027 |
