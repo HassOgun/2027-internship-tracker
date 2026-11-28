@@ -1,10 +1,12 @@
-# Other (3830)
+# Other (3831)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
 | [Citi](https://go.vansh.nyc/1LL) | Markets Analyst Intern, Quantitative Analysis | New York, NY | Summer | 2026-11-28 | 0 | vanshb03-2026, vanshb03-2027 |
+| [Amazon](https://go.vansh.nyc/1M0) | Associate Delivery Consultant Intern, AIML, AWS Professional Services | Toronto, Canada | Summer | 2026-11-28 | 0 | vanshb03-2026, vanshb03-2027 |
+| [Amazon](https://go.vansh.nyc/1M1) | Associate Delivery Consultant Intern, AIML, AWS Professional Services | Montreal, Canada | Summer | 2026-11-28 | 0 | vanshb03-2026, vanshb03-2027 |
 | [CARFAX Canada](https://go.vansh.nyc/1Ly) | Developer Co-op | London, Canada | Winter | 2026-11-27 | 1 | vanshb03-2026, vanshb03-2027 |
 | [The Home Depot](https://go.vansh.nyc/1Lv) | Full Stack Software Developer Intern | Canada | Winter | 2026-11-27 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Ciena](https://go.vansh.nyc/1LK) | Automation Engineer Intern, Global Technical Support | Ottawa, Canada | Winter | 2026-11-27 | 1 | vanshb03-2026, vanshb03-2027 |
@@ -1141,7 +1143,6 @@
 | [Rubrik](https://www.rubrik.com/company/careers/departments/job.8346967?gh_jid=8346967) | Product Management Intern (MSP), Summer 2027 | Palo Alto, CA |  | 2026-11-11 | 17 | dreamwork-2027 |
 | [EP Wealth Advisors](https://go.vansh.nyc/1F5) | Cybersecurity Intern | Torrance, CA | Summer | 2026-11-11 | 17 | vanshb03-2026, vanshb03-2027 |
 | [EP Wealth Advisors](https://go.vansh.nyc/1F4) | Data AI Engineering Intern | Torrance, CA, Austin, TX | Summer | 2026-11-11 | 17 | vanshb03-2026, vanshb03-2027 |
-| [StepStone Group](https://go.vansh.nyc/1vT) | AI Quant Analyst Intern | La Jolla, CA, San Diego, CA | Summer | 2026-11-11 | 17 | vanshb03-2026, vanshb03-2027 |
 | [Riot Games](https://www.riotgames.com/en/work-with-us/job/8356525?gh_jid=8356525) | Technical Game Design Intern - Summer 2027 | Los Angeles, USA |  | 2026-11-11 | 17 | dreamwork-2027 |
 | [Riot Games](https://www.riotgames.com/en/work-with-us/job/8356372?gh_jid=8356372) | Insights Analyst Intern, League of Legends - Summer 2027 | Los Angeles, USA |  | 2026-11-11 | 17 | dreamwork-2027 |
 | [Scout](https://ehzq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/115637) | Cybersecurity and Privacy Intern - Summer 2027 | New York, NY, United States |  | 2026-11-11 | 17 | dreamwork-2027 |
