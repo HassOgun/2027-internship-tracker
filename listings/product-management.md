@@ -1,4 +1,4 @@
-# Product Management (343)
+# Product Management (342)
 
 [← back to index](../README.md)
 
@@ -32,7 +32,6 @@
 | [First Resonance](https://jobs.ashbyhq.com/first-resonance/56d901c8-ad63-4206-b5cb-b5691585b741/application?embed=true) | Product Management Intern | El Segundo, CA | Summer 2027 | 2026-11-23 | 6 | simplify-2026 |
 | [First Resonance](https://jobs.ashbyhq.com/first-resonance/56d901c8-ad63-4206-b5cb-b5691585b741) | Product Management Intern (Summer 2027) | Los Angeles, CA | Summer 2027 | 2026-11-23 | 6 | applyguy-2027 |
 | [Illumio](https://jobs.ashbyhq.com/illumio/96759634-4161-4931-9cf3-5933035be101) | Product Management Intern, Solution Economics | Sunnyvale, CA | Not specified | 2026-11-23 | 6 | applyguy-2027 |
-| [zebra](https://zebra.wd501.myworkdayjobs.com/zebra_careers/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----Product-Management_JR103660) | 2027 Summer Internship (US) - Product Management | Lincolnshire, IL | Summer 2027 | 2026-11-23 | 6 | applyguy-2027 |
 | [First Merchants Bank](https://recruiting.ultipro.com/FIR1024FRME/JobBoard/d8ba2a8e-910f-42cf-9614-28c6f0ccdee4/OpportunityDetail?opportunityId=affbbaee-6ee2-45f7-a52b-7accf4458029) | Treasury Management Product Intern | Columbus, OH | Summer 2027 | 2026-11-20 | 9 | simplify-2026 |
 | [VanEck](https://vaneck.rec.pro.ukg.net/VAN1502VEAC/JobBoard/9158c56d-61c9-447f-98b1-4ba0b04ca31d/OpportunityDetail?opportunityId=185d986f-8f9f-40ac-bf05-a26e3aa02f9e) | ETF Product Intern | NYC | Summer 2026 | 2026-11-20 | 9 | simplify-2026 |
 | [Method](https://job-boards.greenhouse.io/method/jobs/8207585003) | Product Management Intern | Remote in USA, Santa Clara, CA, Charlotte, NC, NYC, Remote in Canada | Summer 2027 | 2026-11-20 | 9 | simplify-2026 |

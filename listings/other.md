@@ -1,4 +1,4 @@
-# Other (3763)
+# Other (3761)
 
 [← back to index](../README.md)
 
@@ -231,8 +231,6 @@
 | [Capital Blue Cross](https://go.vansh.nyc/1Kv) | Data Engineering Intern | Harrisburg, PA | Summer | 2026-11-25 | 4 | vanshb03-2026, vanshb03-2027 |
 | [Capital Blue Cross](https://careers-capbluecross.icims.com/jobs/5301/job?in_iframe=1) | Intern-Data Engineering | Harrisburg, Pennsylvania, United States |  | 2026-11-25 | 4 | dreamwork-2027 |
 | [RTX](https://go.vansh.nyc/1KS) | Software Engineering Intern | Ft Wayne, IN | Summer | 2026-11-25 | 4 | vanshb03-2026, vanshb03-2027 |
-| [Northrop Grumman](https://go.vansh.nyc/1KT) | Cybersecurity Intern | Linthicum, MD | Summer | 2026-11-25 | 4 | vanshb03-2026, vanshb03-2027 |
-| [RTX](https://go.vansh.nyc/1KX) | FPGA Electrical Engineer Intern | El Segundo, CA | Summer | 2026-11-25 | 4 | vanshb03-2026, vanshb03-2027 |
 | [Plymouth Harbor on Sarasota Bay](https://jobs.dayforcehcm.com/plymouthharbor/candidateportal/jobs/4797) | IT Services - Developer Support Intern | 700 John Ringling Blvd, Sarasota, FL 34236, USA |  | 2026-11-25 | 4 | dreamwork-2027 |
 | [AXIS Corporation](https://axiscapital.wd1.myworkdayjobs.com/confidentialaxiscareers/job/university-of-illinois/intern---axis-research-center_req06865) | Intern - AXIS Research Center | University of Illinois |  | 2026-11-25 | 4 | dreamwork-2027 |
 | [U.S. Chamber of Commerce](https://jobs.dayforcehcm.com/uschamber/candidateportal/jobs/4982) | Information Technology Internship– Summer 2027 | Headquarters, 1615 H Street, NW, Washington, District Of Columbia, United States of America |  | 2026-11-25 | 4 | dreamwork-2027 |
