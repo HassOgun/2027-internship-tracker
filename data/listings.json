@@ -1,5 +1,63 @@
 [
   {
+    "company_name": "Highgate",
+    "title": "Data Services Intern",
+    "url": "https://go.vansh.nyc/1m0",
+    "locations": [
+      "Irving, TX"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1794009600,
+    "date_updated": 1795914977,
+    "active": false,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "General Dynamics Mission Systems",
+    "title": "Electrical Design Engineer-Hardware Intern",
+    "url": "https://careers-gdms.icims.com/jobs/82923/job?mobile=true&needsRedirect=false",
+    "locations": [
+      "Pittsfield, MA"
+    ],
+    "terms": [
+      "N/A"
+    ],
+    "category": "Hardware",
+    "date_posted": 1795824000,
+    "date_updated": 1795908995,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Water for Good",
+    "title": "Impact Assessment and Reporting Intern",
+    "url": "https://waterforgood.bamboohr.com/careers/175/",
+    "locations": [
+      "Bentonville, AR"
+    ],
+    "terms": [
+      "Spring 2026"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1795907620,
+    "date_updated": 1795907702,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
     "company_name": "ASML",
     "title": "Software Development Engineer in Test Intern",
     "url": "https://go.vansh.nyc/Y2",
@@ -10351,7 +10409,7 @@
     "category": "Software",
     "date_posted": 1795649040,
     "date_updated": 1795649047,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -73868,26 +73926,6 @@
     ]
   },
   {
-    "company_name": "Highgate",
-    "title": "Data Services Intern",
-    "url": "https://go.vansh.nyc/1m0",
-    "locations": [
-      "Irving, TX"
-    ],
-    "terms": [
-      "Summer"
-    ],
-    "category": "Other",
-    "date_posted": 1794009600,
-    "date_updated": 1794056734,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
     "company_name": "Anthropic",
     "title": "Research Resident",
     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5439169008",
@@ -105231,6 +105269,25 @@
     ]
   },
   {
+    "company_name": "Snowflake",
+    "title": "Product Management Intern",
+    "url": "https://jobs.ashbyhq.com/snowflake/322b82f6-4b18-4f86-ae34-007f55c4bdbf/application?embed=true",
+    "locations": [
+      "Menlo Park, CA"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Product",
+    "date_posted": 1793318400,
+    "date_updated": 1793399043,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
     "company_name": "Nokia",
     "title": "Silicon Photonics Packaging Engineer Co-op",
     "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/40848",
@@ -107684,25 +107741,6 @@
     ]
   },
   {
-    "company_name": "Cmu",
-    "title": "Full-Stack Software Development Intern",
-    "url": "https://cmu.wd115.myworkdayjobs.com/CMU/job/Pittsburgh-PA/Full-Stack-Software-Development-Intern_2025287-1",
-    "locations": [
-      "Pittsburgh, PA"
-    ],
-    "terms": [
-      "Not specified"
-    ],
-    "category": "Software Engineering",
-    "date_posted": 1793318400,
-    "date_updated": 1793318400,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "applyguy-2027"
-    ]
-  },
-  {
     "company_name": "Elucid",
     "title": "Software Engineering Intern: Spring 2027",
     "url": "https://elucid.applytojob.com/apply/6VSEqF73l9",
@@ -107741,25 +107779,6 @@
     ]
   },
   {
-    "company_name": "HP",
-    "title": "Product Management Intern",
-    "url": "https://hp.wd5.myworkdayjobs.com/externalcareersite/job/Spring-Texas-United-States-of-America/Product-Management-Intern_UNI4358-1",
-    "locations": [
-      "Spring, TX"
-    ],
-    "terms": [
-      "Not specified"
-    ],
-    "category": "Product",
-    "date_posted": 1793318400,
-    "date_updated": 1793318400,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "applyguy-2027"
-    ]
-  },
-  {
     "company_name": "Nintendo",
     "title": "Intern - Software Engineer, Performance Tools (NTD)",
     "url": "https://careers.nintendo.com/?gh_jid=4473568009",
@@ -107768,25 +107787,6 @@
     ],
     "terms": [
       "Not specified"
-    ],
-    "category": "Software Engineering",
-    "date_posted": 1793318400,
-    "date_updated": 1793318400,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "applyguy-2027"
-    ]
-  },
-  {
-    "company_name": "NVIDIA",
-    "title": "Compiler Software Engineering Intern - Summer 2027",
-    "url": "https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-WA-Redmond/Compiler-Software-Engineering-Intern---Summer-2027_JR2028607",
-    "locations": [
-      "Redmond, WA"
-    ],
-    "terms": [
-      "Summer 2027"
     ],
     "category": "Software Engineering",
     "date_posted": 1793318400,
@@ -107836,44 +107836,6 @@
     ]
   },
   {
-    "company_name": "Signify",
-    "title": "Product Management Intern, Cooper Lighting Solutions - Spring 2027",
-    "url": "https://lighting.wd3.myworkdayjobs.com/jobs-and-careers/job/Aurora/Product-Management-Intern--Cooper-Lighting-Solutions---Spring-2027_366897",
-    "locations": [
-      "Aurora, CO"
-    ],
-    "terms": [
-      "Spring 2027"
-    ],
-    "category": "Product",
-    "date_posted": 1793318400,
-    "date_updated": 1793318400,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "applyguy-2027"
-    ]
-  },
-  {
-    "company_name": "Snowflake",
-    "title": "Product Management Intern (Summer 2027)",
-    "url": "https://jobs.ashbyhq.com/snowflake/322b82f6-4b18-4f86-ae34-007f55c4bdbf",
-    "locations": [
-      "Menlo Park, CA"
-    ],
-    "terms": [
-      "Summer 2027"
-    ],
-    "category": "Product",
-    "date_posted": 1793318400,
-    "date_updated": 1793318400,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "applyguy-2027"
-    ]
-  },
-  {
     "company_name": "Stripe",
     "title": "PhD Machine Learning Engineer, Intern",
     "url": "https://stripe.com/jobs/search?gh_jid=8328662",
@@ -107903,25 +107865,6 @@
       "Not specified"
     ],
     "category": "Software Engineering",
-    "date_posted": 1793318400,
-    "date_updated": 1793318400,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "applyguy-2027"
-    ]
-  },
-  {
-    "company_name": "Teamworks",
-    "title": "Product Management MBA Intern",
-    "url": "https://jobs.ashbyhq.com/teamworks/13cc2066-5dfe-45ec-8064-3d7a20d9fc06",
-    "locations": [
-      "Remote, U.S."
-    ],
-    "terms": [
-      "Not specified"
-    ],
-    "category": "Product",
     "date_posted": 1793318400,
     "date_updated": 1793318400,
     "active": true,
@@ -202763,7 +202706,7 @@
     "category": "Software",
     "date_posted": 1790029561,
     "date_updated": 1790040061,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -338811,6 +338754,25 @@
     ]
   },
   {
+    "company_name": "GE Healthcare",
+    "title": "Field Engineer Apprentice",
+    "url": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Remote/Field-Engineer-Apprentice--San-Antonio--TX-_R4042305-1",
+    "locations": [
+      "San Antonio, TX"
+    ],
+    "terms": [
+      "Summer 2026"
+    ],
+    "category": "Hardware",
+    "date_posted": 1781215609,
+    "date_updated": 1781216719,
+    "active": false,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
     "company_name": "Xsolla",
     "title": "Engineering Intern - Student Application - Engineering",
     "url": "https://jobs.lever.co/xsolla/e4d9543a-af24-4caa-97ab-78cff02e3037/apply",
@@ -402532,25 +402494,6 @@
     ]
   },
   {
-    "company_name": "GE Healthcare",
-    "title": "Field Engineer Apprentice",
-    "url": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Remote/Biomedical-Technician-Apprentice--San-Antonio--TX-_R4035111-1",
-    "locations": [
-      "San Antonio, TX"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Hardware",
-    "date_posted": 1775178460,
-    "date_updated": 1775212226,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
     "company_name": "Zscaler",
     "title": "Marketing Analytics Intern",
     "url": "https://job-boards.greenhouse.io/zscaler/jobs/5098819007",
@@ -402563,215 +402506,6 @@
     "category": "AI/ML/Data",
     "date_posted": 1775197049,
     "date_updated": 1775197441,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "TikTok",
-    "title": "Machine Learning Engineer - Global E-Commerce Content Recommendation",
-    "url": "https://lifeattiktok.com/search/7623531261580036405",
-    "locations": [
-      "San Jose, CA"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "AI/ML/Data",
-    "date_posted": 1775178845,
-    "date_updated": 1775179828,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Amazon",
-    "title": "Intern Economics - Return and Recommerce Economics Intelligence",
-    "url": "https://amazon.jobs/en/jobs/10382886/intern-economics-return-and-recommerce-economics-intelligence",
-    "locations": [
-      "Bellevue, WA"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "AI/ML/Data",
-    "date_posted": 1775178664,
-    "date_updated": 1775179767,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Microsoft",
-    "title": "Research Intern - AI Frontiers - Reasoning & Agentic Models",
-    "url": "https://apply.careers.microsoft.com/careers/job/1970393556856340",
-    "locations": [
-      "Redmond, WA"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "AI/ML/Data",
-    "date_posted": 1775178805,
-    "date_updated": 1775179758,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Microchip Technology",
-    "title": "Intern Engineering",
-    "url": "https://wd5.myworkdaysite.com/recruiting/microchiphr/External/job/AZ---Chandler/Intern---Engineering_R1024-26",
-    "locations": [
-      "Chandler, AZ"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Hardware",
-    "date_posted": 1775178479,
-    "date_updated": 1775179697,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Tencent",
-    "title": "Data Analyst Intern",
-    "url": "https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-California-Palo-Alto/Data-Analyst-Intern_R107236",
-    "locations": [
-      "Palo Alto, CA"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "AI/ML/Data",
-    "date_posted": 1775178476,
-    "date_updated": 1775179518,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Physical Intelligence",
-    "title": "Research Scientist",
-    "url": "https://jobs.ashbyhq.com/physicalintelligence/f83ba447-2261-4832-95db-a2f88454e0ba/application",
-    "locations": [
-      "SF"
-    ],
-    "terms": [
-      "N/A"
-    ],
-    "category": "AI/ML/Data",
-    "date_posted": 1775178565,
-    "date_updated": 1775179261,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Ripple",
-    "title": "Data Analyst Intern",
-    "url": "https://ripple.com/careers/all-jobs/job/7733773?gh_jid=7733773",
-    "locations": [
-      "Chicago, IL"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "AI/ML/Data",
-    "date_posted": 1775178196,
-    "date_updated": 1775179261,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "TikTok",
-    "title": "Machine Learning Scientist Intern - Global E-Commerce Content Recommendation",
-    "url": "https://lifeattiktok.com/search/7623531249253255429",
-    "locations": [
-      "San Jose, CA"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "AI/ML/Data",
-    "date_posted": 1775178846,
-    "date_updated": 1775179261,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "The Walt Disney Company",
-    "title": "Ad Sales Advanced Analytics Intern",
-    "url": "https://disney.wd5.myworkdayjobs.com/disneycareerdc/job/New-York-NY-USA/Ad-Sales-Advanced-Analytics-Intern--Summer-2026_10147382",
-    "locations": [
-      "NYC"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "AI/ML/Data",
-    "date_posted": 1775178567,
-    "date_updated": 1775179261,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Marathon Fusion",
-    "title": "Experiment Controls Intern",
-    "url": "https://jobs.ashbyhq.com/Marathon%20Fusion/de0af95b-5e42-431d-856e-89803e9ed03f/application",
-    "locations": [
-      "SF"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Hardware",
-    "date_posted": 1775178574,
-    "date_updated": 1775179261,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Snowflake",
-    "title": "Product Management Intern",
-    "url": "https://jobs.ashbyhq.com/snowflake/c300639a-a6cc-4d72-8185-82fe23119e87/application",
-    "locations": [
-      "Menlo Park, CA"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Product",
-    "date_posted": 1775178554,
-    "date_updated": 1775179261,
     "active": false,
     "is_visible": true,
     "_sources": [
