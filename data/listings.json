@@ -1,5 +1,47 @@
 [
   {
+    "company_name": "EQT Corporation",
+    "title": "AI Intern",
+    "url": "https://go.vansh.nyc/VF",
+    "locations": [
+      "Remote",
+      "United States"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1793110276,
+    "date_updated": 1795972354,
+    "active": false,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Wyvern",
+    "title": "Data Science Intern",
+    "url": "https://go.vansh.nyc/1M8",
+    "locations": [
+      "Remote",
+      "Canada"
+    ],
+    "terms": [
+      "Winter"
+    ],
+    "category": "Other",
+    "date_posted": 1795713816,
+    "date_updated": 1795972146,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
     "company_name": "Northrop Grumman",
     "title": "Cybersecurity Intern",
     "url": "https://go.vansh.nyc/1KT",
@@ -85639,7 +85681,7 @@
   {
     "company_name": "TuxCare",
     "title": "C Developer Intern (remote work)",
-    "url": "https://apply.workable.com/tuxcare/j/FCF006CCA3/",
+    "url": "https://apply.workable.com/j/FCF006CCA3",
     "locations": [
       "Remote, U.S."
     ],
@@ -107800,25 +107842,6 @@
     ]
   },
   {
-    "company_name": "OTTO Engineering",
-    "title": "Embedded Software Intern - Communications - Summer 2027",
-    "url": "https://otto-engineering-inc.breezy.hr/p/c0fdaec6842c-embedded-software-intern-communications-summer-2027",
-    "locations": [
-      "Carpentersville, IL"
-    ],
-    "terms": [
-      "Summer 2027"
-    ],
-    "category": "Software Engineering",
-    "date_posted": 1793318400,
-    "date_updated": 1793318400,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "applyguy-2027"
-    ]
-  },
-  {
     "company_name": "Residex Software",
     "title": "Product Management Intern",
     "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4630054",
@@ -107829,44 +107852,6 @@
       "Not specified"
     ],
     "category": "Product",
-    "date_posted": 1793318400,
-    "date_updated": 1793318400,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "applyguy-2027"
-    ]
-  },
-  {
-    "company_name": "Stripe",
-    "title": "PhD Machine Learning Engineer, Intern",
-    "url": "https://stripe.com/jobs/search?gh_jid=8328662",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "terms": [
-      "Not specified"
-    ],
-    "category": "Software Engineering",
-    "date_posted": 1793318400,
-    "date_updated": 1793318400,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "applyguy-2027"
-    ]
-  },
-  {
-    "company_name": "Stripe",
-    "title": "Master's Machine Learning Engineer, Intern",
-    "url": "https://stripe.com/jobs/search?gh_jid=8333074",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "terms": [
-      "Not specified"
-    ],
-    "category": "Software Engineering",
     "date_posted": 1793318400,
     "date_updated": 1793318400,
     "active": true,
@@ -120517,27 +120502,6 @@
     "is_visible": true,
     "_sources": [
       "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "EQT Corporation",
-    "title": "AI Intern",
-    "url": "https://go.vansh.nyc/VF",
-    "locations": [
-      "Remote",
-      "United States"
-    ],
-    "terms": [
-      "Summer"
-    ],
-    "category": "Other",
-    "date_posted": 1793110276,
-    "date_updated": 1793111762,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
     ]
   },
   {
@@ -202708,7 +202672,7 @@
     "category": "Software",
     "date_posted": 1790029561,
     "date_updated": 1790040061,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"

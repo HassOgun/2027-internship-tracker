@@ -29,4 +29,4 @@ Ranked by MIS role relevance, posting freshness, and location (Greater Houston, 
 | 19 | Citi | Technology Analyst Intern, Application Development | IT / Information Systems | Irving, TX | Other Texas | 2026-10-23 | [Apply](https://go.vansh.nyc/hr) |
 | 20 | Pimco | 2027 Summer Intern - Technology Analyst, Software Engineering | IT / Information Systems | Austin, TX USA | Other Texas | 2026-08-19 | [Apply](https://pimco.wd1.myworkdayjobs.com/pimco-careers/job/Austin-TX-USA/XMLNAME-2027-Summer-Intern---Technology-Analyst--Software-Engineering_R106745) |
 
-*Generated 2026-11-29 14:36 UTC.*
+*Generated 2026-11-29 17:20 UTC.*

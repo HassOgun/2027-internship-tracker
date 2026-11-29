@@ -28,6 +28,7 @@
 | [AECOM](https://jobs.smartrecruiters.com/aecom2/744000163758379) | Graphic Design Intern | Chicago, IL |  | 2026-11-26 | 3 | dreamwork-2027 |
 | [Meyocks](https://meyocks.bamboohr.com/careers/75) | Graphic Design Intern | West Des Moines, Iowa, 50266, United States |  | 2026-11-26 | 3 | dreamwork-2027 |
 | [Signet Jewelers](https://signetjewelers.wd1.myworkdayjobs.com/signetcorporatecareers/job/support-center---akron-oh/information-security-compliance-intern--akron-hybrid--_req_84701) | Information Security Compliance Intern (Akron/Hybrid ) | Support Center - Akron, OH |  | 2026-11-26 | 3 | dreamwork-2027 |
+| [Wyvern](https://go.vansh.nyc/1M8) | Data Science Intern | Remote, Canada | Winter | 2026-11-26 | 3 | vanshb03-2026, vanshb03-2027 |
 | [Lucid Motors](https://lucidmotors.com/careers/search/5306676007?gh_jid=5306676007) | Instructional Designer Intern | Amsterdam, NH |  | 2026-11-26 | 3 | dreamwork-2027 |
 | [Johnson, Mirmiran & Thompson](https://jobs.silkroad.com/jmt/jmtcareers/jobs/16155) | Architecture Design Intern (Winter 2027) | 213 South Jefferson, Suite 1011, Roanoke, VA |  | 2026-11-26 | 3 | dreamwork-2027 |
 | [Harry N Abrams](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=8e27a2d8-9a25-4600-a40b-77eec5e6daaa&jobId=609396) | Brand Marketing Design Intern | New York, NY, US |  | 2026-11-26 | 3 | dreamwork-2027 |
@@ -2039,7 +2040,6 @@
 | [Bracco](https://go.vansh.nyc/VO) | Product Security Engineering Intern | Eden Prairie, MN | Summer | 2026-10-27 | 33 | vanshb03-2026, vanshb03-2027 |
 | [Sephora](https://go.vansh.nyc/11N) | AI Platform Infrastructure Intern, Technology | United States | Summer | 2026-10-27 | 33 | vanshb03-2026, vanshb03-2027 |
 | [Strada Education Foundation](https://jobs.lever.co/stradaeducation/d8109e92-5156-48e2-879f-c9ea299e971b) | Strada Education Foundation Internship: Clear Outcomes and Data Science Intern | Washington, DC |  | 2026-10-27 | 33 | dreamwork-2027 |
-| [EQT Corporation](https://go.vansh.nyc/VF) | AI Intern | Remote, United States | Summer | 2026-10-27 | 33 | vanshb03-2026, vanshb03-2027 |
 | [Eqtcorporation](https://job-boards.greenhouse.io/eqtcorporation/jobs/5462562008) | AI Intern | Remote |  | 2026-10-27 | 33 | dreamwork-2027 |
 | [| BXP](https://edxn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_5001/job/26173) | Cyber Security Co-Op | Boston, MA, United States |  | 2026-10-27 | 33 | dreamwork-2027 |
 | [Ericsson](https://go.vansh.nyc/Vu) | Cybersecurity Analyst Intern | Plano, TX | Summer | 2026-10-27 | 33 | vanshb03-2026, vanshb03-2027 |
