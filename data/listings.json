@@ -1,5 +1,45 @@
 [
   {
+    "company_name": "Cisco",
+    "title": "Software Engineer Full Stack / Backend I Co-op",
+    "url": "https://go.vansh.nyc/gP",
+    "locations": [
+      "San Jose, CA",
+      "Carlsbad, CA"
+    ],
+    "terms": [
+      "Winter"
+    ],
+    "category": "Other",
+    "date_posted": 1792771505,
+    "date_updated": 1796001173,
+    "active": false,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Meta",
+    "title": "Research Scientist Intern - PyTorch On-Device - PhD",
+    "url": "https://www.metacareers.com/jobs/1446699654285629",
+    "locations": [
+      "Menlo Park, CA"
+    ],
+    "terms": [
+      "N/A"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1795996014,
+    "date_updated": 1795996099,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
     "company_name": "PricewaterhouseCoopers (PwC)",
     "title": "Software Engineering Intern, Tax Innovation Delivery Experience (TIDE)",
     "url": "https://go.vansh.nyc/1L7",
@@ -14859,6 +14899,25 @@
     ]
   },
   {
+    "company_name": "Whitecap",
+    "title": "Corporate Intern - Product Strategy/Category Management",
+    "url": "https://whitecap.wd1.myworkdayjobs.com/careers/job/Atlanta_30360/Corporate-Intern---Product-Strategy-Category-Management_WCJR-036680",
+    "locations": [
+      "Atlanta_30360"
+    ],
+    "terms": [
+      "Not specified"
+    ],
+    "category": "Product",
+    "date_posted": 1795564800,
+    "date_updated": 1795564800,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "applyguy-2027"
+    ]
+  },
+  {
     "company_name": "Xona Space Systems",
     "title": "Software Engineering (Engineering Productivity) Intern",
     "url": "https://jobs.ashbyhq.com/xona-space/d3549244-52e2-4894-87f9-99fc8cbe26ab",
@@ -19607,6 +19666,25 @@
     ]
   },
   {
+    "company_name": "E 3 Federalsolutions",
+    "title": "Software Engineer Intern",
+    "url": "https://careers-qinetiqus.icims.com/jobs/12880/software-engineer-intern/job",
+    "locations": [
+      "Virginia"
+    ],
+    "terms": [
+      "Not specified"
+    ],
+    "category": "Software Engineering",
+    "date_posted": 1795478400,
+    "date_updated": 1795478400,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "applyguy-2027"
+    ]
+  },
+  {
     "company_name": "Fanatics Collectibles",
     "title": "Summer 2027 Internship - Product Management Intern, Card Tech",
     "url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4519886009",
@@ -19669,6 +19747,25 @@
     "url": "https://job-boards.greenhouse.io/patientpointinviteonly/jobs/4755910005",
     "locations": [
       "Cincinnati, OH"
+    ],
+    "terms": [
+      "Not specified"
+    ],
+    "category": "Software Engineering",
+    "date_posted": 1795478400,
+    "date_updated": 1795478400,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "applyguy-2027"
+    ]
+  },
+  {
+    "company_name": "QinetiQ US",
+    "title": "Software Engineer Intern",
+    "url": "https://careers-qinetiqus.icims.com/jobs/12880/software-engineer-intern/job",
+    "locations": [
+      "Virginia"
     ],
     "terms": [
       "Not specified"
@@ -23149,6 +23246,25 @@
     ]
   },
   {
+    "company_name": "CACI",
+    "title": "Software Development Intern - Summer 2027",
+    "url": "https://caci.wd1.myworkdayjobs.com/external/job/Remote-Any-State/Software-Development-Intern---Summer-2027_335425",
+    "locations": [
+      "Remote, U.S."
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Software Engineering",
+    "date_posted": 1795392000,
+    "date_updated": 1795392000,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "applyguy-2027"
+    ]
+  },
+  {
     "company_name": "Cadence",
     "title": "Software Engineering Intern - Circuit Simulation",
     "url": "https://cadence.wd1.myworkdayjobs.com/univ_careers/job/AUSTIN/Software-Engineering-Intern---Circuit-Simulation_R57251",
@@ -23301,6 +23417,25 @@
     ]
   },
   {
+    "company_name": "gianteagle",
+    "title": "Front End Lead Trainee",
+    "url": "https://gianteagle.wd503.myworkdayjobs.com/geexternalcareers/job/6504---Sawmill---Market-District/Front-End-Lead-Trainee_397923-1",
+    "locations": [
+      "Front End Lead Trainee"
+    ],
+    "terms": [
+      "Not specified"
+    ],
+    "category": "Software Engineering",
+    "date_posted": 1795392000,
+    "date_updated": 1795392000,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "applyguy-2027"
+    ]
+  },
+  {
     "company_name": "Illumio",
     "title": "Product Management Intern, Solution Economics",
     "url": "https://jobs.ashbyhq.com/illumio/96759634-4161-4931-9cf3-5933035be101",
@@ -23311,6 +23446,25 @@
       "Not specified"
     ],
     "category": "Product",
+    "date_posted": 1795392000,
+    "date_updated": 1795392000,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "applyguy-2027"
+    ]
+  },
+  {
+    "company_name": "Itw",
+    "title": "Software or Computer Engineer Intern - Summer 2027",
+    "url": "https://itw.wd5.myworkdayjobs.com/external/job/Fairmont---56031/Software-or-Computer-Engineer-Intern---Summer-2027_JR11356",
+    "locations": [
+      "Fairmont"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Software Engineering",
     "date_posted": 1795392000,
     "date_updated": 1795392000,
     "active": true,
@@ -23591,6 +23745,25 @@
     "url": "https://tmobile.wd1.myworkdayjobs.com/external/job/Atlanta-Georgia/Summer-2027-Database-Platform-Engineering-Site-Reliability-Engineering---SRE---Internship_REQ380923",
     "locations": [
       "Atlanta, GA"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Software Engineering",
+    "date_posted": 1795392000,
+    "date_updated": 1795392000,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "applyguy-2027"
+    ]
+  },
+  {
+    "company_name": "Tmobile",
+    "title": "Summer 2027 Software Engineering Internship",
+    "url": "https://tmobile.wd1.myworkdayjobs.com/external/job/Bellevue-Washington/Summer-2027-Software-Engineering-Internship_REQ380459",
+    "locations": [
+      "Bellevue Washington"
     ],
     "terms": [
       "Summer 2027"
@@ -36060,6 +36233,25 @@
     ]
   },
   {
+    "company_name": "General Dynamics Mission Systems",
+    "title": "Software Test Engineering Intern - Space and Embedded Crypto",
+    "url": "https://careers-gdms.icims.com/jobs/75633/software-test-engineering-intern---space-and-embedded-crypto/job",
+    "locations": [
+      "Scottsdale, AZ"
+    ],
+    "terms": [
+      "Not specified"
+    ],
+    "category": "Software Engineering",
+    "date_posted": 1795046400,
+    "date_updated": 1795046400,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "applyguy-2027"
+    ]
+  },
+  {
     "company_name": "Highmarkhealth",
     "title": "Summer 2027 Data Engineer & Analyst enGen Undergraduate Intern",
     "url": "https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/Pittsburgh-PA-15222-PAP-Penn-Avenue-Place/Summer-2027-Data-Engineer---Analyst-enGen-Undergraduate-Intern_J291722",
@@ -36070,6 +36262,25 @@
       "Summer 2027"
     ],
     "category": "Software Engineering",
+    "date_posted": 1795046400,
+    "date_updated": 1795046400,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "applyguy-2027"
+    ]
+  },
+  {
+    "company_name": "Highmarkhealth",
+    "title": "Summer 2027 Product Management and Development Intern",
+    "url": "https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/PA-Working-at-Home---Pennsylvania/Summer-2027-Product-Management-and-Development-Intern_J287159",
+    "locations": [
+      "PA Working at Home Pennsylvania"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Product",
     "date_posted": 1795046400,
     "date_updated": 1795046400,
     "active": true,
@@ -45920,6 +46131,44 @@
     "url": "https://careers-i3-corps.icims.com/jobs/5588/embedded-systems-reverse-engineer-intern/job",
     "locations": [
       "Washington, DC"
+    ],
+    "terms": [
+      "Not specified"
+    ],
+    "category": "Software Engineering",
+    "date_posted": 1794787200,
+    "date_updated": 1794787200,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "applyguy-2027"
+    ]
+  },
+  {
+    "company_name": "Michaels",
+    "title": "Intern - Software Engineering",
+    "url": "https://michaels.wd5.myworkdayjobs.com/external/job/Irving-Irving-Corporate-Office-3939-West-John-Carpenter-Freeway/Intern---Software-Engineering_R00328731",
+    "locations": [
+      "Irving-Irving Corporate Office-3939 West John Carpenter Freeway"
+    ],
+    "terms": [
+      "Not specified"
+    ],
+    "category": "Software Engineering",
+    "date_posted": 1794787200,
+    "date_updated": 1794787200,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "applyguy-2027"
+    ]
+  },
+  {
+    "company_name": "Michaels",
+    "title": "Intern - Digital Software Engineering",
+    "url": "https://michaels.wd5.myworkdayjobs.com/external/job/Irving-Irving-Corporate-Office-3939-West-John-Carpenter-Freeway/Intern---Digital-eCommerce-Engineering_R00328727",
+    "locations": [
+      "Irving-Irving Corporate Office-3939 West John Carpenter Freeway"
     ],
     "terms": [
       "Not specified"
@@ -57253,6 +57502,44 @@
     ]
   },
   {
+    "company_name": "General Dynamics Mission Systems",
+    "title": "Software/Systems Engineering Intern (Summer 2027)",
+    "url": "https://careers-gdms.icims.com/jobs/75808/software-systems-engineering-intern-%28summer-2027%29/job",
+    "locations": [
+      "Middletown, RI"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Software Engineering",
+    "date_posted": 1794441600,
+    "date_updated": 1794441600,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "applyguy-2027"
+    ]
+  },
+  {
+    "company_name": "General Dynamics Mission Systems",
+    "title": "Software Asset Management Intern Administrative",
+    "url": "https://careers-gdms.icims.com/jobs/76780/software-asset-management-intern-administrative/job",
+    "locations": [
+      "Pittsfield, MA"
+    ],
+    "terms": [
+      "Not specified"
+    ],
+    "category": "Software Engineering",
+    "date_posted": 1794441600,
+    "date_updated": 1794441600,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "applyguy-2027"
+    ]
+  },
+  {
     "company_name": "Muon Space",
     "title": "Software Engineering Intern-Information Systems (Summer 2027)",
     "url": "https://job-boards.greenhouse.io/muonspace/jobs/5293973007",
@@ -66244,7 +66531,7 @@
   {
     "company_name": "General Dynamics Mission Systems",
     "title": "Systems and Software Development Intern",
-    "url": "https://careers-gdms.icims.com/jobs/76099/job?mobile=true&needsRedirect=false",
+    "url": "https://careers-gdms.icims.com/jobs/76099/systems-and-software-development-intern/job",
     "locations": [
       "San Antonio, TX",
       "Scottsdale, AZ"
@@ -66260,7 +66547,8 @@
     "_sources": [
       "simplify-2026",
       "vanshb03-2026",
-      "vanshb03-2027"
+      "vanshb03-2027",
+      "applyguy-2027"
     ]
   },
   {
@@ -73170,6 +73458,25 @@
     ]
   },
   {
+    "company_name": "Cbrands",
+    "title": "Intern, IT - Marketing Technology Product Management",
+    "url": "https://cbrands.wd5.myworkdayjobs.com/cbi_external_careers/job/Rochester-New-York/Intern--IT---Marketing-Technology-Product-Management_R-41678",
+    "locations": [
+      "Rochester New York"
+    ],
+    "terms": [
+      "Not specified"
+    ],
+    "category": "Product",
+    "date_posted": 1794182400,
+    "date_updated": 1794182400,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "applyguy-2027"
+    ]
+  },
+  {
     "company_name": "CWILL",
     "title": "Order Tracking R&D Trainee - Backend Engineer (Go / PHP) - Bilingual Mandarin",
     "url": "https://jobs.workable.com/view/m9r2yWXqpK59VC5oD7P3rj/hybrid-order-tracking-r%26d-trainee---backend-engineer-(go-%2F-php)---bilingual-mandarin-in-cary-at-cwill",
@@ -73322,6 +73629,101 @@
     ]
   },
   {
+    "company_name": "General Dynamics Mission Systems",
+    "title": "Ontology Data Analysis and Validation Intern, Summer 2027",
+    "url": "https://careers-gdms.icims.com/jobs/76095/ontology-data-analysis-and-validation-intern%2c-summer-2027/job",
+    "locations": [
+      "Pittsfield, MA"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Software Engineering",
+    "date_posted": 1794182400,
+    "date_updated": 1794182400,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "applyguy-2027"
+    ]
+  },
+  {
+    "company_name": "General Dynamics Mission Systems",
+    "title": "Ontology and Semantic Engineering Intern, Summer 2027",
+    "url": "https://careers-gdms.icims.com/jobs/76088/ontology-and-semantic-engineering-intern%2c-summer-2027/job",
+    "locations": [
+      "Pittsfield, MA"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Software Engineering",
+    "date_posted": 1794182400,
+    "date_updated": 1794182400,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "applyguy-2027"
+    ]
+  },
+  {
+    "company_name": "General Dynamics Mission Systems",
+    "title": "SW Engineering Intern (Summer 2027)",
+    "url": "https://careers-gdms.icims.com/jobs/79755/sw-engineering-intern-%28summer-2027%29/job",
+    "locations": [
+      "Manassas, VA"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Software Engineering",
+    "date_posted": 1794182400,
+    "date_updated": 1794182400,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "applyguy-2027"
+    ]
+  },
+  {
+    "company_name": "General Dynamics Mission Systems",
+    "title": "Full-Stack Application Development Intern, Summer 2027",
+    "url": "https://careers-gdms.icims.com/jobs/75971/full-stack-application-development-intern%2c-summer-2027/job",
+    "locations": [
+      "Scottsdale, AZ"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Software Engineering",
+    "date_posted": 1794182400,
+    "date_updated": 1794182400,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "applyguy-2027"
+    ]
+  },
+  {
+    "company_name": "General Dynamics Mission Systems",
+    "title": "Full-Stack Software Engineering Intern, Summer 2027",
+    "url": "https://careers-gdms.icims.com/jobs/75970/full-stack-software-engineering-intern%2c-summer-2027/job",
+    "locations": [
+      "Scottsdale, AZ"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Software Engineering",
+    "date_posted": 1794182400,
+    "date_updated": 1794182400,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "applyguy-2027"
+    ]
+  },
+  {
     "company_name": "Lila Sciences",
     "title": "Co-op, Software, Applied AI Platform Engineer",
     "url": "https://job-boards.greenhouse.io/lilasciences/jobs/4472540009",
@@ -73408,6 +73810,25 @@
       "Spring"
     ],
     "category": "Software Engineering",
+    "date_posted": 1794182400,
+    "date_updated": 1794182400,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "applyguy-2027"
+    ]
+  },
+  {
+    "company_name": "Whitecap",
+    "title": "Corporate Intern - Product Strategy",
+    "url": "https://whitecap.wd1.myworkdayjobs.com/careers/job/Atlanta_30360/Corporate-Intern---Product-Strategy_WCJR-036870",
+    "locations": [
+      "Atlanta_30360"
+    ],
+    "terms": [
+      "Not specified"
+    ],
+    "category": "Product",
     "date_posted": 1794182400,
     "date_updated": 1794182400,
     "active": true,
@@ -79539,6 +79960,25 @@
       "Summer 2027"
     ],
     "category": "Software Engineering",
+    "date_posted": 1793923200,
+    "date_updated": 1793923200,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "applyguy-2027"
+    ]
+  },
+  {
+    "company_name": "Salesforce",
+    "title": "Summer 2027 Intern - Product Management",
+    "url": "https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/California---San-Francisco/Summer-2027-Intern---Product-Management_JR367659-1",
+    "locations": [
+      "California San Francisco"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Product",
     "date_posted": 1793923200,
     "date_updated": 1793923200,
     "active": true,
@@ -87617,7 +88057,7 @@
   {
     "company_name": "Sunlife",
     "title": "Business Operations Software Engineer 2027 Co-op",
-    "url": "https://sunlife.wd3.myworkdayjobs.com/Experienced/job/Sun-Life-Wellesley/Business-Operations-Software-Engineer-2027-Co-op_JR00128863-1",
+    "url": "https://sunlife.wd3.myworkdayjobs.com/experienced/job/Sun-Life-Wellesley/Business-Operations-Software-Engineer-2027-Co-op_JR00128863-1",
     "locations": [
       "Sun Life Wellesley"
     ],
@@ -87628,7 +88068,8 @@
     "active": true,
     "is_visible": true,
     "_sources": [
-      "dreamwork-2027"
+      "dreamwork-2027",
+      "applyguy-2027"
     ]
   },
   {
@@ -87725,6 +88166,25 @@
   },
   {
     "company_name": "Gd Ais",
+    "title": "SW Engineering Intern (Port Orchard)",
+    "url": "https://careers-gdms.icims.com/jobs/78349/sw-engineering-intern-%28port-orchard%29/job",
+    "locations": [
+      "Port Orchard, WA"
+    ],
+    "terms": [
+      "Not specified"
+    ],
+    "category": "Software Engineering",
+    "date_posted": 1793750400,
+    "date_updated": 1793750400,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "applyguy-2027"
+    ]
+  },
+  {
+    "company_name": "General Dynamics Mission Systems",
     "title": "SW Engineering Intern (Port Orchard)",
     "url": "https://careers-gdms.icims.com/jobs/78349/sw-engineering-intern-%28port-orchard%29/job",
     "locations": [
@@ -92446,6 +92906,25 @@
     ],
     "terms": [
       "Not specified"
+    ],
+    "category": "Software Engineering",
+    "date_posted": 1793664000,
+    "date_updated": 1793664000,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "applyguy-2027"
+    ]
+  },
+  {
+    "company_name": "Sunlife",
+    "title": "Business Operations Software Engineer - 2027 Co-op",
+    "url": "https://sunlife.wd3.myworkdayjobs.com/experienced/job/Milwaukee-Wisconsin/Business-Operations-Software-Engineer---2027-Co-op_JR00128846-2",
+    "locations": [
+      "Milwaukee Wisconsin"
+    ],
+    "terms": [
+      "2027"
     ],
     "category": "Software Engineering",
     "date_posted": 1793664000,
@@ -101091,7 +101570,7 @@
   {
     "company_name": "General Dynamics Mission Systems",
     "title": "DevOps Engineer Intern",
-    "url": "https://go.vansh.nyc/12S",
+    "url": "https://careers-gdms.icims.com/jobs/75769/devops-engineer-intern/job",
     "locations": [
       "Pittsburgh, PA"
     ],
@@ -101105,7 +101584,8 @@
     "is_visible": true,
     "_sources": [
       "vanshb03-2026",
-      "vanshb03-2027"
+      "vanshb03-2027",
+      "applyguy-2027"
     ]
   },
   {
@@ -101610,6 +102090,25 @@
     "_sources": [
       "vanshb03-2026",
       "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Arango",
+    "title": "Software Engineer Intern - Arango Cookbooks",
+    "url": "https://arangodb.applytojob.com/apply/gzea0EizlE",
+    "locations": [
+      "Remote, U.S."
+    ],
+    "terms": [
+      "Not specified"
+    ],
+    "category": "Software Engineering",
+    "date_posted": 1793491200,
+    "date_updated": 1793491200,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "applyguy-2027"
     ]
   },
   {
@@ -103992,7 +104491,7 @@
   {
     "company_name": "Firework",
     "title": "Data Engineer Intern",
-    "url": "https://jobs.lever.co/fireworkhq/36722fbd-2705-4beb-83aa-1884068eaa09",
+    "url": "https://jobs.lever.co/fireworkhq/36722fbd-2705-4beb-83aa-1884068eaa09/apply",
     "locations": [
       "San Mateo, CA"
     ],
@@ -104007,8 +104506,7 @@
     "_sources": [
       "simplify-2026",
       "vanshb03-2026",
-      "vanshb03-2027",
-      "applyguy-2027"
+      "vanshb03-2027"
     ]
   },
   {
@@ -104313,8 +104811,7 @@
     "active": true,
     "is_visible": true,
     "_sources": [
-      "dreamwork-2027",
-      "applyguy-2027"
+      "dreamwork-2027"
     ]
   },
   {
@@ -107803,25 +108300,6 @@
     "is_visible": true,
     "_sources": [
       "dreamwork-2027"
-    ]
-  },
-  {
-    "company_name": "Zoox",
-    "title": "Software Engineer Intern, Software Systems [Summer 2027]",
-    "url": "https://jobs.lever.co/zoox/8b32157b-ab44-4078-85ea-1d8d7b747a20",
-    "locations": [
-      "Foster City, CA"
-    ],
-    "terms": [
-      "Summer 2027"
-    ],
-    "category": "Software Engineering",
-    "date_posted": 1793318400,
-    "date_updated": 1793318400,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "applyguy-2027"
     ]
   },
   {
@@ -136137,27 +136615,6 @@
     ]
   },
   {
-    "company_name": "Cisco",
-    "title": "Software Engineer Full Stack / Backend I Co-op",
-    "url": "https://go.vansh.nyc/gP",
-    "locations": [
-      "San Jose, CA",
-      "Carlsbad, CA"
-    ],
-    "terms": [
-      "Winter"
-    ],
-    "category": "Other",
-    "date_posted": 1792771505,
-    "date_updated": 1792775105,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
     "company_name": "MITRE",
     "title": "Autonomous Systems Intern",
     "url": "https://go.vansh.nyc/gU",
@@ -138763,6 +139220,25 @@
     ],
     "category": "AI/ML/Data",
     "date_posted": 1781503942,
+    "date_updated": 1792746182,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "TikTok",
+    "title": "Software Engineer Project Intern - Model Infrastructure",
+    "url": "https://lifeattiktok.com/search/7624284785283746053",
+    "locations": [
+      "San Jose, CA"
+    ],
+    "terms": [
+      "Summer 2026"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1781503936,
     "date_updated": 1792746182,
     "active": true,
     "is_visible": true,
@@ -202619,7 +203095,7 @@
     "category": "Software",
     "date_posted": 1790029561,
     "date_updated": 1790040061,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -401370,65 +401846,6 @@
     "category": "Software",
     "date_posted": 1775282690,
     "date_updated": 1775284165,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Crusoe",
-    "title": "Product Manager Intern",
-    "url": "https://jobs.ashbyhq.com/Crusoe/a2795433-0c9a-4035-bd32-d0272a936aae/application",
-    "locations": [
-      "SF"
-    ],
-    "terms": [
-      "Winter 2026",
-      "Spring 2027",
-      "Summer 2027"
-    ],
-    "category": "Product",
-    "date_posted": 1775264930,
-    "date_updated": 1775266741,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Goosehead Insurance",
-    "title": "Data Science Intern",
-    "url": "https://goosehead.wd503.myworkdayjobs.com/Careers/job/Westlake/Data-Science-Intern_JR103804",
-    "locations": [
-      "Lakewood, CO"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "AI/ML/Data",
-    "date_posted": 1775264883,
-    "date_updated": 1775266741,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Bloom Energy",
-    "title": "Failure Analysis Engineering Intern",
-    "url": "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/Failure-Analysis-Engineering-Intern_JR-21213",
-    "locations": [
-      "San Jose, CA"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Hardware",
-    "date_posted": 1775264871,
-    "date_updated": 1775266741,
     "active": false,
     "is_visible": true,
     "_sources": [
