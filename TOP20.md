@@ -29,4 +29,4 @@ Ranked by MIS role relevance, posting freshness, and location (Greater Houston, 
 | 19 | Myhrabc | Intern,Technical Business Analyst / Product Owner | Business Analysis | Carrollton, TX | Other Texas | 2026-09-26 | [Apply](https://myhrabc.wd5.myworkdayjobs.com/Global/job/Carrollton-TX/Intern-Technical-Business-Analyst---Product-Owner_R2613660) |
 | 20 | Citi | Technology Analyst Intern, Application Development | IT / Information Systems | Irving, TX | Other Texas | 2026-10-23 | [Apply](https://go.vansh.nyc/hr) |
 
-*Generated 2026-12-01 07:24 UTC.*
+*Generated 2026-12-01 09:42 UTC.*

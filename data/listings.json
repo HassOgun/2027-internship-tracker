@@ -1,5 +1,224 @@
 [
   {
+    "company_name": "Nintendo",
+    "title": "IT Platform Engineer Intern",
+    "url": "https://go.vansh.nyc/1GU",
+    "locations": [
+      "Redmond, WA"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1795392000,
+    "date_updated": 1796116477,
+    "active": false,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Robinhood",
+    "title": "Software Engineering Intern, iOS",
+    "url": "https://go.vansh.nyc/1Np",
+    "locations": [
+      "Menlo Park, CA"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1796112488,
+    "date_updated": 1796116088,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Shopify",
+    "title": "Data Intern",
+    "url": "https://go.vansh.nyc/1Ad",
+    "locations": [
+      "Montreal, Canada",
+      "Toronto, Canada",
+      "New York, NY",
+      "Ottawa, Canada"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1794843089,
+    "date_updated": 1796112925,
+    "active": false,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "State Street",
+    "title": "Data Scientist Intern",
+    "url": "https://go.vansh.nyc/1C1",
+    "locations": [
+      "Boston, MA"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1794968211,
+    "date_updated": 1796112925,
+    "active": false,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Ameren",
+    "title": "Robotics, AI, OT, Software Development Intern",
+    "url": "https://go.vansh.nyc/1Iz",
+    "locations": [
+      "St. Louis, MO"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1795552786,
+    "date_updated": 1796112925,
+    "active": false,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Microsoft",
+    "title": "Software Engineer Intern, Fullstack Product (Web + Services)",
+    "url": "https://go.vansh.nyc/1No",
+    "locations": [
+      "Redmond, WA"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1796112000,
+    "date_updated": 1796112678,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Caterpillar",
+    "title": "Information Technology Intern",
+    "url": "https://go.vansh.nyc/1Nn",
+    "locations": [
+      "Nashville, TN"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1796110429,
+    "date_updated": 1796112469,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "RaceTrac",
+    "title": "Software Developer Intern",
+    "url": "https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Software-Development-Intern_R10021044",
+    "locations": [
+      "Atlanta, GA"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Software",
+    "date_posted": 1795996800,
+    "date_updated": 1796110946,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "iHeartMedia",
+    "title": "Sales Research Insights Intern",
+    "url": "https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/New-York-NY-55th-St/Sales-Research-Insights-Intern_Req39769-3",
+    "locations": [
+      "NYC"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1796083200,
+    "date_updated": 1796110023,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "ByteDance",
+    "title": "Software Engineer Intern - CIS",
+    "url": "https://jobs.bytedance.com/en/position/7713877957139810613/detail",
+    "locations": [
+      "San Jose, CA"
+    ],
+    "terms": [
+      "Winter 2027"
+    ],
+    "category": "Software",
+    "date_posted": 1796109498,
+    "date_updated": 1796109691,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Portland State University Foundation",
+    "title": "Data and Technology Assistant Intern",
+    "url": "https://psuf.bamboohr.com/careers/46/",
+    "locations": [
+      "Portland, OR"
+    ],
+    "terms": [
+      "N/A"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1796109460,
+    "date_updated": 1796109527,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
     "company_name": "Aerospace Corporation",
     "title": "Signal Processing and RF Engineering Intern",
     "url": "https://go.vansh.nyc/ee",
@@ -61,6 +280,25 @@
     "_sources": [
       "vanshb03-2026",
       "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "GoFundMe",
+    "title": "Decision Science Intern",
+    "url": "https://job-boards.greenhouse.io/gofundme/jobs/8380488",
+    "locations": [
+      "SF"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1796095319,
+    "date_updated": 1796108762,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
     ]
   },
   {
@@ -1238,6 +1476,63 @@
     "url": "https://kla.wd1.myworkdayjobs.com/search/job/Milpitas-CA/Software-Quality-Engineering-Intern_2642233-2",
     "locations": [
       "Milpitas, CA"
+    ],
+    "terms": [
+      "Not specified"
+    ],
+    "category": "Software Engineering",
+    "date_posted": 1796083200,
+    "date_updated": 1796083200,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "applyguy-2027"
+    ]
+  },
+  {
+    "company_name": "Microsoft",
+    "title": "Software Engineer: Cloud & Distributed Backend Intern Opportunities for University Students, Redmond",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393556922923",
+    "locations": [
+      "United States, Washington, Redmond"
+    ],
+    "terms": [
+      "Not specified"
+    ],
+    "category": "Software Engineering",
+    "date_posted": 1796083200,
+    "date_updated": 1796083200,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "applyguy-2027"
+    ]
+  },
+  {
+    "company_name": "Microsoft",
+    "title": "Software Engineer: Fullstack Product (Web + Services)  Intern Opportunities for University Students,",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393556922922",
+    "locations": [
+      "United States, Washington, Redmond"
+    ],
+    "terms": [
+      "Not specified"
+    ],
+    "category": "Software Engineering",
+    "date_posted": 1796083200,
+    "date_updated": 1796083200,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "applyguy-2027"
+    ]
+  },
+  {
+    "company_name": "Microsoft",
+    "title": "Software Engineer: AI/ML & LLM Intern Opportunities for University Students, Redmond",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393556922929",
+    "locations": [
+      "United States, Washington, Redmond"
     ],
     "terms": [
       "Not specified"
@@ -8174,7 +8469,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1795478400,
     "date_updated": 1795828621,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -9644,7 +9939,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1794873600,
     "date_updated": 1795826605,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -9742,7 +10037,7 @@
     "category": "Quant",
     "date_posted": 1795132800,
     "date_updated": 1795826602,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026",
@@ -19480,25 +19775,6 @@
     ]
   },
   {
-    "company_name": "Ameren",
-    "title": "Intern (Robotics, AI, OT, Software development)",
-    "url": "https://ameren.wd1.myworkdayjobs.com/external/job/St-Louis-MO/Intern--Robotics--AI--OT--Software-development-_033945-1",
-    "locations": [
-      "Saint Louis, MO"
-    ],
-    "terms": [
-      "Not specified"
-    ],
-    "category": "Software Engineering",
-    "date_posted": 1795564800,
-    "date_updated": 1795564800,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "applyguy-2027"
-    ]
-  },
-  {
     "company_name": "Apex Technology, Inc.",
     "title": "Software Engineering, Operating Systems Internship (Summer 2027)",
     "url": "https://jobs.ashbyhq.com/apex-technology-inc/3ce65300-2818-4601-9ee4-34a3c012d915",
@@ -19976,7 +20252,7 @@
   {
     "company_name": "Waters Corporation",
     "title": "IT Intern - Software Development Platform Engineer",
-    "url": "https://uscareers-waters.icims.com/jobs/30388/it-intern---software-development-platform-engineer/job",
+    "url": "https://uscareers-waters.icims.com/jobs/30388/2026-30388/job",
     "locations": [
       "Milford, MA"
     ],
@@ -20395,26 +20671,6 @@
     ],
     "category": "Other",
     "date_posted": 1795545561,
-    "date_updated": 1795562097,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
-    "company_name": "Ameren",
-    "title": "Robotics, AI, OT, Software Development Intern",
-    "url": "https://go.vansh.nyc/1Iz",
-    "locations": [
-      "St. Louis, MO"
-    ],
-    "terms": [
-      "Summer"
-    ],
-    "category": "Other",
-    "date_posted": 1795552786,
     "date_updated": 1795562097,
     "active": true,
     "is_visible": true,
@@ -26880,26 +27136,6 @@
     "category": "Other",
     "date_posted": 1795449939,
     "date_updated": 1795451979,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
-    "company_name": "Nintendo",
-    "title": "IT Platform Engineer Intern",
-    "url": "https://go.vansh.nyc/1GU",
-    "locations": [
-      "Redmond, WA"
-    ],
-    "terms": [
-      "Summer"
-    ],
-    "category": "Other",
-    "date_posted": 1795392000,
-    "date_updated": 1795451750,
     "active": true,
     "is_visible": true,
     "_sources": [
@@ -37703,25 +37939,6 @@
     ]
   },
   {
-    "company_name": "Statestreet",
-    "title": "State Street Product Management Team - Business Analyst - Summer Internship 2027",
-    "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Product-Management-Team---Business-Analyst---Summer-Internship-2027_R-801339",
-    "locations": [
-      "Boston, MA"
-    ],
-    "terms": [
-      "Summer 2027"
-    ],
-    "category": "Product",
-    "date_posted": 1795132800,
-    "date_updated": 1795132800,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "applyguy-2027"
-    ]
-  },
-  {
     "company_name": "Zoll",
     "title": "Software Automation Intern",
     "url": "https://zoll.wd5.myworkdayjobs.com/zollmedicalcorp/job/Chelmsford-MA/Software-Automation-Intern_R20929",
@@ -43527,26 +43744,6 @@
   },
   {
     "company_name": "State Street",
-    "title": "Data Scientist Intern",
-    "url": "https://go.vansh.nyc/1C1",
-    "locations": [
-      "Boston, MA"
-    ],
-    "terms": [
-      "Summer"
-    ],
-    "category": "Other",
-    "date_posted": 1794968211,
-    "date_updated": 1794968229,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
-    "company_name": "State Street",
     "title": "Software Engineering Intern",
     "url": "https://go.vansh.nyc/1C0",
     "locations": [
@@ -49077,29 +49274,6 @@
     "date_posted": 1789770001,
     "date_updated": 1794845475,
     "active": false,
-    "is_visible": true,
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
-    "company_name": "Shopify",
-    "title": "Data Intern",
-    "url": "https://go.vansh.nyc/1Ad",
-    "locations": [
-      "Montreal, Canada",
-      "Toronto, Canada",
-      "New York, NY",
-      "Ottawa, Canada"
-    ],
-    "terms": [
-      "Summer"
-    ],
-    "category": "Other",
-    "date_posted": 1794843089,
-    "date_updated": 1794845144,
-    "active": true,
     "is_visible": true,
     "_sources": [
       "vanshb03-2026",
@@ -96974,25 +97148,6 @@
     ]
   },
   {
-    "company_name": "Microsoft",
-    "title": "Software Engineer, Teamwork Experiences Internship Opportunities",
-    "url": "https://apply.careers.microsoft.com/careers/job/1970393557037859",
-    "locations": [
-      "United States, Washington, Redmond"
-    ],
-    "terms": [
-      "Not specified"
-    ],
-    "category": "Software Engineering",
-    "date_posted": 1793664000,
-    "date_updated": 1793664000,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "applyguy-2027"
-    ]
-  },
-  {
     "company_name": "RoboForce",
     "title": "Machine Learning Engineer Intern, AI & Robotics",
     "url": "https://job-boards.greenhouse.io/roboforce/jobs/5470001008",
@@ -117197,7 +117352,7 @@
     "category": "Hardware",
     "date_posted": 1792005868,
     "date_updated": 1793236121,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026",
@@ -206194,7 +206349,7 @@
     "category": "Software",
     "date_posted": 1790029561,
     "date_updated": 1790040061,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -330139,7 +330294,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1783386818,
     "date_updated": 1783386901,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -349969,7 +350124,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1780438067,
     "date_updated": 1780438697,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -350102,7 +350257,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1780438067,
     "date_updated": 1780438697,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
