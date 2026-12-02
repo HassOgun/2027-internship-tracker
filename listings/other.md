@@ -1,9 +1,11 @@
-# Other (3784)
+# Other (3785)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [Eli Lilly and Company](https://go.vansh.nyc/1Pf) | Technology Intern | Indianapolis, IN, Boston, MA, Kenosha, WI | Summer | 2026-12-02 | 0 | vanshb03-2026, vanshb03-2027 |
+| [Eli Lilly and Company](https://go.vansh.nyc/1Pg) | Customer Insights & Analytics Data Engineering Intern | Indianapolis, IN | Summer | 2026-12-02 | 0 | vanshb03-2026, vanshb03-2027 |
 | [GNW](https://gnw.wd1.myworkdayjobs.com/GNW/job/Raleigh-North-Carolina/Software-Engineering-Intern_REQ-260367-1) | Software Engineering Intern | Raleigh, North Carolina |  | 2026-12-02 | 0 | dreamwork-2027 |
 | [Cisco](https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/San-Jose-California-US/Software-Engineer-Data---AI-PhD--Intern----United-States_2025611) | Software Engineer Data & AI PhD (Intern) - United States | San Jose, California, US |  | 2026-12-02 | 0 | dreamwork-2027 |
 | [Nebraskastatecareers](https://son.wd108.myworkdayjobs.com/NebraskaStateCareers/job/Lincoln-NE/Data-Internship--Spring-2027-_JR2026-00030841-1) | Data Internship (Spring 2027) | Lincoln, NE |  | 2026-12-02 | 0 | dreamwork-2027 |
@@ -221,7 +223,6 @@
 | [S&P Global](https://go.vansh.nyc/1Oy) | Index Design Intern | Dallas, TX | Summer | 2026-12-01 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Sundt](https://go.vansh.nyc/1Ol) | Support Group Intern, Data Engineering | Tempe, AZ | Summer | 2026-12-01 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Centene Corporation](https://go.vansh.nyc/1Oe) | Pharmacy Services Data Analytics Intern | United States | Summer | 2026-12-01 | 1 | vanshb03-2026, vanshb03-2027 |
-| [Ricoh](https://go.vansh.nyc/1O0) | Software Developer Co-op | Kitchener, Canada | Winter | 2026-12-01 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Oceaneering](https://go.vansh.nyc/1NK) | Software Engineering Intern | Hanover, MD | Summer | 2026-12-01 | 1 | vanshb03-2026, vanshb03-2027 |
 | [State Street](https://go.vansh.nyc/1NA) | Enterprise Risk Management Intern, Centralized Modeling, Analytics and Operations | Boston, MA | Summer | 2026-12-01 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Ericsson](https://career2.successfactors.eu/careers?company=Ericsson&career_ns=job_listing&career_job_req_id=792202) | Cybersecurity Analyst Intern | Texas, United States |  | 2026-12-01 | 1 | dreamwork-2027 |
