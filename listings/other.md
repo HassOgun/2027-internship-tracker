@@ -1,11 +1,11 @@
-# Other (3859)
+# Other (3858)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [Solidigm](https://go.vansh.nyc/1Rr) | AI Software Engineer Intern | Longmont, CO | Summer | 2026-12-03 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Shure](https://go.vansh.nyc/1Rm) | Data Engineering Intern | Niles, IL | Summer | 2026-12-03 | 0 | vanshb03-2026, vanshb03-2027 |
-| [L3Harris Technologies](https://go.vansh.nyc/1R0) | Embedded Software Engineering Intern | Ottawa, Canada | Winter | 2026-12-03 | 0 | vanshb03-2026, vanshb03-2027 |
 | [RTX (Raytheon)](https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-CO-AURORA-S77--16470-E-Hughes-Dr--BLDG-S77/Part-Time-Software-Engineer-Co-op-Remote-_01883451) | Part-Time Software Engineer Co-op(Remote) | US-CO-AURORA-S77 ~ 16470 E Hughes Dr ~ BLDG S77 |  | 2026-12-03 | 0 | dreamwork-2027 |
 | [RTX (Raytheon)](https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-IN-FT-WAYNE-150A--1010-Production-Rd--BLDG-150A/Software-Engineering-Intern--Summer-2027-_01890983) | Software Engineering Intern (Summer 2027) | US-IN-FT WAYNE-150A ~ 1010 Production Rd ~ BLDG 150A |  | 2026-12-03 | 0 | dreamwork-2027 |
 | [RTX (Raytheon)](https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Engineering-Intern-Summer-2027---Agile-Software-Development---Onsite_01885359) | Engineering Intern Summer 2027 – Agile Software Development - Onsite | US-CT-EAST HARTFORD-ETC ~ 400 Main St ~ BLDG ETC |  | 2026-12-03 | 0 | dreamwork-2027 |
@@ -27,6 +27,9 @@
 | [RFA Engineering Dubuque Office](https://go.vansh.nyc/1PJ) | Software Engineering Intern | Dubuque, IA | Summer | 2026-12-03 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Celestica](https://go.vansh.nyc/1PB) | Development Engineer Intern | San Jose, CA | Summer | 2026-12-03 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Qualcomm](https://go.vansh.nyc/1PI) | AI/ML Research Intern, Autonomous Agents | Markham, Canada | Summer | 2026-12-03 | 0 | vanshb03-2026, vanshb03-2027 |
+| [Idaho National Laboratory](https://go.vansh.nyc/1Rs) | Computational Science and AI/SI Intern | Idaho Falls, ID | Summer | 2026-12-03 | 0 | vanshb03-2026, vanshb03-2027 |
+| [Lazard](https://go.vansh.nyc/1Rt) | AI Engineer Intern | New York, NY | Summer | 2026-12-03 | 0 | vanshb03-2026, vanshb03-2027 |
+| [Podium Automation](https://go.vansh.nyc/1Rp) | Software Engineer Intern | New York, NY | Summer | 2026-12-03 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Palantir](https://go.vansh.nyc/1PQ) | Forward Deployed Software Engineer Intern, US Government | Washington, DC | Summer | 2026-12-03 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Palantir](https://go.vansh.nyc/1PR) | Software Engineer Intern, Production Infrastructure | Washington, DC | Summer | 2026-12-03 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Acceldata](https://go.vansh.nyc/1PS) | Software Engineering Co-op | Kitchener, Canada | Winter | 2026-12-03 | 0 | vanshb03-2026, vanshb03-2027 |
@@ -527,7 +530,7 @@
 | [SambaNova](https://go.vansh.nyc/1JK) | Physical Design Engineer Intern | Austin, TX, San Jose, CA | Summer | 2026-11-25 | 8 | vanshb03-2026, vanshb03-2027 |
 | [Sambanovasystems](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271338004) | Physical Design Engineer Intern | Austin, Texas, United States; San Jose, California, United States |  | 2026-11-25 | 8 | dreamwork-2027 |
 | [Sambanovasystems](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271328004) | RTL Design Engineer Intern | Austin, Texas, United States; San Jose, California, United States |  | 2026-11-25 | 8 | dreamwork-2027 |
-| [Lightmatter](https://boards.greenhouse.io/lightmatter/jobs/5492829008?gh_jid=5492829008) | Firmware Intern – Summer 2027 | Boston, MA |  | 2026-11-25 | 8 | dreamwork-2027, applyguy-2027 |
+| [Lightmatter](https://boards.greenhouse.io/lightmatter/jobs/5492829008?gh_jid=5492829008) | Firmware Intern – Summer 2027 | Boston, MA |  | 2026-11-25 | 8 | dreamwork-2027 |
 | [Draper](https://go.vansh.nyc/1Jv) | Cyber Effects Engineering Intern | Cambridge, MA | Summer | 2026-11-25 | 8 | vanshb03-2026, vanshb03-2027 |
 | [SambaNova](https://go.vansh.nyc/1Jp) | ML Infrastructure Engineer Intern | Austin, TX, San Jose, CA | Summer | 2026-11-25 | 8 | vanshb03-2026, vanshb03-2027 |
 | [Sambanovasystems](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271289004) | ML Infrastructure Engineer Intern | Austin, Texas, United States; San Jose, California, United States |  | 2026-11-25 | 8 | dreamwork-2027 |
@@ -746,7 +749,6 @@
 | [ManTech](https://go.vansh.nyc/1H5) | CNO Developer Intern | Remote, United States | Summer | 2026-11-23 | 10 | vanshb03-2026, vanshb03-2027 |
 | [Garmin](https://go.vansh.nyc/1GZ) | Software Engineering Intern | Louisville, CO | Summer | 2026-11-23 | 10 | vanshb03-2026, vanshb03-2027 |
 | [Garmin](https://go.vansh.nyc/1H0) | Software Engineer Intern, Aviation Web Development | Middlebury, CT | Summer | 2026-11-23 | 10 | vanshb03-2026, vanshb03-2027 |
-| [CesiumAstro](https://go.vansh.nyc/1GQ) | Software Engineering Intern | Austin, TX | Spring | 2026-11-23 | 10 | vanshb03-2026, vanshb03-2027 |
 | [CAS](https://go.vansh.nyc/1GH) | Technology Intern, Development Operations | Columbus, OH | Summer | 2026-11-23 | 10 | vanshb03-2026, vanshb03-2027 |
 | [MDA](https://go.vansh.nyc/1GI) | Junior Security Administrator Intern | Sainte-Anne-de-Bellevue, Canada | Winter | 2026-11-23 | 10 | vanshb03-2026, vanshb03-2027 |
 | [First Resonance](https://go.vansh.nyc/1GE) | Software Engineering Intern, Platform | Los Angeles, CA | Summer | 2026-11-23 | 10 | vanshb03-2026, vanshb03-2027 |
@@ -1208,7 +1210,6 @@
 | [Medpace](https://go.vansh.nyc/1wk) | Data Engineer Intern | Cincinnati, OH | Spring | 2026-11-12 | 21 | vanshb03-2026, vanshb03-2027 |
 | [Medpace](https://go.vansh.nyc/1wl) | Software Development Co-op | Cincinnati, OH | Spring | 2026-11-12 | 21 | vanshb03-2026, vanshb03-2027 |
 | [Medpace](https://go.vansh.nyc/1wm) | Software QA Test Engineer Intern | Cincinnati, OH | Spring | 2026-11-12 | 21 | vanshb03-2026, vanshb03-2027 |
-| [Medpace](https://go.vansh.nyc/1wn) | Information Security Intern | Cincinnati, OH | Spring | 2026-11-12 | 21 | vanshb03-2026, vanshb03-2027 |
 | [Microsoft](https://go.vansh.nyc/1wj) | Data Scientist Intern, CoreAI | Redmond, WA | Summer | 2026-11-12 | 21 | vanshb03-2026, vanshb03-2027 |
 | [Punch Through Design](https://go.vansh.nyc/1yY) | Cloud Software Engineer Intern | Minneapolis, MN | Summer | 2026-11-12 | 21 | vanshb03-2026, vanshb03-2027 |
 | [GIRO](https://go.vansh.nyc/1wg) | Software Development Intern, Algorithms and Operations Research | Montreal, Canada | Winter | 2026-11-12 | 21 | vanshb03-2026, vanshb03-2027 |
@@ -1223,7 +1224,6 @@
 | [General Dynamics Mission Systems](https://careers-gdms.icims.com/jobs/75808/software-systems-engineering-intern-%28summer-2027%29/job) | Software/Systems Engineering Intern (Summer 2027) | Middletown, RI, US |  | 2026-11-12 | 21 | dreamwork-2027 |
 | [Rockwell Automation](https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Mequon-Wisconsin-United-States/Intern--Software-Developer-Engineering_R26-8666-2) | Intern, Software Developer/Engineering | Mequon, Wisconsin, United States |  | 2026-11-12 | 21 | dreamwork-2027 |
 | [Hewlett Packard Enterprise](https://go.vansh.nyc/1w1) | Research Associate Intern, Systems Architecture Lab | Milpitas, CA | Summer | 2026-11-12 | 21 | vanshb03-2026, vanshb03-2027 |
-| [ServiceNow](https://go.vansh.nyc/1vY) | Associate Information Security Engineer Intern | San Diego, CA | Summer | 2026-11-12 | 21 | vanshb03-2026, vanshb03-2027 |
 | [ServiceNow](https://jobs.smartrecruiters.com/ServiceNow/744000161210069-assoc-detection-engineering-intern-?oga=true) | Assoc Detection Engineering Intern | Kirkland, Washington, United States |  | 2026-11-12 | 21 | dreamwork-2027 |
 | [ServiceNow](https://jobs.smartrecruiters.com/ServiceNow/744000161209810-assoc-security-engineering-automation-intern-?oga=true) | Assoc Security Engineering & Automation Intern | Santa Clara, CALIFORNIA, United States |  | 2026-11-12 | 21 | dreamwork-2027 |
 | [ServiceNow](https://jobs.smartrecruiters.com/ServiceNow/744000161209600-assoc-ai-engineering-cloud-security-automation-intern?oga=true) | Assoc AI Engineering (Cloud Security Automation) Intern | Santa Clara, CALIFORNIA, United States |  | 2026-11-12 | 21 | dreamwork-2027 |
@@ -1746,6 +1746,7 @@
 | [Micron Technology](https://go.vansh.nyc/1bI) | System Engineer Intern, HBM | Boise, ID | Summer | 2026-11-03 | 30 | vanshb03-2026, vanshb03-2027 |
 | [ICD](https://go.vansh.nyc/1eu) | Cyber Security Intern | New York, NY | Summer | 2026-11-03 | 30 | vanshb03-2026, vanshb03-2027 |
 | [NVIDIA](https://go.vansh.nyc/1bE) | Math Libraries Intern, cuEST | Santa Clara, CA | Summer | 2026-11-03 | 30 | vanshb03-2026, vanshb03-2027 |
+| [Bank of Montreal](https://go.vansh.nyc/1Rq) | Junior Cybersecurity Co-op | Toronto, Canada | Winter | 2026-11-03 | 30 | vanshb03-2026, vanshb03-2027 |
 | [Midland States Bank](https://go.vansh.nyc/1Rk) | Service Center Engineer Intern, I.A.M. | St. Louis, MO | Summer | 2026-11-03 | 30 | vanshb03-2026, vanshb03-2027 |
 | [General Dynamics Mission Systems](https://go.vansh.nyc/1hW) | Electrical Engineering Intern, FPGA | Middletown, RI | Summer | 2026-11-03 | 30 | vanshb03-2026, vanshb03-2027 |
 | [Arlo Technologies](https://go.vansh.nyc/1fB) | Firmware Developer Co-op | Richmond, Canada | Winter | 2026-11-03 | 30 | vanshb03-2026, vanshb03-2027 |
@@ -2659,7 +2660,6 @@
 | [General Dynamics Mission Systems](https://go.vansh.nyc/8E) | Cyber Engineering Intern | Middletown, RI | Summer | 2026-10-13 | 51 | vanshb03-2026, vanshb03-2027 |
 | [Marsh](https://go.vansh.nyc/8H) | Intern | Dallas, TX | Summer | 2026-10-13 | 51 | vanshb03-2026, vanshb03-2027 |
 | [Mary Free Bed Rehabilitation Hospital](https://go.vansh.nyc/8I) | IT Intern | Grand Rapids, MI | Summer | 2026-10-13 | 51 | vanshb03-2026, vanshb03-2027 |
-| [ServiceNow](https://go.vansh.nyc/8N) | Associate Software Engineer Intern, AI Engineering | Santa Clara, CA | Summer | 2026-10-13 | 51 | vanshb03-2026, vanshb03-2027 |
 | [SOTI](https://go.vansh.nyc/8O) | Software Developer Intern, SOTI MobiControl Apple HQ | Mississauga, ON | Summer | 2026-10-13 | 51 | vanshb03-2026, vanshb03-2027 |
 | [The Toro Company](https://go.vansh.nyc/8Q) | IT Business Analyst Intern, Ditch Witch | Perry, OK | Summer | 2026-10-13 | 51 | vanshb03-2026, vanshb03-2027 |
 | [WTW](https://go.vansh.nyc/8T) | Risk & Analytics Core Intern | New York, NY | Summer | 2026-10-13 | 51 | vanshb03-2026, vanshb03-2027 |
@@ -3015,7 +3015,6 @@
 | [Rivianvw.Tech](https://jobs.ashbyhq.com/rivianvw.tech/f421a524-72da-4dd6-a549-bbee9e98622e) | Embedded Systems Software Engineering Intern at UIUC Research Park (January- August 2027) | Champaign, Illinois |  | 2026-09-25 | 69 | dreamwork-2027 |
 | [Mach Industries](https://job-boards.greenhouse.io/machindustries/jobs/4420626009) | Summer 2027 Engineering Internship, Software/GNC | Huntington Beach, California, United States; San Francisco, California, United States |  | 2026-09-25 | 69 | dreamwork-2027 |
 | [Howmet Aerospace](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/119573) | Intern – Power Platform Applications (IT) | Pittsburgh, PA, United States |  | 2026-09-25 | 69 | dreamwork-2027 |
-| [Red Ventures](https://go.vansh.nyc/1og) | Launch Program Data Science Intern | Charlotte, NC | Summer | 2026-09-25 | 69 | vanshb03-2026, vanshb03-2027 |
 | [Redventures](https://www.redventures.com/careers/positions/open?gh_jid=8233284) | 2027 Launch Program: Data Science Intern | Charlotte, NC |  | 2026-09-25 | 69 | dreamwork-2027 |
 | [Rockwell Automation](https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Mayfield-Heights-Ohio-United-States/Intern--AI-Software-Engineering--June-August-2027-_R26-6980-1) | Intern, AI Software Engineering (June-August 2027) | Mayfield Heights, Ohio, United States |  | 2026-09-25 | 69 | dreamwork-2027 |
 | [Rockwell Automation](https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Mayfield-Heights-Ohio-United-States/Co-op--AI-Software-Engineering--6-8-months-_R26-6982-1) | Co-op, AI Software Engineering (6-8 months) | Mayfield Heights, Ohio, United States |  | 2026-09-25 | 69 | dreamwork-2027 |
