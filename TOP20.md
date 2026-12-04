@@ -4,7 +4,7 @@ Ranked by MIS role relevance, posting freshness, and location (Greater Houston, 
 
 > Verify application status, graduation-date eligibility, internship term, and remote-work restrictions on the employer site. Unknown posting dates receive no freshness bonus.
 
-**20 matches selected** from 666 relevant active records (before recommendation deduplication).
+**20 matches selected** from 656 relevant active records (before recommendation deduplication).
 
 | # | Company | Role | Category | Location | Location status | Posted | Apply |
 |---|---|---|---|---|---|---|---|
@@ -29,4 +29,4 @@ Ranked by MIS role relevance, posting freshness, and location (Greater Houston, 
 | 19 | Teamworks | Product Management MBA Intern | Product | Remote in USA | US remote | 2026-10-30 | [Apply](https://jobs.ashbyhq.com/teamworks/13cc2066-5dfe-45ec-8064-3d7a20d9fc06) |
 | 20 | GD Information Technology | GDIT Summer Internship Program – Summer 2027 Summer Enterprise IT Internship | IT / Information Systems | USA LA Bossier City - 6310 E Texas St (LAS004) | Other Texas | 2026-12-02 | [Apply](https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/usa-la-bossier-city/gdit-summer-internship-program---summer-2027-summer-enterprise-it-internship_rq233176) |
 
-*Generated 2026-12-04 17:34 UTC.*
+*Generated 2026-12-04 21:23 UTC.*
