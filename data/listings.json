@@ -1,5 +1,1861 @@
 [
   {
+    "company_name": "GM Financial",
+    "title": "Cloud Engineer Intern",
+    "url": "https://go.vansh.nyc/1hc",
+    "locations": [
+      "Irving, TX"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1793752575,
+    "date_updated": 1796364615,
+    "active": false,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "WSP",
+    "title": "Web Developer Intern",
+    "url": "https://go.vansh.nyc/1RY",
+    "locations": [
+      "Vancouver, Canada"
+    ],
+    "terms": [
+      "Winter"
+    ],
+    "category": "Other",
+    "date_posted": 1796341333,
+    "date_updated": 1796364615,
+    "active": false,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "DP World",
+    "title": "AI & Analytics Intern, Talent Management",
+    "url": "https://go.vansh.nyc/1Qr",
+    "locations": [
+      "Charlotte, NC"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1794325865,
+    "date_updated": 1796361065,
+    "active": false,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Nasdaq",
+    "title": "Back End Software Developer Co-op",
+    "url": "https://go.vansh.nyc/1wb",
+    "locations": [
+      "Toronto, Canada"
+    ],
+    "terms": [
+      "Winter"
+    ],
+    "category": "Other",
+    "date_posted": 1793124223,
+    "date_updated": 1796357425,
+    "active": false,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "TikTok",
+    "title": "Eco & Social Creation Project Intern",
+    "url": "https://lifeattiktok.com/search/7715237361527572741",
+    "locations": [
+      "San Jose, CA"
+    ],
+    "terms": [
+      "Winter 2027"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1796353606,
+    "date_updated": 1796353767,
+    "active": false,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Toyota Research Institute",
+    "title": "Robotics Intern - Research Transfer and Operations",
+    "url": "https://jobs.lever.co/tri/16ca9377-715c-44e2-a0de-494e3d2bb5a3/apply",
+    "locations": [
+      "Los Altos, CA"
+    ],
+    "terms": [
+      "N/A"
+    ],
+    "category": "Software",
+    "date_posted": 1796353140,
+    "date_updated": 1796353216,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Toyota Research Institute",
+    "title": "Automated Driving Advanced Development Intern - Pre-training and Interpretability",
+    "url": "https://jobs.lever.co/tri/435ea809-bafe-4fa8-99ae-f8b9668f3374/apply",
+    "locations": [
+      "Los Altos, CA"
+    ],
+    "terms": [
+      "N/A"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1796353139,
+    "date_updated": 1796353216,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "REGENT",
+    "title": "Product Strategy Intern",
+    "url": "https://jobs.ashbyhq.com/regent/0b323eda-0f0e-4e8f-bb02-d576f319c3b1",
+    "locations": [
+      "North Kingstown, RI"
+    ],
+    "terms": [
+      "N/A"
+    ],
+    "category": "Product",
+    "date_posted": 1796342400,
+    "date_updated": 1796352664,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026",
+      "applyguy-2027"
+    ]
+  },
+  {
+    "company_name": "Tesla",
+    "title": "Software Engineer Intern - Robotaxi",
+    "url": "https://www.tesla.com/careers/search/job/291830",
+    "locations": [
+      "Austin, TX"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Software",
+    "date_posted": 1796351195,
+    "date_updated": 1796351271,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Oregon State University",
+    "title": "Research Assistant Intern - Apparel Design",
+    "url": "https://oregonstate.wd501.myworkdayjobs.com/OSU_Careers_Site/job/Corvallis-Main-Campus/Research-Assistant---Apparel-Design_JR0002138",
+    "locations": [
+      "Corvallis, OR"
+    ],
+    "terms": [
+      "Winter 2026"
+    ],
+    "category": "Software",
+    "date_posted": 1796256000,
+    "date_updated": 1796351256,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "CHIRP Robotics",
+    "title": "Hardware Intern - Electrical - Embedded Systems",
+    "url": "https://jobs.lever.co/chirprobotics/28bb278a-a1f9-4a90-899c-d46c13feff09/apply",
+    "locations": [
+      "Torrance, CA"
+    ],
+    "terms": [
+      "N/A"
+    ],
+    "category": "Hardware",
+    "date_posted": 1796350983,
+    "date_updated": 1796351047,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Keysight Technologies",
+    "title": "Machine Learning Engineer Intern",
+    "url": "https://jobs.keysight.com/jobs/60404?icims=1&lang=en-us",
+    "locations": [
+      "Santa Rosa, CA"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1796343480,
+    "date_updated": 1796350527,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Hewlett Packard Enterprise",
+    "title": "Research Associate Intern",
+    "url": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Milpitas-California-United-States-of-America/HPE-Labs-Research-Associate-Intern_1219930",
+    "locations": [
+      "Milpitas, CA"
+    ],
+    "terms": [
+      "N/A"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1796256000,
+    "date_updated": 1796350353,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Sunday Robotics",
+    "title": "Robotics Systems Engineer Intern",
+    "url": "https://jobs.ashbyhq.com/sunday/438e399c-2976-4897-b796-1f1daba2be50/application?embed=true",
+    "locations": [
+      "Redwood City, CA"
+    ],
+    "terms": [
+      "Spring 2027"
+    ],
+    "category": "Hardware",
+    "date_posted": 1796342400,
+    "date_updated": 1796350065,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Bank of Montreal",
+    "title": "Data Analyst Co-op",
+    "url": "https://go.vansh.nyc/1S4",
+    "locations": [
+      "Toronto, Canada"
+    ],
+    "terms": [
+      "Winter"
+    ],
+    "category": "Other",
+    "date_posted": 1794268800,
+    "date_updated": 1796346383,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Bank of Montreal",
+    "title": "Junior Software Developer Co-op",
+    "url": "https://go.vansh.nyc/1S3",
+    "locations": [
+      "Toronto, Canada"
+    ],
+    "terms": [
+      "Winter"
+    ],
+    "category": "Other",
+    "date_posted": 1793836800,
+    "date_updated": 1796346372,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Bank of Montreal",
+    "title": "Software Developer Co-op",
+    "url": "https://go.vansh.nyc/1S2",
+    "locations": [
+      "Toronto, Canada"
+    ],
+    "terms": [
+      "Winter"
+    ],
+    "category": "Other",
+    "date_posted": 1793750400,
+    "date_updated": 1796346367,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Pacific Defense",
+    "title": "Software Engineering Intern",
+    "url": "https://go.vansh.nyc/1S1",
+    "locations": [
+      "Mukilteo, WA"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1796256000,
+    "date_updated": 1796344955,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Waters",
+    "title": "IT Intern, AI Center of Excellence",
+    "url": "https://go.vansh.nyc/1RX",
+    "locations": [
+      "Milford, MA"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1796256000,
+    "date_updated": 1796342872,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "The Andersons",
+    "title": "Application Development Intern - Information Services",
+    "url": "https://andersonsinc.wd1.myworkdayjobs.com/TheAndersonsCareers/job/Maumee-OH/Application-Development-Intern---Information-Services--Summer-2027-_R12469",
+    "locations": [
+      "Maumee, OH"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Software",
+    "date_posted": 1796256000,
+    "date_updated": 1796342774,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "The Andersons",
+    "title": "Data Analytics Intern - Information Services",
+    "url": "https://andersonsinc.wd1.myworkdayjobs.com/TheAndersonsCareers/job/Maumee-OH/Data-Analytics-Intern---Information-Services--Summer-2027-_R12474",
+    "locations": [
+      "Maumee, OH"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1796256000,
+    "date_updated": 1796342774,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "The Andersons",
+    "title": "AI Development Intern - Information Services",
+    "url": "https://andersonsinc.wd1.myworkdayjobs.com/TheAndersonsCareers/job/Maumee-OH/AI-Development-Intern---Information-Services--Summer-2027-_R12472",
+    "locations": [
+      "Maumee, OH"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1796256000,
+    "date_updated": 1796342774,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Synopsys",
+    "title": "Research and Development Intern",
+    "url": "https://synopsys.avature.net/careers/JobDetail/19962",
+    "locations": [
+      "Marlborough, MA"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Software",
+    "date_posted": 1796342230,
+    "date_updated": 1796342431,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Arkbluecross",
+    "title": "Data Engineer Intern",
+    "url": "https://arkbluecross.wd1.myworkdayjobs.com/abcbs_external_careers/job/Little-Rock-AR/Data-Engineer-Intern_R0013896",
+    "locations": [
+      "Little Rock, AR"
+    ],
+    "terms": [
+      "Not specified"
+    ],
+    "category": "Software Engineering",
+    "date_posted": 1796342400,
+    "date_updated": 1796342400,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "applyguy-2027"
+    ]
+  },
+  {
+    "company_name": "RTX",
+    "title": "Intern Summer 2027 -  Engineering - Agile Software Development - Onsite",
+    "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Intern-Summer-2027----Engineering---Agile-Software-Development---Onsite_01884052",
+    "locations": [
+      "East Hartford, CT"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Software Engineering",
+    "date_posted": 1796342400,
+    "date_updated": 1796342400,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "applyguy-2027"
+    ]
+  },
+  {
+    "company_name": "Life Time",
+    "title": "Digital Analytics Intern",
+    "url": "https://lifetime.wd1.myworkdayjobs.com/lifetime/job/Corporate-Office/Digital-Analytics-Intern_R-177991",
+    "locations": [
+      "United States"
+    ],
+    "terms": [
+      "N/A"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1796256000,
+    "date_updated": 1796342256,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Life Time",
+    "title": "Machine Learning Intern",
+    "url": "https://lifetime.wd1.myworkdayjobs.com/lifetime/job/Corporate-Office/AI-Software-Engineer---Internship_R-178181",
+    "locations": [
+      "United States"
+    ],
+    "terms": [
+      "N/A"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1796256000,
+    "date_updated": 1796342256,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Life Time",
+    "title": "Digital Product Analyst Intern",
+    "url": "https://lifetime.wd1.myworkdayjobs.com/lifetime/job/Corporate-Office/Digital-Product-Analyst-Intern_R-178180",
+    "locations": [
+      "Chanhassen, MN"
+    ],
+    "terms": [
+      "N/A"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1796256000,
+    "date_updated": 1796342255,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Waters",
+    "title": "IT Intern - AI Center of Excellence",
+    "url": "https://uscareers-waters.icims.com/jobs/30398/job?mobile=true&needsRedirect=false",
+    "locations": [
+      "Milford, MA"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Software",
+    "date_posted": 1796256000,
+    "date_updated": 1796342254,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Microsoft",
+    "title": "Research Intern - AI for Digital Fabrication: Models, Materials and Machines",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557114605",
+    "locations": [
+      "Redmond, WA"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1796341981,
+    "date_updated": 1796342093,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Northeastern University",
+    "title": "Data Analyst Intern",
+    "url": "https://northeastern.wd1.myworkdayjobs.com/careers/job/Boston-MA-Main-Campus/Data-Analyst_R143620",
+    "locations": [
+      "Boston, MA"
+    ],
+    "terms": [
+      "N/A"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1796256000,
+    "date_updated": 1796341883,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "GlobalFoundries",
+    "title": "Commercial Data & Insights Intern",
+    "url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Austin/Commercial-Data---Insights-Intern--Summer-2027-_JR-2604230",
+    "locations": [
+      "Austin, TX",
+      "Santa Clara, CA"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1796256000,
+    "date_updated": 1796341863,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Jabil",
+    "title": "Software Engineer Intern - Power Electronics",
+    "url": "https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/St-PetersburgTampa-FL/Software-Engineer-Intern--Power-Electronics-_J2470637",
+    "locations": [
+      "St. Petersburg, FL"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Software",
+    "date_posted": 1796256000,
+    "date_updated": 1796341863,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "CME Group",
+    "title": "Data & Analytics Intern",
+    "url": "https://cmegroup.wd1.myworkdayjobs.com/en-US/cme_careers/job/Chicago---20-S-Wacker/Data---Analytics-Intern---Summer-2027_35094",
+    "locations": [
+      "Chicago, IL"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1796256000,
+    "date_updated": 1796341688,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Toyota Research Institute",
+    "title": "Postdoctoral Researcher Intern - Trustworthy Learning under Uncertainty - Robotics",
+    "url": "https://jobs.lever.co/tri/9bab5af0-4687-44ec-892f-ccfe3a7e68e4/apply",
+    "locations": [
+      "Los Altos, CA"
+    ],
+    "terms": [
+      "N/A"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1796341472,
+    "date_updated": 1796341600,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "RTX",
+    "title": "Engineering Intern",
+    "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Intern-Summer-2027----Engineering---Agile-Software-Development---Onsite_01884052",
+    "locations": [
+      "East Hartford, CT"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Hardware",
+    "date_posted": 1796256000,
+    "date_updated": 1796341598,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Blue Cross Blue Shield of Massachusetts",
+    "title": "Healthcare Data Analytics & Cost Reporting Intern",
+    "url": "https://bcbsma.wd5.myworkdayjobs.com/bcbsma/job/Hingham/Student-Intern--Healthcare-Data-Analytics---Cost-Reporting_R09112",
+    "locations": [
+      "Hingham, MA"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1796256000,
+    "date_updated": 1796341577,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Starkey",
+    "title": "Systems Engineering Intern \u2013 Data Analytics",
+    "url": "https://recruiting2.ultipro.com/sta1003stark/JobBoard/aa9d7813-93e5-4731-9f45-8ccb56bea5fd/OpportunityDetail?opportunityId=00064537-7097-40b8-99bd-7e2aac58b816",
+    "locations": [
+      "Eden Prairie, MN"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1796341385,
+    "date_updated": 1796341564,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Toyota Research Institute",
+    "title": "Robotics Intern - Tactile Sensing",
+    "url": "https://jobs.lever.co/tri/11f5b186-4016-43b8-b180-12ec70f95149/apply",
+    "locations": [
+      "Cambridge, MA"
+    ],
+    "terms": [
+      "N/A"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1796341473,
+    "date_updated": 1796341507,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "WSP",
+    "title": "Web Developer Intern",
+    "url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100625",
+    "locations": [
+      "Vancouver, BC, Canada"
+    ],
+    "terms": [
+      "Winter 2027"
+    ],
+    "category": "Software",
+    "date_posted": 1796341333,
+    "date_updated": 1796341507,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "The Marzetti Company",
+    "title": "IT Analytics Intern",
+    "url": "https://go.vansh.nyc/1xl",
+    "locations": [
+      "United States"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1794438153,
+    "date_updated": 1796341396,
+    "active": false,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Arkansas Blue Cross",
+    "title": "Data Engineer Intern",
+    "url": "https://arkbluecross.wd1.myworkdayjobs.com/abcbs_external_careers/job/Little-Rock-AR/Data-Engineer-Intern_R0013896",
+    "locations": [
+      "Little Rock, AR"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1796256000,
+    "date_updated": 1796341330,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Intact Insurance Specialty Solutions",
+    "title": "Software Developer Intern",
+    "url": "https://recruiting.ultipro.com/ONE1004ONEB/JobBoard/72fdae0d-0544-4d81-ae26-562ccfcb8266/OpportunityDetail?opportunityId=bc026cd3-5093-4037-b912-3e21fda2728a",
+    "locations": [
+      "Quincy, MA"
+    ],
+    "terms": [
+      "Spring 2026"
+    ],
+    "category": "Software",
+    "date_posted": 1796341139,
+    "date_updated": 1796341188,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Zebra Technologies",
+    "title": "Machine Learning Engineer Intern, WLAN Engineer, Mobile Computing",
+    "url": "https://go.vansh.nyc/1RQ",
+    "locations": [
+      "Holtsville, NY"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1796256000,
+    "date_updated": 1796341171,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "CARIAD",
+    "title": "Engineer Intern, VLA Triage & Infrastructure Optimization",
+    "url": "https://go.vansh.nyc/1RR",
+    "locations": [
+      "Mountain View, CA"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1796321077,
+    "date_updated": 1796341171,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Schneider Electric",
+    "title": "Product & Marketing Intern",
+    "url": "https://se.jibeapply.com/jobs/142117?icims=1&lang=en-us",
+    "locations": [
+      "Boston, MA",
+      "Nashville, TN"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Product",
+    "date_posted": 1796332260,
+    "date_updated": 1796341168,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "GE Appliances",
+    "title": "AI Lab Co-op: Synthetic Crowds & AI for Insights",
+    "url": "https://haier.wd3.myworkdayjobs.com/ge_appliances/job/USA-Louisville-KY/AI-Lab-Co-op-Synthetic-Crowds---AI-for-Insights_REQ-27474",
+    "locations": [
+      "Louisville, KY"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1796256000,
+    "date_updated": 1796341163,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Cambridge Associates",
+    "title": "Data Science & AI Engineer Intern",
+    "url": "https://cambridgeassociates.wd5.myworkdayjobs.com/Handshake/job/Boston/Data-Science---AI-Engineer-Internship-Program_JR0000493",
+    "locations": [
+      "Boston, MA"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1796256000,
+    "date_updated": 1796341162,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "SiMa.ai",
+    "title": "VLSI CAD and Design Methodologies Intern",
+    "url": "https://jobs.jobvite.com/simaai/job/o9raBfw5?nl=1&nl=1&fr=false",
+    "locations": [
+      "San Jose, CA"
+    ],
+    "terms": [
+      "Winter 2027"
+    ],
+    "category": "Hardware",
+    "date_posted": 1796341020,
+    "date_updated": 1796341147,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "UCAR - The University Corporation for Atmospheric Research",
+    "title": "Undergraduate Program for Engineering Research (SUPER) Intern, EOL",
+    "url": "https://go.vansh.nyc/1RP",
+    "locations": [
+      "Boulder, CO",
+      "Broomfield, CO"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1796102050,
+    "date_updated": 1796341124,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Carrier Global",
+    "title": "Digital Technology Intern",
+    "url": "https://go.vansh.nyc/1RO",
+    "locations": [
+      "Palm Beach Gardens, FL",
+      "Atlanta, GA"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1795578166,
+    "date_updated": 1796341118,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Pacific Defense",
+    "title": "Software Engineer Intern",
+    "url": "https://apply.workable.com/pacific-defense/j/C5EDC22A89/apply",
+    "locations": [
+      "Mukilteo, WA"
+    ],
+    "terms": [
+      "N/A"
+    ],
+    "category": "Software",
+    "date_posted": 1796337687,
+    "date_updated": 1796340809,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Solidigm",
+    "title": "AI Software Engineer Intern",
+    "url": "https://jobs.smartrecruiters.com/Solidigm/744000165085689",
+    "locations": [
+      "Longmont, CO"
+    ],
+    "terms": [
+      "N/A"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1796315090,
+    "date_updated": 1796340791,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Motorola Solutions",
+    "title": "Data Scientist Intern",
+    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Data-Scientist-Intern--Summer-2027-Internship-Program-_R71024",
+    "locations": [
+      "Schaumburg, IL"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1796256000,
+    "date_updated": 1796340622,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Sonatype",
+    "title": "Software Engineer Intern",
+    "url": "https://jobs.lever.co/sonatype/304ed253-5aa5-446d-b644-491cf80d28eb/apply",
+    "locations": [
+      "Atlanta, GA"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Software",
+    "date_posted": 1796340557,
+    "date_updated": 1796340602,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "4AG Robotics",
+    "title": "Multidisciplinary Data Analyst Co-op",
+    "url": "https://ats.rippling.com/4ag/jobs/c2c0e361-db18-452c-a7b2-d41f4ec0aacc",
+    "locations": [
+      "British Columbia, Canada",
+      "Salmon Arm, BC, Canada"
+    ],
+    "terms": [
+      "Winter 2027"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1796340396,
+    "date_updated": 1796340464,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "KLA",
+    "title": "Machine Learning / AI Intern: Physics-Informed Modeling of Wafer Shape and",
+    "url": "https://kla.wd1.myworkdayjobs.com/AnnArbor/job/Ann-Arbor-MI/Internship--Machine-Learning---AI-Intern--Physics-Informed-Modeling-of-Wafer-Shape-and-Bonding-Induced-Overlay_2642804-1",
+    "locations": [
+      "Ann Arbor, MI"
+    ],
+    "terms": [
+      "N/A"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1796256000,
+    "date_updated": 1796340464,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "KLA",
+    "title": "Scanning Electron Microscopy Digital Twin Intern",
+    "url": "https://kla.wd1.myworkdayjobs.com/AnnArbor/job/Ann-Arbor-MI/Internship--Scanning-Electron-Microscopy-Digital-Twin_2642805-1",
+    "locations": [
+      "Ann Arbor, MI"
+    ],
+    "terms": [
+      "N/A"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1796256000,
+    "date_updated": 1796340463,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Meta",
+    "title": "Research Scientist Intern - Agentic Robot Policy",
+    "url": "https://www.metacareers.com/jobs/2145755106044175",
+    "locations": [
+      "Redmond, WA"
+    ],
+    "terms": [
+      "N/A"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1796340283,
+    "date_updated": 1796340423,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Meta",
+    "title": "Research Scientist Intern - Robotics Sim-to-Real Learning",
+    "url": "https://www.metacareers.com/jobs/2080894872740181",
+    "locations": [
+      "Redmond, WA"
+    ],
+    "terms": [
+      "N/A"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1796340283,
+    "date_updated": 1796340423,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "T-Mobile",
+    "title": "Data Science Intern",
+    "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Frisco-Texas/Summer-2027-Data-Science-Internship_REQ384028",
+    "locations": [
+      "Frisco, TX",
+      "Overland Park, KS"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1796256000,
+    "date_updated": 1796340270,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Honeywell",
+    "title": "Product Management Intern",
+    "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/160518",
+    "locations": [
+      "Richardson, TX"
+    ],
+    "terms": [
+      "N/A"
+    ],
+    "category": "Product",
+    "date_posted": 1796340000,
+    "date_updated": 1796340063,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Glencore",
+    "title": "Industrial Placement Programme Intern - Commercial Engineering",
+    "url": "https://job-boards.eu.greenhouse.io/glencoreuk/jobs/5058411101",
+    "locations": [
+      "London, UK"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Software",
+    "date_posted": 1796317897,
+    "date_updated": 1796339942,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Zebra Technologies",
+    "title": "Machine Learning Engineer Intern - WLAN Engineer - Mobile Computing",
+    "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----WLAN-Engineer--Mobile-Computing_JR103933",
+    "locations": [
+      "Holtsville, NY"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1796256000,
+    "date_updated": 1796339924,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Analog Devices",
+    "title": "Design Evaluation Engineer Intern - Summer 2027",
+    "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Design-Evaluation-Engineer-Intern---Summer-2027_R268555",
+    "locations": [
+      "Wilmington, MA"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Hardware",
+    "date_posted": 1796256000,
+    "date_updated": 1796339922,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Analog Devices",
+    "title": "Analog Design Engineer Intern",
+    "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-OR-Beaverton/Analog-Design-Engineering-Intern_R268078",
+    "locations": [
+      "Beaverton, OR"
+    ],
+    "terms": [
+      "N/A"
+    ],
+    "category": "Hardware",
+    "date_posted": 1796256000,
+    "date_updated": 1796339920,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Reyes Coca-Cola",
+    "title": "Data Science Intern",
+    "url": "https://jobportal.reyescocacola.com/jobs/42962?icims=1&lang=en-us",
+    "locations": [
+      "Niles, IL"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1796335920,
+    "date_updated": 1796339914,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Reyes Coca-Cola",
+    "title": "Data Science Intern",
+    "url": "https://jobportal.reyescocacola.com/jobs/42963?icims=1&lang=en-us",
+    "locations": [
+      "Irvine, CA"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1796335860,
+    "date_updated": 1796339911,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Lennox International",
+    "title": "Product Management Intern",
+    "url": "https://uscareers-lennox.icims.com/jobs/59840/job?mobile=true&needsRedirect=false",
+    "locations": [
+      "Columbia, SC"
+    ],
+    "terms": [
+      "N/A"
+    ],
+    "category": "Product",
+    "date_posted": 1796256000,
+    "date_updated": 1796339887,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Elevance Health",
+    "title": "Behavioral Health Product Management Intern",
+    "url": "https://elevancehealth.wd1.myworkdayjobs.com/ELV-ET/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Behavioral-Health-Product-Management-Intern--Summer-2027_JR211600-1",
+    "locations": [
+      "Atlanta, GA"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Product",
+    "date_posted": 1796256000,
+    "date_updated": 1796339730,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "CARIAD",
+    "title": "Data Engineer Intern",
+    "url": "https://job-boards.greenhouse.io/cariadinc/jobs/5500380008",
+    "locations": [
+      "Mountain View, CA"
+    ],
+    "terms": [
+      "N/A"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1796319965,
+    "date_updated": 1796339718,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Marvell",
+    "title": "Hardware & Design Verification Intern",
+    "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Hardware---Design-Verification-Intern--BS---Summer-2027_2603865-1",
+    "locations": [
+      "Santa Clara, CA"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Hardware",
+    "date_posted": 1796256000,
+    "date_updated": 1796339702,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "CARIAD",
+    "title": "Intern Engineer Intern - VLA Triage & Infrastructure Optimization",
+    "url": "https://job-boards.greenhouse.io/cariadinc/jobs/5500796008",
+    "locations": [
+      "Mountain View, CA"
+    ],
+    "terms": [
+      "N/A"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1796321077,
+    "date_updated": 1796339598,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Canadian Tire",
+    "title": "Business Analyst Student Intern - Months",
+    "url": "https://canadiantirecorporation.wd3.myworkdayjobs.com/Enterprise_External_Careers_Site/job/Mississauga-ON/Business-Analyst-Student--12-Months----Winter-2027_JR168743",
+    "locations": [
+      "Mississauga, ON, Canada"
+    ],
+    "terms": [
+      "Winter 2027"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1796256000,
+    "date_updated": 1796339574,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Mill",
+    "title": "Data Infrastructure Intern - Spring 2027",
+    "url": "https://job-boards.greenhouse.io/mill/jobs/4760480005",
+    "locations": [
+      "San Bruno, CA"
+    ],
+    "terms": [
+      "Spring 2027"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1796323042,
+    "date_updated": 1796339534,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Moog",
+    "title": "Electrical Engineer Intern - FPGA Design",
+    "url": "https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Buffalo-NY/Intern--Electrical-Engineering---FPGA-Design_R-26-21620",
+    "locations": [
+      "East Aurora, NY"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Hardware",
+    "date_posted": 1796256000,
+    "date_updated": 1796339396,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Roche",
+    "title": "Systems & Hardware Development Intern",
+    "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Tucson/XMLNAME-2027-Summer-Intern---Systems---Hardware-Development_202610-127280-2",
+    "locations": [
+      "Tucson, AZ"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Hardware",
+    "date_posted": 1794355200,
+    "date_updated": 1796339374,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Manulife Financial",
+    "title": "Business Intelligence Analyst Co-op",
+    "url": "https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_Jobs/job/Waterloo-Ontario/Business-Intelligence-Analyst-Co-op_JR26081126",
+    "locations": [
+      "Waterloo, ON, Canada"
+    ],
+    "terms": [
+      "N/A"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1796256000,
+    "date_updated": 1796339359,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "PNC Financial Services",
+    "title": "Product Innovation Intern",
+    "url": "https://pnc.wd5.myworkdayjobs.com/External/job/PA---Pittsburgh-15222/Product-Innovation-Undergraduate-Intern_R243459-1",
+    "locations": [
+      "Philadelphia, PA",
+      "Pittsburgh, PA"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Product",
+    "date_posted": 1796256000,
+    "date_updated": 1796339289,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Texas Instruments",
+    "title": "Product/Test Engineer Intern - Atd",
+    "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016016",
+    "locations": [
+      "Dallas, TX"
+    ],
+    "terms": [
+      "N/A"
+    ],
+    "category": "Hardware",
+    "date_posted": 1796339138,
+    "date_updated": 1796339173,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Starfish Space",
+    "title": "Electrical Engineering Intern",
+    "url": "https://jobs.ashbyhq.com/starfish-space-inc/b7507c26-5153-4cb7-a754-683218178a4c/application?embed=true",
+    "locations": [
+      "Tukwila, WA"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Hardware",
+    "date_posted": 1796256000,
+    "date_updated": 1796339173,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Illinois Tool Works",
+    "title": "Software Engineering Intern, PWS",
+    "url": "https://go.vansh.nyc/1RM",
+    "locations": [
+      "Appleton, WI"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1795176601,
+    "date_updated": 1796339147,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "CrowdStrike",
+    "title": "Intelligence Launch Intern",
+    "url": "https://go.vansh.nyc/1RL",
+    "locations": [
+      "Arlington, VA"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1794661631,
+    "date_updated": 1796339135,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Draper",
+    "title": "Systems Engineer Intern",
+    "url": "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Systems-Engineering-Intern--Summer-2027-_JR003202-1",
+    "locations": [
+      "Cambridge, MA"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Hardware",
+    "date_posted": 1796256000,
+    "date_updated": 1796339105,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Hyundai Motor Company",
+    "title": "ADAS Software Engineer Intern",
+    "url": "https://careers-americas.hyundai.com/hatci/job/Superior-Charter-Township-ADAS-Software-Engineering-Intern-(Internship-Summer-2027)-MI-48198/1455680500/?ats=successfactors",
+    "locations": [
+      "Superior Township, MI"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Hardware",
+    "date_posted": 1796338959,
+    "date_updated": 1796339099,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Vertiv",
+    "title": "Software Engineering Intern - Summer 2027",
+    "url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20290087",
+    "locations": [
+      "Austin, TX"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Hardware",
+    "date_posted": 1796338967,
+    "date_updated": 1796338984,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "GE Aerospace",
+    "title": "Digital Systems Engineering Intern",
+    "url": "https://go.vansh.nyc/1RK",
+    "locations": [
+      "Bohemia, NY"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1794579659,
+    "date_updated": 1796337368,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "HP Inc.",
+    "title": "Software and Engineering Intern, Imaging and Print",
+    "url": "https://go.vansh.nyc/1RJ",
+    "locations": [
+      "Corvallis, OR"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1794528000,
+    "date_updated": 1796337364,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Great American Insurance Group",
+    "title": "Technical Product Management Intern",
+    "url": "https://go.vansh.nyc/1RH",
+    "locations": [
+      "Cincinnati, OH"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1794873600,
+    "date_updated": 1796335517,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Navy Federal",
+    "title": "Associate Data Scientist Intern",
+    "url": "https://go.vansh.nyc/1ux",
+    "locations": [
+      "Vienna, VA"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1788912000,
+    "date_updated": 1796334025,
+    "active": false,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Scout Space",
+    "title": "Computer Vision Engineer Intern, AI/ML",
+    "url": "https://go.vansh.nyc/1CQ",
+    "locations": [
+      "Reston, VA"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1795086663,
+    "date_updated": 1796334025,
+    "active": false,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Amazon",
+    "title": "Software Development Engineer Intern, Robotics",
+    "url": "https://go.vansh.nyc/17r",
+    "locations": [
+      "Toronto, Canada"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1764720000,
+    "date_updated": 1796332404,
+    "active": false,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Scout Space",
+    "title": "Embedded Firmware Engineering Intern",
+    "url": "https://go.vansh.nyc/1CU",
+    "locations": [
+      "Reston, VA",
+      "Remote",
+      "United States"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1795046400,
+    "date_updated": 1796332404,
+    "active": false,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "STARKEY DE M\u00c9XICO S.A. DE C.V.",
+    "title": "Systems Engineering Intern",
+    "url": "https://go.vansh.nyc/1RF",
+    "locations": [
+      "Eden Prairie, MN"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1796332238,
+    "date_updated": 1796332310,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Vertiv",
+    "title": "Software Engineering Intern",
+    "url": "https://go.vansh.nyc/1RE",
+    "locations": [
+      "Austin, TX"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1796256610,
+    "date_updated": 1796332210,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
     "company_name": "JPL",
     "title": "Interactive / Web Development Intern",
     "url": "https://go.vansh.nyc/1RC",
@@ -403,26 +2259,6 @@
     ]
   },
   {
-    "company_name": "Solidigm",
-    "title": "AI Software Engineer Intern",
-    "url": "https://go.vansh.nyc/1Rr",
-    "locations": [
-      "Longmont, CO"
-    ],
-    "terms": [
-      "Summer"
-    ],
-    "category": "Other",
-    "date_posted": 1796315447,
-    "date_updated": 1796317787,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
     "company_name": "Bank of Montreal",
     "title": "Junior Cybersecurity Co-op",
     "url": "https://go.vansh.nyc/1Rq",
@@ -689,7 +2525,7 @@
     "category": "Hardware",
     "date_posted": 1796312618,
     "date_updated": 1796312718,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -1953,26 +3789,6 @@
     "category": "Other",
     "date_posted": 1794328672,
     "date_updated": 1796285188,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
-    "company_name": "DP World",
-    "title": "AI & Analytics Intern, Talent Management",
-    "url": "https://go.vansh.nyc/1Qr",
-    "locations": [
-      "Charlotte, NC"
-    ],
-    "terms": [
-      "Summer"
-    ],
-    "category": "Other",
-    "date_posted": 1794325865,
-    "date_updated": 1796285141,
     "active": true,
     "is_visible": true,
     "_sources": [
@@ -3426,7 +5242,7 @@
     "category": "Software",
     "date_posted": 1796169600,
     "date_updated": 1796256096,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -3464,7 +5280,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1796255835,
     "date_updated": 1796256059,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026",
@@ -3549,6 +5365,63 @@
     ]
   },
   {
+    "company_name": "Cibc",
+    "title": "2027 Summer Intern - Software Engineering",
+    "url": "https://cibc.wd3.myworkdayjobs.com/campus/job/Chicago-IL/XMLNAME-2027-Summer-Intern---Software-Engineering_2618322",
+    "locations": [
+      "Chicago, IL"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Software Engineering",
+    "date_posted": 1796256000,
+    "date_updated": 1796256000,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "applyguy-2027"
+    ]
+  },
+  {
+    "company_name": "GDIT",
+    "title": "Summer 2027 Software Development Internship",
+    "url": "https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Falls-Church/Summer-2027-Software-Development-Internship--_RQ225215-1",
+    "locations": [
+      "Falls Church, VA"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Software Engineering",
+    "date_posted": 1796256000,
+    "date_updated": 1796256000,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "applyguy-2027"
+    ]
+  },
+  {
+    "company_name": "GoFundMe",
+    "title": "Software Engineer Intern, Summer 2027",
+    "url": "https://job-boards.greenhouse.io/gofundme/jobs/8380406",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Software Engineering",
+    "date_posted": 1796256000,
+    "date_updated": 1796256000,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "applyguy-2027"
+    ]
+  },
+  {
     "company_name": "Jabil",
     "title": "Software Engineer Intern (Power Electronics)",
     "url": "https://jabil.wd5.myworkdayjobs.com/jabil_careers/job/St-PetersburgTampa-FL/Software-Engineer-Intern--Power-Electronics-_J2470637",
@@ -3587,6 +5460,25 @@
     ]
   },
   {
+    "company_name": "Lifetime",
+    "title": "Digital Product Analyst Intern",
+    "url": "https://lifetime.wd1.myworkdayjobs.com/lifetime/job/Corporate-Office/Digital-Product-Analyst-Intern_R-178180",
+    "locations": [
+      "Corporate Office"
+    ],
+    "terms": [
+      "Not specified"
+    ],
+    "category": "Product",
+    "date_posted": 1796256000,
+    "date_updated": 1796256000,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "applyguy-2027"
+    ]
+  },
+  {
     "company_name": "Manulife",
     "title": "Spring Co-op 2027 - Software Engineering, Security & Operations",
     "url": "https://manulife.wd3.myworkdayjobs.com/mfcjh_adminjobs/job/Boston-Massachusetts/Spring-Co-op-2027---Software-Engineering--Security---Operations_JR26091121-1",
@@ -3616,6 +5508,44 @@
       "2027"
     ],
     "category": "Software Engineering",
+    "date_posted": 1796256000,
+    "date_updated": 1796256000,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "applyguy-2027"
+    ]
+  },
+  {
+    "company_name": "Pacific Defense",
+    "title": "Software Engineering Intern- Mukilteo, WA",
+    "url": "https://jobs.workable.com/view/wLuzrh1KyPJ2DTPhcbeb8Y/software-engineering-intern--mukilteo%2C-wa-in-mukilteo-at-pacific-defense",
+    "locations": [
+      "Mukilteo, WA"
+    ],
+    "terms": [
+      "Not specified"
+    ],
+    "category": "Software Engineering",
+    "date_posted": 1796256000,
+    "date_updated": 1796256000,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "applyguy-2027"
+    ]
+  },
+  {
+    "company_name": "Panduit",
+    "title": "Product Management Intern",
+    "url": "https://panduit.wd1.myworkdayjobs.com/interncoop/job/USA-IL-Tinley-Park-WHQ/Product-Management-Intern_R-30438",
+    "locations": [
+      "Tinley Park WHQ, IL"
+    ],
+    "terms": [
+      "Not specified"
+    ],
+    "category": "Product",
     "date_posted": 1796256000,
     "date_updated": 1796256000,
     "active": true,
@@ -3690,6 +5620,44 @@
     ],
     "terms": [
       "Co-op"
+    ],
+    "category": "Software Engineering",
+    "date_posted": 1796256000,
+    "date_updated": 1796256000,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "applyguy-2027"
+    ]
+  },
+  {
+    "company_name": "Sonatype",
+    "title": "Software Engineer Intern - 2027 Summer",
+    "url": "https://jobs.lever.co/sonatype/304ed253-5aa5-446d-b644-491cf80d28eb",
+    "locations": [
+      "Atlanta, GA"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Software Engineering",
+    "date_posted": 1796256000,
+    "date_updated": 1796256000,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "applyguy-2027"
+    ]
+  },
+  {
+    "company_name": "The Hartford",
+    "title": "Tech & Data Program Summer 2027 \u2013 Data Engineer Intern (Charlotte)",
+    "url": "https://thehartford.wd5.myworkdayjobs.com/careers_restricted/job/Charlotte-NC/Tech---Data-Program-Summer-2027---Data-Engineer-Intern--Charlotte-_R2626648-1",
+    "locations": [
+      "Charlotte, NC"
+    ],
+    "terms": [
+      "Summer 2027"
     ],
     "category": "Software Engineering",
     "date_posted": 1796256000,
@@ -12876,7 +14844,7 @@
     "category": "Software",
     "date_posted": 1796083200,
     "date_updated": 1796139049,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026",
@@ -13616,7 +15584,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1796124784,
     "date_updated": 1796124964,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -13688,7 +15656,7 @@
     "category": "Software",
     "date_posted": 1796124511,
     "date_updated": 1796124605,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026",
@@ -13726,7 +15694,7 @@
     "category": "Hardware",
     "date_posted": 1794441600,
     "date_updated": 1796124459,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -16440,9 +18408,9 @@
   {
     "company_name": "ENFOS, Inc.",
     "title": "Software Engineer Intern (Summer 2027)",
-    "url": "https://apply.workable.com/enfos-inc/j/CA15908E0A/",
+    "url": "https://apply.workable.com/j/CA15908E0A",
     "locations": [
-      "Durham, NC"
+      "Chicago, IL"
     ],
     "terms": [
       "Summer 2027"
@@ -16495,87 +18463,11 @@
     ]
   },
   {
-    "company_name": "Leidos",
-    "title": "Software Engineering & AI Intern",
-    "url": "https://leidos.wd5.myworkdayjobs.com/external/job/6314-RemoteTeleworker-US/Software-Engineering---AI-Intern_R-00196220",
-    "locations": [
-      "6314 RemoteTeleworker"
-    ],
-    "terms": [
-      "Not specified"
-    ],
-    "category": "Software Engineering",
-    "date_posted": 1796083200,
-    "date_updated": 1796083200,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "applyguy-2027"
-    ]
-  },
-  {
     "company_name": "Lnw",
     "title": "Intern Software Engineering",
     "url": "https://lnw.wd5.myworkdayjobs.com/lightwonderexternalcareers/job/Las-Vegas-NV/Intern-Software-Engineering_R322982",
     "locations": [
       "Las Vegas, NV"
-    ],
-    "terms": [
-      "Not specified"
-    ],
-    "category": "Software Engineering",
-    "date_posted": 1796083200,
-    "date_updated": 1796083200,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "applyguy-2027"
-    ]
-  },
-  {
-    "company_name": "Microsoft",
-    "title": "Software Engineer: Fullstack Product (Web + Services)  Intern Opportunities for University Students,",
-    "url": "https://apply.careers.microsoft.com/careers/job/1970393556922922",
-    "locations": [
-      "United States, Washington, Redmond"
-    ],
-    "terms": [
-      "Not specified"
-    ],
-    "category": "Software Engineering",
-    "date_posted": 1796083200,
-    "date_updated": 1796083200,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "applyguy-2027"
-    ]
-  },
-  {
-    "company_name": "Microsoft",
-    "title": "Software Engineer: Cloud & Distributed Backend Intern Opportunities for University Students, Redmond",
-    "url": "https://apply.careers.microsoft.com/careers/job/1970393556922923",
-    "locations": [
-      "United States, Washington, Redmond"
-    ],
-    "terms": [
-      "Not specified"
-    ],
-    "category": "Software Engineering",
-    "date_posted": 1796083200,
-    "date_updated": 1796083200,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "applyguy-2027"
-    ]
-  },
-  {
-    "company_name": "Microsoft",
-    "title": "Software Engineer: AI/ML & LLM Intern Opportunities for University Students, Redmond",
-    "url": "https://apply.careers.microsoft.com/careers/job/1970393556922929",
-    "locations": [
-      "United States, Washington, Redmond"
     ],
     "terms": [
       "Not specified"
@@ -16693,25 +18585,6 @@
     ],
     "terms": [
       "Summer 2027"
-    ],
-    "category": "Software Engineering",
-    "date_posted": 1796083200,
-    "date_updated": 1796083200,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "applyguy-2027"
-    ]
-  },
-  {
-    "company_name": "Wegmans",
-    "title": "Assistant Front End Manager Trainee",
-    "url": "https://wegmans.wd1.myworkdayjobs.com/wegmans/job/Woodmore/Assistant-Front-End-Manager-Trainee_R0306853",
-    "locations": [
-      "Woodmore, MD"
-    ],
-    "terms": [
-      "Not specified"
     ],
     "category": "Software Engineering",
     "date_posted": 1796083200,
@@ -22069,7 +23942,7 @@
     "category": "Software",
     "date_posted": 1795478400,
     "date_updated": 1795831033,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -22268,7 +24141,9 @@
     "active": true,
     "is_visible": true,
     "_sources": [
-      "simplify-2026"
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
     ]
   },
   {
@@ -22966,7 +24841,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1795132800,
     "date_updated": 1795829489,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -25309,7 +27184,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1794960000,
     "date_updated": 1795826606,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -25370,7 +27245,7 @@
     "category": "Software",
     "date_posted": 1794873600,
     "date_updated": 1795826605,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026",
@@ -25449,7 +27324,7 @@
     "category": "Software",
     "date_posted": 1794873600,
     "date_updated": 1795826603,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026",
@@ -30877,7 +32752,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1795648827,
     "date_updated": 1795648868,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -31974,7 +33849,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1795618980,
     "date_updated": 1795620085,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026",
@@ -33998,7 +35873,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1795552140,
     "date_updated": 1795563572,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026",
@@ -37611,25 +39486,6 @@
     ]
   },
   {
-    "company_name": "Motorolasolutions",
-    "title": "Software Engineering Intern - 2027 Internship Program",
-    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/careers/job/Salt-Lake-City-UT-UT17/Software-Engineering-Intern---2027-Internship-Program_R70950",
-    "locations": [
-      "Salt Lake City, UT"
-    ],
-    "terms": [
-      "2027"
-    ],
-    "category": "Software Engineering",
-    "date_posted": 1795478400,
-    "date_updated": 1795478400,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "applyguy-2027"
-    ]
-  },
-  {
     "company_name": "PatientPoint - Invite Only",
     "title": "Data Engineer Intern",
     "url": "https://job-boards.greenhouse.io/patientpointinviteonly/jobs/4755910005",
@@ -40551,7 +42407,7 @@
     "category": "Software",
     "date_posted": 1795402070,
     "date_updated": 1795402110,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -41245,25 +43101,6 @@
     ],
     "terms": [
       "Summer 2027"
-    ],
-    "category": "Software Engineering",
-    "date_posted": 1795392000,
-    "date_updated": 1795392000,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "applyguy-2027"
-    ]
-  },
-  {
-    "company_name": "Zoll",
-    "title": "Software Engineering Intern",
-    "url": "https://zoll.wd5.myworkdayjobs.com/zollmedicalcorp/job/Chelmsford-MA/Software-Engineering-Intern_R20923",
-    "locations": [
-      "Chelmsford, MA"
-    ],
-    "terms": [
-      "Not specified"
     ],
     "category": "Software Engineering",
     "date_posted": 1795392000,
@@ -44812,7 +46649,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1795217554,
     "date_updated": 1795217654,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -50574,7 +52411,7 @@
     "category": "Hardware",
     "date_posted": 1795102511,
     "date_updated": 1795131566,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -50860,7 +52697,7 @@
     "category": "Hardware",
     "date_posted": 1795112877,
     "date_updated": 1795130310,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -51832,28 +53669,6 @@
     ]
   },
   {
-    "company_name": "Scout Space",
-    "title": "Embedded Firmware Engineering Intern",
-    "url": "https://go.vansh.nyc/1CU",
-    "locations": [
-      "Reston, VA",
-      "Remote",
-      "United States"
-    ],
-    "terms": [
-      "Summer"
-    ],
-    "category": "Other",
-    "date_posted": 1795046400,
-    "date_updated": 1795112042,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
     "company_name": "Schnucks",
     "title": "2027 Data Science - Generative AI Internship",
     "url": "https://schnucks.wd5.myworkdayjobs.com/SchnucksCareers/job/Schnucks-Store-Support-Center-Corporate-Office/XMLNAME-2027-Data-Science---Generative-AI-Internship_R-0043971",
@@ -52063,26 +53878,6 @@
     ]
   },
   {
-    "company_name": "Scout Space",
-    "title": "Computer Vision Engineer Intern, AI/ML",
-    "url": "https://go.vansh.nyc/1CQ",
-    "locations": [
-      "Reston, VA"
-    ],
-    "terms": [
-      "Summer"
-    ],
-    "category": "Other",
-    "date_posted": 1795086663,
-    "date_updated": 1795102580,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
     "company_name": "Pebl",
     "title": "DevSecOps Intern",
     "url": "https://go.vansh.nyc/1CP",
@@ -52134,7 +53929,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1795086663,
     "date_updated": 1795101511,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -53228,25 +55023,6 @@
     "url": "https://jobs.lever.co/pivotal/2c5e6abf-3244-4e46-9c18-fab3fc1c050d",
     "locations": [
       "Palo Alto, CA"
-    ],
-    "terms": [
-      "Summer 2027"
-    ],
-    "category": "Software Engineering",
-    "date_posted": 1795046400,
-    "date_updated": 1795046400,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "applyguy-2027"
-    ]
-  },
-  {
-    "company_name": "Scout Space",
-    "title": "Embedded Firmware Engineering Intern (Summer 2027)",
-    "url": "https://job-boards.greenhouse.io/scoutspace/jobs/5489232008",
-    "locations": [
-      "Remote, U.S."
     ],
     "terms": [
       "Summer 2027"
@@ -55806,25 +57582,6 @@
     ]
   },
   {
-    "company_name": "Microsoft",
-    "title": "Research Intern - AI Software Systems",
-    "url": "https://apply.careers.microsoft.com/careers/job/1970393557075527",
-    "locations": [
-      "United States, Washington, Redmond"
-    ],
-    "terms": [
-      "Not specified"
-    ],
-    "category": "Software Engineering",
-    "date_posted": 1794960000,
-    "date_updated": 1794960000,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "applyguy-2027"
-    ]
-  },
-  {
     "company_name": "Samsung Semiconductor",
     "title": "Intern, SSD Firmware Engineer",
     "url": "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8208662003",
@@ -58232,7 +59989,7 @@
     "category": "Software",
     "date_posted": 1794901595,
     "date_updated": 1794901715,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -58251,7 +60008,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1794900558,
     "date_updated": 1794900649,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -59085,25 +60842,6 @@
     ],
     "terms": [
       "Summer 2027"
-    ],
-    "category": "Software Engineering",
-    "date_posted": 1794873600,
-    "date_updated": 1794873600,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "applyguy-2027"
-    ]
-  },
-  {
-    "company_name": "Microsoft",
-    "title": "Research Intern - Firmware Security",
-    "url": "https://apply.careers.microsoft.com/careers/job/1970393557075140",
-    "locations": [
-      "United States, Washington, Redmond"
-    ],
-    "terms": [
-      "Not specified"
     ],
     "category": "Software Engineering",
     "date_posted": 1794873600,
@@ -60002,7 +61740,7 @@
     "category": "Software",
     "date_posted": 1794870538,
     "date_updated": 1794870597,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -60081,7 +61819,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1794787200,
     "date_updated": 1794870414,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -61216,7 +62954,7 @@
     "category": "Software",
     "date_posted": 1794843089,
     "date_updated": 1794843215,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -67034,7 +68772,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1794555446,
     "date_updated": 1794555542,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -68055,7 +69793,7 @@
     "category": "Hardware",
     "date_posted": 1794531669,
     "date_updated": 1794537227,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -68405,25 +70143,6 @@
     "url": "https://martinmarietta.wd5.myworkdayjobs.com/Martin_Marietta_Careers/job/Raleigh-NC/Intern--Software-Data-Integration-Engineer_JR024146",
     "locations": [
       "Raleigh, NC"
-    ],
-    "terms": [
-      "Not specified"
-    ],
-    "category": "Software Engineering",
-    "date_posted": 1794528000,
-    "date_updated": 1794528000,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "applyguy-2027"
-    ]
-  },
-  {
-    "company_name": "Microsoft",
-    "title": "Research Intern - MSR Software-Hardware Co-design",
-    "url": "https://apply.careers.microsoft.com/careers/job/1970393557073455",
-    "locations": [
-      "United States, Washington, Redmond"
     ],
     "terms": [
       "Not specified"
@@ -70440,26 +72159,6 @@
     ]
   },
   {
-    "company_name": "The Marzetti Company",
-    "title": "IT Analytics Intern",
-    "url": "https://go.vansh.nyc/1xl",
-    "locations": [
-      "United States"
-    ],
-    "terms": [
-      "Summer"
-    ],
-    "category": "Other",
-    "date_posted": 1794438153,
-    "date_updated": 1794512365,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
     "company_name": "Selective Insurance Company of America",
     "title": "IT Information Management Intern",
     "url": "https://go.vansh.nyc/1xn",
@@ -72138,26 +73837,6 @@
     ]
   },
   {
-    "company_name": "Nasdaq",
-    "title": "Back End Software Developer Co-op",
-    "url": "https://go.vansh.nyc/1wb",
-    "locations": [
-      "Toronto, Canada"
-    ],
-    "terms": [
-      "Winter"
-    ],
-    "category": "Other",
-    "date_posted": 1793124223,
-    "date_updated": 1794470729,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
     "company_name": "Bask Health",
     "title": "Creative Engineering Intern",
     "url": "https://go.vansh.nyc/1w8",
@@ -72444,7 +74123,7 @@
     "category": "Software",
     "date_posted": 1793124223,
     "date_updated": 1794467896,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -76928,26 +78607,6 @@
     "is_visible": true,
     "_sources": [
       "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Navy Federal",
-    "title": "Associate Data Scientist Intern",
-    "url": "https://go.vansh.nyc/1ux",
-    "locations": [
-      "Vienna, VA"
-    ],
-    "terms": [
-      "Summer"
-    ],
-    "category": "Other",
-    "date_posted": 1788912000,
-    "date_updated": 1794384470,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
     ]
   },
   {
@@ -81997,7 +83656,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1794325865,
     "date_updated": 1794326293,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -82996,7 +84655,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1789996740,
     "date_updated": 1794296028,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026",
@@ -84375,7 +86034,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1794182400,
     "date_updated": 1794268451,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -85748,7 +87407,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1794182400,
     "date_updated": 1794266149,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -90173,7 +91832,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1794017715,
     "date_updated": 1794017715,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -93877,7 +95536,7 @@
     "category": "Product",
     "date_posted": 1793961294,
     "date_updated": 1793961362,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026",
@@ -95726,7 +97385,7 @@
     "category": "Software",
     "date_posted": 1793895737,
     "date_updated": 1793921924,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026",
@@ -95747,7 +97406,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1793921555,
     "date_updated": 1793921766,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -98384,7 +100043,7 @@
     "category": "Software",
     "date_posted": 1792713600,
     "date_updated": 1793868761,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026",
@@ -98424,7 +100083,7 @@
     "category": "Hardware",
     "date_posted": 1792448400,
     "date_updated": 1793868710,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -99678,7 +101337,7 @@
     "category": "Software",
     "date_posted": 1793750400,
     "date_updated": 1793847084,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -99946,7 +101605,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1793846226,
     "date_updated": 1793846343,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -101155,44 +102814,6 @@
     ]
   },
   {
-    "company_name": "Lumbermen's",
-    "title": "Software Developer Internship",
-    "url": "https://job-boards.greenhouse.io/lumbermens/jobs/5474346008",
-    "locations": [
-      "Grand Rapids, MI"
-    ],
-    "terms": [
-      "Not specified"
-    ],
-    "category": "Software Engineering",
-    "date_posted": 1793836800,
-    "date_updated": 1793836800,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "applyguy-2027"
-    ]
-  },
-  {
-    "company_name": "Microsoft",
-    "title": "Research Intern - Research in Software Engineering, ML Systems, Agents",
-    "url": "https://apply.careers.microsoft.com/careers/job/1970393557054069",
-    "locations": [
-      "United States, Washington, Redmond"
-    ],
-    "terms": [
-      "Not specified"
-    ],
-    "category": "Software Engineering",
-    "date_posted": 1793836800,
-    "date_updated": 1793836800,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "applyguy-2027"
-    ]
-  },
-  {
     "company_name": "Nooks",
     "title": "Software Engineer, Intern",
     "url": "https://jobs.ashbyhq.com/nooks/ae2fb7a5-d854-48a3-9948-9585143602eb",
@@ -101456,26 +103077,6 @@
     "date_posted": 1793830015,
     "date_updated": 1793835789,
     "active": false,
-    "is_visible": true,
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
-    "company_name": "GM Financial",
-    "title": "Cloud Engineer Intern",
-    "url": "https://go.vansh.nyc/1hc",
-    "locations": [
-      "Irving, TX"
-    ],
-    "terms": [
-      "Summer"
-    ],
-    "category": "Other",
-    "date_posted": 1793752575,
-    "date_updated": 1793835375,
-    "active": true,
     "is_visible": true,
     "_sources": [
       "vanshb03-2026",
@@ -103295,25 +104896,6 @@
     ]
   },
   {
-    "company_name": "Badgermeter",
-    "title": "Firmware Test Engineer Intern",
-    "url": "https://badgermeter.wd5.myworkdayjobs.com/us_careersite/job/US---WI---Milwaukee-HQ/Firmware-Test-Engineer-Intern_4675",
-    "locations": [
-      "Milwaukee, WI"
-    ],
-    "terms": [
-      "Not specified"
-    ],
-    "category": "Software Engineering",
-    "date_posted": 1793750400,
-    "date_updated": 1793750400,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "applyguy-2027"
-    ]
-  },
-  {
     "company_name": "Figma",
     "title": "PhD Intern, Software Engineer - Interaction Design (2027)",
     "url": "https://boards.greenhouse.io/figma/jobs/6241542004?gh_jid=6241542004",
@@ -104282,7 +105864,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1793664000,
     "date_updated": 1793748273,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -106772,7 +108354,7 @@
     "category": "Hardware",
     "date_posted": 1793577600,
     "date_updated": 1793689721,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -108024,25 +109606,6 @@
     ]
   },
   {
-    "company_name": "RoboForce",
-    "title": "Machine Learning Engineer Intern, AI & Robotics",
-    "url": "https://job-boards.greenhouse.io/roboforce/jobs/5470001008",
-    "locations": [
-      "Milpitas, CA"
-    ],
-    "terms": [
-      "Not specified"
-    ],
-    "category": "Software Engineering",
-    "date_posted": 1793664000,
-    "date_updated": 1793664000,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "applyguy-2027"
-    ]
-  },
-  {
     "company_name": "Koch Industries",
     "title": "Project Controls Analyst Co-op",
     "url": "https://koch.avature.net/en_US/careers/JobDetail/197162",
@@ -108793,7 +110356,7 @@
     "category": "Software",
     "date_posted": 1793577600,
     "date_updated": 1793662399,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -109252,7 +110815,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1793577600,
     "date_updated": 1793661517,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -112873,7 +114436,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1793623163,
     "date_updated": 1793632532,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -113849,26 +115412,6 @@
     "is_visible": true,
     "_sources": [
       "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Amazon",
-    "title": "Software Development Engineer Intern, Robotics",
-    "url": "https://go.vansh.nyc/17r",
-    "locations": [
-      "Toronto, Canada"
-    ],
-    "terms": [
-      "Summer"
-    ],
-    "category": "Other",
-    "date_posted": 1764720000,
-    "date_updated": 1793526799,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
     ]
   },
   {
@@ -117183,7 +118726,7 @@
     "category": "Product",
     "date_posted": 1792786140,
     "date_updated": 1793428964,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -124372,7 +125915,7 @@
   {
     "company_name": "KLA",
     "title": "Software Intern",
-    "url": "https://kla.wd1.myworkdayjobs.com/ur/job/Milpitas-CA/Software-Intern_2642954",
+    "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Software-Intern_2642700-1",
     "locations": [
       "Milpitas, CA"
     ],
@@ -124387,8 +125930,7 @@
     "_sources": [
       "simplify-2026",
       "vanshb03-2026",
-      "vanshb03-2027",
-      "applyguy-2027"
+      "vanshb03-2027"
     ]
   },
   {
@@ -125368,7 +126910,7 @@
     "category": "Software",
     "date_posted": 1781632565,
     "date_updated": 1793284385,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -131254,7 +132796,7 @@
     "category": "Hardware",
     "date_posted": 1790812800,
     "date_updated": 1793169400,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -132793,7 +134335,7 @@
     "category": "Software",
     "date_posted": 1793059200,
     "date_updated": 1793140742,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -133108,7 +134650,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1793139867,
     "date_updated": 1793140055,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -136633,7 +138175,7 @@
     "category": "Software",
     "date_posted": 1792972800,
     "date_updated": 1793054568,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -136652,7 +138194,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1792972800,
     "date_updated": 1793054566,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -136671,7 +138213,7 @@
     "category": "Software",
     "date_posted": 1792972800,
     "date_updated": 1793054565,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -136690,7 +138232,7 @@
     "category": "Software",
     "date_posted": 1792972800,
     "date_updated": 1793054565,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -136747,7 +138289,7 @@
     "category": "Software",
     "date_posted": 1792972800,
     "date_updated": 1793054565,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -151752,7 +153294,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1789084800,
     "date_updated": 1792759884,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -155452,7 +156994,7 @@
     "category": "Software",
     "date_posted": 1792627200,
     "date_updated": 1792707894,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -157970,7 +159512,7 @@
     "category": "Software",
     "date_posted": 1792540800,
     "date_updated": 1792622757,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026",
@@ -168467,7 +170009,7 @@
     "category": "Software",
     "date_posted": 1792190632,
     "date_updated": 1792190787,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -169120,7 +170662,7 @@
     "category": "Software",
     "date_posted": 1792189445,
     "date_updated": 1792190257,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026",
@@ -172678,7 +174220,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1792017647,
     "date_updated": 1792017732,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -179295,7 +180837,7 @@
     "category": "Software",
     "date_posted": 1788307200,
     "date_updated": 1791818857,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -183142,7 +184684,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1791417600,
     "date_updated": 1791498376,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -184885,7 +186427,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1791331200,
     "date_updated": 1791413112,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -188296,7 +189838,7 @@
     "category": "Hardware",
     "date_posted": 1791244800,
     "date_updated": 1791325449,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026",
@@ -188999,7 +190541,7 @@
     "category": "Software",
     "date_posted": 1791296515,
     "date_updated": 1791296766,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -194795,7 +196337,7 @@
     "category": "Hardware",
     "date_posted": 1788401113,
     "date_updated": 1791114841,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -198870,7 +200412,7 @@
     "category": "Software",
     "date_posted": 1790893158,
     "date_updated": 1790894115,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -202316,7 +203858,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1790806065,
     "date_updated": 1790806141,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -202849,7 +204391,7 @@
     "category": "Hardware",
     "date_posted": 1790777247,
     "date_updated": 1790777348,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -205498,7 +207040,7 @@
     "category": "Hardware",
     "date_posted": 1783721447,
     "date_updated": 1790675822,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -207547,7 +209089,7 @@
     "category": "Software",
     "date_posted": 1790294400,
     "date_updated": 1790375385,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -209191,7 +210733,7 @@
     "category": "Software",
     "date_posted": 1790288612,
     "date_updated": 1790289901,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026",
@@ -214164,7 +215706,7 @@
     "category": "Hardware",
     "date_posted": 1777269962,
     "date_updated": 1790117226,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -215012,7 +216554,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1790115275,
     "date_updated": 1790115482,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -217812,7 +219354,7 @@
     "category": "Quant",
     "date_posted": 1789948800,
     "date_updated": 1790030353,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -219000,7 +220542,7 @@
     "category": "Software",
     "date_posted": 1790000198,
     "date_updated": 1790000580,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -221799,7 +223341,7 @@
     "category": "Software",
     "date_posted": 1789711767,
     "date_updated": 1789713001,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -222747,7 +224289,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1789683379,
     "date_updated": 1789685294,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -230273,7 +231815,7 @@
     "category": "Hardware",
     "date_posted": 1789509902,
     "date_updated": 1789511041,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -236709,7 +238251,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1789344000,
     "date_updated": 1789396823,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -239024,6 +240566,25 @@
     "date_posted": 1789165204,
     "date_updated": 1789165857,
     "active": false,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Amcor",
+    "title": "Business Intelligence Intern",
+    "url": "https://amcor.wd5.myworkdayjobs.com/amcor_external_career_site/job/AF-Oshkosh-Division-Head-Office-WI/Business-Intelligence-Internship_REQ_95255",
+    "locations": [
+      "Oshkosh, WI"
+    ],
+    "terms": [
+      "Fall 2026"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1789084800,
+    "date_updated": 1789165854,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -242365,7 +243926,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1789079645,
     "date_updated": 1789079761,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -244791,7 +246352,7 @@
     "category": "Hardware",
     "date_posted": 1789003760,
     "date_updated": 1789004294,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -247681,7 +249242,7 @@
     "category": "Software",
     "date_posted": 1788991695,
     "date_updated": 1788991748,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -257862,7 +259423,7 @@
     "category": "Software",
     "date_posted": 1788480000,
     "date_updated": 1788560204,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -263128,7 +264689,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1785824409,
     "date_updated": 1788473001,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -263885,7 +265446,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1777425028,
     "date_updated": 1788459682,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -263904,7 +265465,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1776849038,
     "date_updated": 1788459682,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -269159,7 +270720,7 @@
     "category": "Software",
     "date_posted": 1788401112,
     "date_updated": 1788410704,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026",
@@ -271675,7 +273236,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1788335017,
     "date_updated": 1788335101,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -272582,6 +274143,25 @@
     "category": "Software",
     "date_posted": 1788220800,
     "date_updated": 1788310198,
+    "active": false,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "RTX",
+    "title": "Software Engineer Intern",
+    "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-FL-MELBOURNE-313--1344-S-Babcock-St--BLDG-313/Software-Engineering-Intern--Summer-2027-_01871423",
+    "locations": [
+      "Melbourne, FL"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Software",
+    "date_posted": 1788220800,
+    "date_updated": 1788310173,
     "active": false,
     "is_visible": true,
     "_sources": [
@@ -275158,7 +276738,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1788220800,
     "date_updated": 1788287788,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -275177,7 +276757,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1788220800,
     "date_updated": 1788287783,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -275215,7 +276795,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1788220800,
     "date_updated": 1788287778,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -275503,7 +277083,7 @@
     "category": "Quant",
     "date_posted": 1788286130,
     "date_updated": 1788286189,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -276362,7 +277942,7 @@
     "category": "Software",
     "date_posted": 1788220800,
     "date_updated": 1788277294,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -280281,7 +281861,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1788134400,
     "date_updated": 1788215762,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026",
@@ -283119,7 +284699,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1788152841,
     "date_updated": 1788152941,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -283138,7 +284718,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1788152841,
     "date_updated": 1788152941,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -284104,7 +285684,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1787875200,
     "date_updated": 1787952703,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -284180,7 +285760,7 @@
     "category": "Software",
     "date_posted": 1787875200,
     "date_updated": 1787952702,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -284199,7 +285779,7 @@
     "category": "Software",
     "date_posted": 1787875200,
     "date_updated": 1787952702,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -285830,7 +287410,7 @@
     "category": "Hardware",
     "date_posted": 1787869096,
     "date_updated": 1787869652,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -286268,7 +287848,7 @@
     "category": "Software",
     "date_posted": 1787788800,
     "date_updated": 1787848998,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -287885,7 +289465,7 @@
     "category": "Software",
     "date_posted": 1787772314,
     "date_updated": 1787772479,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -291065,7 +292645,7 @@
     "category": "Product",
     "date_posted": 1787614656,
     "date_updated": 1787614768,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -293880,7 +295460,7 @@
     "category": "Product",
     "date_posted": 1787361562,
     "date_updated": 1787361661,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -296562,7 +298142,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1787184000,
     "date_updated": 1787275213,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -303501,7 +305081,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1786972912,
     "date_updated": 1786973042,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -307210,7 +308790,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1786579200,
     "date_updated": 1786601603,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -307363,7 +308943,7 @@
     "category": "Product",
     "date_posted": 1786583342,
     "date_updated": 1786583524,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -307989,7 +309569,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1786545121,
     "date_updated": 1786545181,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -308008,7 +309588,7 @@
     "category": "Product",
     "date_posted": 1786545122,
     "date_updated": 1786545181,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -308065,7 +309645,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1786545121,
     "date_updated": 1786545181,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -311521,7 +313101,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1786141165,
     "date_updated": 1786142491,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -311855,7 +313435,7 @@
     "category": "Product",
     "date_posted": 1786141165,
     "date_updated": 1786141261,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -312495,7 +314075,7 @@
     "category": "Software",
     "date_posted": 1786065501,
     "date_updated": 1786065661,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -313361,7 +314941,7 @@
     "category": "Software",
     "date_posted": 1785979104,
     "date_updated": 1785979261,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -314535,7 +316115,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1785893052,
     "date_updated": 1785893230,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -315249,6 +316829,25 @@
     "category": "Hardware",
     "date_posted": 1785881200,
     "date_updated": 1785881343,
+    "active": false,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Lumentum",
+    "title": "Optical Verification Technician Intern/Co-op",
+    "url": "https://lumentum.wd5.myworkdayjobs.com/LITE/job/Canada---Ottawa-Bill-Leathem/Optical-Verification-Technician-Intern-Co-op_20261048",
+    "locations": [
+      "Ottawa, ON, Canada"
+    ],
+    "terms": [
+      "Fall 2026"
+    ],
+    "category": "Hardware",
+    "date_posted": 1785801600,
+    "date_updated": 1785881163,
     "active": false,
     "is_visible": true,
     "_sources": [
@@ -316139,7 +317738,7 @@
     "category": "Product",
     "date_posted": 1785835212,
     "date_updated": 1785835263,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -316348,7 +317947,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1785835210,
     "date_updated": 1785835263,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -316367,7 +317966,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1785835211,
     "date_updated": 1785835263,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -316462,7 +318061,7 @@
     "category": "Software",
     "date_posted": 1785824431,
     "date_updated": 1785825721,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -316538,7 +318137,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1785824410,
     "date_updated": 1785825721,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -316557,7 +318156,7 @@
     "category": "Software",
     "date_posted": 1785824415,
     "date_updated": 1785825721,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -318160,7 +319759,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1785766812,
     "date_updated": 1785767221,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -318179,7 +319778,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1785766812,
     "date_updated": 1785767221,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -319122,7 +320721,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1785737711,
     "date_updated": 1785739206,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -319160,7 +320759,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1785737711,
     "date_updated": 1785739179,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -319371,7 +320970,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1785737710,
     "date_updated": 1785738601,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -319390,7 +320989,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1785737702,
     "date_updated": 1785738601,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -319409,7 +321008,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1785737708,
     "date_updated": 1785738601,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -319466,7 +321065,7 @@
     "category": "Software",
     "date_posted": 1785737700,
     "date_updated": 1785738601,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -319485,7 +321084,7 @@
     "category": "Software",
     "date_posted": 1785737705,
     "date_updated": 1785738601,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -319504,7 +321103,7 @@
     "category": "Software",
     "date_posted": 1785737704,
     "date_updated": 1785738601,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -319637,7 +321236,7 @@
     "category": "Software",
     "date_posted": 1785737699,
     "date_updated": 1785738601,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -319656,7 +321255,7 @@
     "category": "Software",
     "date_posted": 1785737700,
     "date_updated": 1785738601,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -341823,25 +343422,6 @@
     "category": "AI/ML/Data",
     "date_posted": 1782983196,
     "date_updated": 1782983697,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Oracle",
-    "title": "Data Center Trainee",
-    "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/330606",
-    "locations": [
-      "Stamford, TX"
-    ],
-    "terms": [
-      "N/A"
-    ],
-    "category": "Hardware",
-    "date_posted": 1775599777,
-    "date_updated": 1782983341,
     "active": false,
     "is_visible": true,
     "_sources": [
@@ -364304,6 +365884,25 @@
     ]
   },
   {
+    "company_name": "Legrand North America",
+    "title": "Applied Data Analytics Intern",
+    "url": "https://jobs-legrand.icims.com/jobs/10117/job?mobile=true&needsRedirect=false",
+    "locations": [
+      "Syracuse, NY"
+    ],
+    "terms": [
+      "Summer 2026"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1779746684,
+    "date_updated": 1779835502,
+    "active": false,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
     "company_name": "Sun Life",
     "title": "Student \u2013 Associate Software Engineer - Mainframe",
     "url": "https://sunlife.wd3.myworkdayjobs.com/en-US/Campus/job/Waterloo-Ontario/Associate-Software-Engineer---Mainframe_JR00123927",
@@ -373789,6 +375388,25 @@
     "category": "AI/ML/Data",
     "date_posted": 1778825073,
     "date_updated": 1778825401,
+    "active": false,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Formlabs",
+    "title": "Hardware Systems Integration Intern",
+    "url": "https://careers.formlabs.com/job/7927471/apply/?gh_jid=7927471",
+    "locations": [
+      "Cambridge, MA"
+    ],
+    "terms": [
+      "Fall 2026"
+    ],
+    "category": "Hardware",
+    "date_posted": 1778807939,
+    "date_updated": 1778808061,
     "active": false,
     "is_visible": true,
     "_sources": [
@@ -396273,6 +397891,27 @@
     ]
   },
   {
+    "company_name": "Emerson Electric",
+    "title": "Software Engineering Intern",
+    "url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26004081",
+    "locations": [
+      "Austin, TX"
+    ],
+    "terms": [
+      "Summer 2026"
+    ],
+    "category": "Software",
+    "date_posted": 1776723454,
+    "date_updated": 1776724741,
+    "active": false,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
     "company_name": "Uber",
     "title": "PhD Software Engineer Intern",
     "url": "https://www.uber.com/global/en/careers/list/158579/",
@@ -397326,6 +398965,25 @@
     "category": "AI/ML/Data",
     "date_posted": 1776694050,
     "date_updated": 1776694357,
+    "active": false,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Cerence",
+    "title": "AI Intern",
+    "url": "https://cerence.wd5.myworkdayjobs.com/Cerence/job/Remote---USA/AI-Intern_R0005925",
+    "locations": [
+      "Remote in USA"
+    ],
+    "terms": [
+      "Summer 2026"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1776694169,
+    "date_updated": 1776694322,
     "active": false,
     "is_visible": true,
     "_sources": [
@@ -399892,7 +401550,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1776406269,
     "date_updated": 1776406681,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -403478,6 +405136,25 @@
     ]
   },
   {
+    "company_name": "Cadence Design Systems",
+    "title": "Software Intern",
+    "url": "https://cadence.wd1.myworkdayjobs.com/Univ_Careers/job/SAN-JOSE/Software-Intern_R54380",
+    "locations": [
+      "San Jose, CA"
+    ],
+    "terms": [
+      "Summer 2026"
+    ],
+    "category": "Software",
+    "date_posted": 1776204356,
+    "date_updated": 1776206713,
+    "active": false,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
     "company_name": "GHD",
     "title": "GIS Intern",
     "url": "https://ejov.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25763",
@@ -403808,6 +405485,25 @@
     ],
     "category": "AI/ML/Data",
     "date_posted": 1776175870,
+    "date_updated": 1776180071,
+    "active": false,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Pennsylvania State University",
+    "title": "Part-Time Research Assistant",
+    "url": "https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Part-Time-Research-Assistant---Astronomy-Department_REQ_0000077435-1",
+    "locations": [
+      "State College, PA"
+    ],
+    "terms": [
+      "N/A"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1776175819,
     "date_updated": 1776180071,
     "active": false,
     "is_visible": true,
@@ -404901,6 +406597,28 @@
     ],
     "category": "AI/ML/Data",
     "date_posted": 1776117848,
+    "date_updated": 1776120310,
+    "active": false,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "CME Group",
+    "title": "Quant Risk Management Intern",
+    "url": "https://cmegroup.wd1.myworkdayjobs.com/en-US/cme_careers/job/New-York---300-Vesey-Street/Quant-Risk-Management-Intern---Year-Round_34278",
+    "locations": [
+      "NYC"
+    ],
+    "terms": [
+      "Spring 2026",
+      "Summer 2026",
+      "Fall 2026",
+      "Winter 2026"
+    ],
+    "category": "Quant",
+    "date_posted": 1776117982,
     "date_updated": 1776120310,
     "active": false,
     "is_visible": true,
@@ -410265,63 +411983,6 @@
     ]
   },
   {
-    "company_name": "Speechmatics",
-    "title": "Software Engineer - Futurevoices",
-    "url": "https://job-boards.eu.greenhouse.io/speechmatics/jobs/4834542101",
-    "locations": [
-      "London, UK"
-    ],
-    "terms": [
-      "N/A"
-    ],
-    "category": "Software",
-    "date_posted": 1775599540,
-    "date_updated": 1775644201,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Speechmatics",
-    "title": "Software Engineer - Futurevoices",
-    "url": "https://job-boards.eu.greenhouse.io/speechmatics/jobs/4834548101",
-    "locations": [
-      "Cambridge, UK"
-    ],
-    "terms": [
-      "N/A"
-    ],
-    "category": "Software",
-    "date_posted": 1775599539,
-    "date_updated": 1775644201,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Johnson & Johnson",
-    "title": "Engineering Co-op",
-    "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Cincinnati-Ohio-United-States-of-America/Engineering-Co-op_R-063875",
-    "locations": [
-      "Cincinnati, OH"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Hardware",
-    "date_posted": 1775599743,
-    "date_updated": 1775643739,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
     "company_name": "ByteDance",
     "title": "Security Engineering Project - Watermark",
     "url": "https://jobs.bytedance.com/en/position/7625759034518128901/detail",
@@ -410372,1022 +412033,6 @@
     "category": "AI/ML/Data",
     "date_posted": 1775628284,
     "date_updated": 1775629261,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Intel",
-    "title": "Discrete Graphics Power Delivery Intern",
-    "url": "https://intel.wd1.myworkdayjobs.com/en-us/external/job/Canada-Toronto/Discrete-Graphics-Power-Delivery-Intern_JR0282669",
-    "locations": [
-      "Toronto, ON, Canada"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Hardware",
-    "date_posted": 1775610551,
-    "date_updated": 1775612881,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "ATPCO",
-    "title": "Data Analyst",
-    "url": "https://jobs.smartrecruiters.com/ATPCO1/744000119253267",
-    "locations": [
-      "Reston, VA"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "AI/ML/Data",
-    "date_posted": 1775610228,
-    "date_updated": 1775612252,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Sono Bello",
-    "title": "Intern SharePoint & Knowledge Management",
-    "url": "https://job-boards.greenhouse.io/sonobello/jobs/5180293008",
-    "locations": [
-      "Bellevue, WA"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "AI/ML/Data",
-    "date_posted": 1775610758,
-    "date_updated": 1775612210,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Rockwell Automation",
-    "title": "Intern Digital Client",
-    "url": "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Mequon-Wisconsin-United-States/Intern--Digital-Client_R26-1872-1",
-    "locations": [
-      "Mequon, WI"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Product",
-    "date_posted": 1775610507,
-    "date_updated": 1775612162,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Smith+Nephew",
-    "title": "Intern Data Analytics",
-    "url": "https://smithnephew.wd5.myworkdayjobs.com/External/job/Oklahoma-City-OK/Intern-Data-Analytics--Oklahoma-City-_R89648",
-    "locations": [
-      "Oklahoma City, OK"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "AI/ML/Data",
-    "date_posted": 1775610355,
-    "date_updated": 1775611801,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "SoFi",
-    "title": "Intern \u2013 Software Engineer",
-    "url": "https://www.sofi.com/careers/sofi-university/7581753003?gh_jid=7581753003",
-    "locations": [
-      "California"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Software",
-    "date_posted": 1775611431,
-    "date_updated": 1775611801,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Legrand North America",
-    "title": "Applied Data Analytics Intern",
-    "url": "https://jobs-legrand.icims.com/jobs/9986/job?mobile=true&needsRedirect=false",
-    "locations": [
-      "Syracuse, NY"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "AI/ML/Data",
-    "date_posted": 1775610435,
-    "date_updated": 1775611801,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "ArteraAI",
-    "title": "Software Engineer Intern",
-    "url": "https://jobs.lever.co/artera/e404f923-0387-4086-8ab0-55988a1564d0/apply",
-    "locations": [
-      "Remote in USA"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Software",
-    "date_posted": 1775599709,
-    "date_updated": 1775606041,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "The Walt Disney Company",
-    "title": "Machine Learning Engineer Intern",
-    "url": "https://disney.wd5.myworkdayjobs.com/disneycareer/job/Seattle-WA-USA/Machine-Learning-Engineer-Intern--Seattle--Summer-2026_10143620-1",
-    "locations": [
-      "Seattle, WA"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "AI/ML/Data",
-    "date_posted": 1775599806,
-    "date_updated": 1775605258,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Leidos",
-    "title": "Object-Oriented Developer Intern",
-    "url": "https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Object-Oriented-Developer-Intern_R-00180137",
-    "locations": [
-      "Remote in USA"
-    ],
-    "terms": [
-      "Spring 2026"
-    ],
-    "category": "Software",
-    "date_posted": 1775599876,
-    "date_updated": 1775605242,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "RTX",
-    "title": "Software Engineer Intern",
-    "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-FL-MELBOURNE-313--1344-S-Babcock-St--BLDG-313/Software-Engineering-Intern--Summer-2026---Onsite-_01832599",
-    "locations": [
-      "Melbourne, FL"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Software",
-    "date_posted": 1775599753,
-    "date_updated": 1775605233,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Santander",
-    "title": "Working Student Tax Reporting Solutions",
-    "url": "https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Mnchengladbach/Working-student-for-TAX-reporting-solutions--f-m-x-_Req1562305",
-    "locations": [
-      "Neukirchen-Vluyn, Germany"
-    ],
-    "terms": [
-      "N/A"
-    ],
-    "category": "AI/ML/Data",
-    "date_posted": 1775599578,
-    "date_updated": 1775605139,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Bank of Montreal",
-    "title": "Business Technology Analyst \u2013 Intern/Co-op",
-    "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Virtual-CA-USA/Business-Technology-Analyst--Summer-2026--Co-op-Intern----10-weeks_R260010619",
-    "locations": [
-      "California"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "AI/ML/Data",
-    "date_posted": 1775599484,
-    "date_updated": 1775605098,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Western Digital",
-    "title": "Intern - Surface Science & Analytical Research",
-    "url": "https://jobs.smartrecruiters.com/WesternDigital/744000119175242",
-    "locations": [
-      "San Jose, CA"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Hardware",
-    "date_posted": 1775599429,
-    "date_updated": 1775605080,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Actian",
-    "title": "Conversational AI & Agentic Support Automation Intern - Salesforce",
-    "url": "https://jobs.lever.co/actian/2c3aedad-c4fb-4a7a-8605-427c9b5cb9b9/apply",
-    "locations": [
-      "Remote in USA"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "AI/ML/Data",
-    "date_posted": 1775599533,
-    "date_updated": 1775604601,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Formlabs",
-    "title": "Hardware Systems Integration Intern",
-    "url": "https://careers.formlabs.com/job/7514061/apply/?gh_jid=7514061",
-    "locations": [
-      "Cambridge, MA"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Hardware",
-    "date_posted": 1775600593,
-    "date_updated": 1775604601,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Relay",
-    "title": "Sales Data & Analytics Intern",
-    "url": "https://job-boards.greenhouse.io/relaypro/jobs/7785660",
-    "locations": [
-      "Raleigh, NC"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "AI/ML/Data",
-    "date_posted": 1775600037,
-    "date_updated": 1775604601,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Lowe's",
-    "title": "Data Scientist - Launchpad",
-    "url": "https://lowes.wd5.myworkdayjobs.com/en-US/LWS_External_CS/job/Lowes-Charlotte-Technology-Hub-3505/Data-Scientist---Launchpad_JR-02476689",
-    "locations": [
-      "Charlotte, NC"
-    ],
-    "terms": [
-      "N/A"
-    ],
-    "category": "AI/ML/Data",
-    "date_posted": 1775599932,
-    "date_updated": 1775604424,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Anduril",
-    "title": "Software Engineer Intern",
-    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5071345007",
-    "locations": [
-      "Reston, VA"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Software",
-    "date_posted": 1775599956,
-    "date_updated": 1775603881,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Attentive",
-    "title": "AI Intern",
-    "url": "https://job-boards.greenhouse.io/attentive/jobs/4209296009",
-    "locations": [
-      "NYC"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Software",
-    "date_posted": 1775600282,
-    "date_updated": 1775603881,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "BigCommerce",
-    "title": "Intern \u2013 Software Engineering - TypeScript / Full Stack",
-    "url": "https://bigcommerce.wd12.myworkdayjobs.com/Commerce/job/US---GA---Atlanta-Office/Intern--Software-Engineering---Typescript---Full-Stack_JR102475",
-    "locations": [
-      "Atlanta, GA"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Software",
-    "date_posted": 1775599858,
-    "date_updated": 1775603835,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Intel",
-    "title": "Network Hardware Test and Automation Undergraduate Intern",
-    "url": "https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Oregon-Hillsboro/Network-Hardware-Test-and-Automation-Undergraduate-Intern_JR0282403",
-    "locations": [
-      "Hillsboro, OR"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Hardware",
-    "date_posted": 1775599846,
-    "date_updated": 1775603711,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Acxiom",
-    "title": "Intern Data Solution Developer",
-    "url": "https://acxiomllc.wd5.myworkdayjobs.com/AcxiomUSA/job/Conway/Intern---Data-Solution-Developer---Summer-2026_JR014044",
-    "locations": [
-      "Jacksonville, AR"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "AI/ML/Data",
-    "date_posted": 1775599785,
-    "date_updated": 1775603073,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Pennsylvania State University",
-    "title": "R&D Engineering Intern",
-    "url": "https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Summer-R---D-Engineering-Intern_REQ_0000077223-1",
-    "locations": [
-      "State College, PA"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "AI/ML/Data",
-    "date_posted": 1775599766,
-    "date_updated": 1775602971,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Fiserv",
-    "title": "Technology Intern",
-    "url": "https://fiserv.wd5.myworkdayjobs.com/ext/job/Fishers-Indiana/Technology---Summer-Intern_R-10373070",
-    "locations": [
-      "Fishers, IN"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Software",
-    "date_posted": 1775599717,
-    "date_updated": 1775602652,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Eulerity",
-    "title": "Mobile iOS Developer Intern",
-    "url": "https://job-boards.greenhouse.io/eulerity/jobs/4671025006",
-    "locations": [
-      "NYC"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Software",
-    "date_posted": 1775599848,
-    "date_updated": 1775602621,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Applied Materials",
-    "title": "AI Algorithm \u2013 Intern",
-    "url": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/AI-Algorithm---Intern_R2614626",
-    "locations": [
-      "Santa Clara, CA"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "AI/ML/Data",
-    "date_posted": 1775599830,
-    "date_updated": 1775602621,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Eulerity",
-    "title": "Android Developer Intern",
-    "url": "https://job-boards.greenhouse.io/eulerity/jobs/4671031006",
-    "locations": [
-      "NYC"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Software",
-    "date_posted": 1775599848,
-    "date_updated": 1775602621,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Pennsylvania State University",
-    "title": "Part-time Research Assistant",
-    "url": "https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Part-time-Research-Assistant_REQ_0000077263-1",
-    "locations": [
-      "State College, PA"
-    ],
-    "terms": [
-      "N/A"
-    ],
-    "category": "AI/ML/Data",
-    "date_posted": 1775599766,
-    "date_updated": 1775602621,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Progyny",
-    "title": "Clinical Programs-Product Intern",
-    "url": "https://progyny.wd5.myworkdayjobs.com/en-US/progyny/job/New-York-New-York/Clinical-Programs--Product-Intern_JR101027",
-    "locations": [
-      "NYC"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Product",
-    "date_posted": 1775599763,
-    "date_updated": 1775602621,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Lumentum",
-    "title": "Optical Verification Technician Intern/Co-op",
-    "url": "https://lumentum.wd5.myworkdayjobs.com/LITE/job/Canada---Ottawa-Bill-Leathem/Optical-Verification-Technician-Intern-Co-op_2026376",
-    "locations": [
-      "Ottawa, ON, Canada"
-    ],
-    "terms": [
-      "Summer 2026",
-      "Fall 2026",
-      "Winter 2026"
-    ],
-    "category": "Hardware",
-    "date_posted": 1775599802,
-    "date_updated": 1775602621,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Lumentum",
-    "title": "Field Application Engineer Intern",
-    "url": "https://lumentum.wd5.myworkdayjobs.com/LITE/job/USA---CA---San-Jose-Ridder/Field-Application-Engineer-Intern_2026409",
-    "locations": [
-      "San Jose, CA"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Hardware",
-    "date_posted": 1775599801,
-    "date_updated": 1775602621,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Cerence",
-    "title": "AI Intern",
-    "url": "https://cerence.wd5.myworkdayjobs.com/Cerence/job/Remote---USA/AI-Intern_R0005919",
-    "locations": [
-      "Remote in USA"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "AI/ML/Data",
-    "date_posted": 1775599755,
-    "date_updated": 1775602621,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "YMCA of Metropolitan Atlanta",
-    "title": "Analytics Intern - HR & Finance",
-    "url": "https://ymcaatlanta.wd1.myworkdayjobs.com/ymca-careers/job/Atlanta-GA/Analytics-Intern---HR---Finance_R0012285",
-    "locations": [
-      "Atlanta, GA"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "AI/ML/Data",
-    "date_posted": 1775599703,
-    "date_updated": 1775602621,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Wilbur-Ellis",
-    "title": "Branded Technologies Intern",
-    "url": "https://wilburellis.wd12.myworkdayjobs.com/wilbur-ellis/job/Woodland-South-California-United-States/Branded-Technologies-Intern--Woodland--CA----Summer--26_R1128",
-    "locations": [
-      "Woodland, CA"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Product",
-    "date_posted": 1775599730,
-    "date_updated": 1775602621,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Centific",
-    "title": "Speech Research Intern",
-    "url": "https://centific.wd1.myworkdayjobs.com/Centific_Global/job/Remote-Work-USA/Speech-research--Intern-_JR106879-1",
-    "locations": [
-      "Redmond, WA"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "AI/ML/Data",
-    "date_posted": 1775599375,
-    "date_updated": 1775601999,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Mackenzie Investments",
-    "title": "Intern Investment Management-MAS",
-    "url": "https://careersen-mackenzieinvestments.icims.com/jobs/5859/job?mobile=true&needsRedirect=false",
-    "locations": [
-      "Ontario, Canada"
-    ],
-    "terms": [
-      "Fall 2026",
-      "Winter 2026"
-    ],
-    "category": "AI/ML/Data",
-    "date_posted": 1775599484,
-    "date_updated": 1775601852,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Western Digital",
-    "title": "Intern - HAMR Component Testing",
-    "url": "https://jobs.smartrecruiters.com/WesternDigital/744000119177062",
-    "locations": [
-      "San Jose, CA"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Hardware",
-    "date_posted": 1775599429,
-    "date_updated": 1775601797,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Xylem",
-    "title": "Business Operations & Data Analyst Intern",
-    "url": "https://xylem.wd5.myworkdayjobs.com/en-US/xylem-careers/job/Charlotte-North-Carolina/Business-Operations---Data-Analyst-Intern_R47255-1",
-    "locations": [
-      "Charlotte, NC"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "AI/ML/Data",
-    "date_posted": 1775599674,
-    "date_updated": 1775601181,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "American Century Investments",
-    "title": "Quantitative Research Intern",
-    "url": "https://americancentury.wd5.myworkdayjobs.com/AmericanCenturyInvestments/job/New-York---330-Madison/Quantitative-Research-Intern_R0005419",
-    "locations": [
-      "NYC"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Quant",
-    "date_posted": 1775599682,
-    "date_updated": 1775601181,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Tandem Diabetes Care",
-    "title": "Quality Data Analyst Intern",
-    "url": "https://tandemdiabetes.wd12.myworkdayjobs.com/tandemdiabetes/job/California---Barnes/Quality-Data-Analyst-Intern_JR100975",
-    "locations": [
-      "San Diego, CA"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "AI/ML/Data",
-    "date_posted": 1775599606,
-    "date_updated": 1775601181,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Emerson Electric",
-    "title": "Software Engineering Intern",
-    "url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26004161",
-    "locations": [
-      "Austin, TX"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Hardware",
-    "date_posted": 1775599661,
-    "date_updated": 1775601181,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026",
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
-    "company_name": "Empower AI",
-    "title": "AI/ML Intern",
-    "url": "https://careers-empowerai.icims.com/jobs/8652/job?mobile=true&needsRedirect=false",
-    "locations": [
-      "Reston, VA"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "AI/ML/Data",
-    "date_posted": 1775599715,
-    "date_updated": 1775601181,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Rolls-Royce Motorcars",
-    "title": "Data Analytics Intern",
-    "url": "https://jobs.bmwgroup.com/job/Richmond-Hill-Data-Analytics-Intern-(12-Months)-ON/1381464133/?ats=successfactors",
-    "locations": [
-      "Vaughan, ON, Canada"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "AI/ML/Data",
-    "date_posted": 1775599658,
-    "date_updated": 1775601181,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Parsons",
-    "title": "AI Intern",
-    "url": "https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---CO-Westminster/AI-Intern_R179159",
-    "locations": [
-      "Westminster, CO"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "AI/ML/Data",
-    "date_posted": 1775599689,
-    "date_updated": 1775601181,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Phoenix Contact",
-    "title": "Product Engineering Intern",
-    "url": "https://job-boards.greenhouse.io/phoenixcontact/jobs/7692199003",
-    "locations": [
-      "Irvine, CA"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Hardware",
-    "date_posted": 1775599669,
-    "date_updated": 1775601181,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "CME Group",
-    "title": "Quant Risk Management Intern",
-    "url": "https://cmegroup.wd1.myworkdayjobs.com/en-US/cme_careers/job/New-York---300-Vesey-Street/Quant-Risk-Management-Intern---Year-Round_34255",
-    "locations": [
-      "NYC"
-    ],
-    "terms": [
-      "Winter 2026",
-      "Spring 2026",
-      "Summer 2026",
-      "Fall 2026"
-    ],
-    "category": "Quant",
-    "date_posted": 1775599604,
-    "date_updated": 1775601181,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "SRI International",
-    "title": "Intern",
-    "url": "https://careers-sri.icims.com/jobs/6369/job?mobile=true&needsRedirect=false",
-    "locations": [
-      "Menlo Park, CA"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "AI/ML/Data",
-    "date_posted": 1775599668,
-    "date_updated": 1775601181,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Cadence Design Systems",
-    "title": "Software Intern",
-    "url": "https://cadence.wd1.myworkdayjobs.com/Univ_Careers/job/SAN-JOSE/Software-Intern_R54240",
-    "locations": [
-      "San Jose, CA"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Software",
-    "date_posted": 1775599584,
-    "date_updated": 1775601002,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Amcor",
-    "title": "Business Intelligence Intern",
-    "url": "https://amcor.wd5.myworkdayjobs.com/amcor_external_career_site/job/AF-Oshkosh-Division-Head-Office-WI/Business-Intelligence-Intern_REQ_88866",
-    "locations": [
-      "Oshkosh, WI"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "AI/ML/Data",
-    "date_posted": 1775599567,
-    "date_updated": 1775601002,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "PatientPoint",
-    "title": "Application Security Analyst Intern",
-    "url": "https://job-boards.greenhouse.io/patientpoint/jobs/4654805005",
-    "locations": [
-      "Cincinnati, OH"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Software",
-    "date_posted": 1775599713,
-    "date_updated": 1775601002,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Rheem",
-    "title": "Commercial Product Management Intern",
-    "url": "https://hdde.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/3886",
-    "locations": [
-      "Lewisville, TX",
-      "Fort Smith, AR"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Product",
-    "date_posted": 1775599494,
-    "date_updated": 1775601002,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Copeland",
-    "title": "Technician Student - Technician Student",
-    "url": "https://copeland.wd5.myworkdayjobs.com/copeland_external_careers_page/job/Sidney-OH-USA/Technician-Student_JR113727",
-    "locations": [
-      "Bellefontaine, OH"
-    ],
-    "terms": [
-      "N/A"
-    ],
-    "category": "Hardware",
-    "date_posted": 1775599355,
-    "date_updated": 1775601002,
     "active": false,
     "is_visible": true,
     "_sources": [
