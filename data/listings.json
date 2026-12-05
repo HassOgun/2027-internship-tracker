@@ -1,5 +1,1275 @@
 [
   {
+    "company_name": "Snap",
+    "title": "Research Intern",
+    "url": "https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Bellevue-Washington/Research-Intern---UMAP-2027_R0047689",
+    "locations": [
+      "Bellevue, WA"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1796342400,
+    "date_updated": 1796437622,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Starfish Space",
+    "title": "Software Engineer Intern",
+    "url": "https://jobs.ashbyhq.com/starfish-space-inc/f45f0297-e21f-4c74-bf22-d8c30e72db9e/application?embed=true",
+    "locations": [
+      "Tukwila, WA"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Software",
+    "date_posted": 1796428800,
+    "date_updated": 1796436758,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Tencent",
+    "title": "Large Model Algorithm Researcher Intern",
+    "url": "https://tencent.wd1.myworkdayjobs.com/OA_Huoshui_Platform/job/US-California-Palo-Alto/Large-Model-Algorithm-Researcher-Intern_R108458",
+    "locations": [
+      "Palo Alto, CA"
+    ],
+    "terms": [
+      "N/A"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1796342400,
+    "date_updated": 1796436726,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Applied Materials",
+    "title": "Product Line Management Intern",
+    "url": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-Product-Line-Management-Intern--Bachelor-s--Santa-Clara--CA-_R2632872",
+    "locations": [
+      "Santa Clara, CA"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1796342400,
+    "date_updated": 1796436378,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "TerraPower",
+    "title": "Operations Technical Data Intern",
+    "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535630009",
+    "locations": [
+      "Everett, WA"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1796435851,
+    "date_updated": 1796436361,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Amazon",
+    "title": "Software Engineer Intern",
+    "url": "https://go.vansh.nyc/1T1",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1796425832,
+    "date_updated": 1796432865,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "TerraPower",
+    "title": "AI Developer Intern, Finance",
+    "url": "https://go.vansh.nyc/1T0",
+    "locations": [
+      "Bellevue, WA"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1796420948,
+    "date_updated": 1796431043,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "TerraPower",
+    "title": "AI Developer Intern, HR Technology and Workforce Intelligence",
+    "url": "https://go.vansh.nyc/1SX",
+    "locations": [
+      "Bellevue, WA"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1796419292,
+    "date_updated": 1796431020,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "W J Deutsch & Sons",
+    "title": "Cybersecurity Intern",
+    "url": "https://go.vansh.nyc/1SV",
+    "locations": [
+      "Stamford, CT"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1796308409,
+    "date_updated": 1796430933,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Teza Technologies",
+    "title": "Quantitative Research Intern",
+    "url": "https://go.vansh.nyc/1SW",
+    "locations": [
+      "Austin, TX"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1796342400,
+    "date_updated": 1796430933,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "DLH Corporation",
+    "title": "AI & Technology Support Intern",
+    "url": "https://go.vansh.nyc/1ST",
+    "locations": [
+      "Remote",
+      "United States"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1796408233,
+    "date_updated": 1796430932,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Teradyne",
+    "title": "Software Engineering Intern",
+    "url": "https://go.vansh.nyc/1SU",
+    "locations": [
+      "Tualatin, OR"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1796317032,
+    "date_updated": 1796430932,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "North Carolina's Electric Cooperatives",
+    "title": "Cybersecurity Intern",
+    "url": "https://go.vansh.nyc/1SR",
+    "locations": [
+      "Raleigh, NC"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1796429335,
+    "date_updated": 1796429437,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Hammond Power Solutions",
+    "title": "Simulation Platform Developer Co-op",
+    "url": "https://go.vansh.nyc/1SO",
+    "locations": [
+      "Guelph, Canada"
+    ],
+    "terms": [
+      "Winter"
+    ],
+    "category": "Other",
+    "date_posted": 1796428251,
+    "date_updated": 1796429287,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Hammond Power Solutions",
+    "title": "Software Developer Co-op, AI",
+    "url": "https://go.vansh.nyc/1SP",
+    "locations": [
+      "Guelph, Canada"
+    ],
+    "terms": [
+      "Winter"
+    ],
+    "category": "Other",
+    "date_posted": 1796428252,
+    "date_updated": 1796429287,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Rescale",
+    "title": "Agentic AI Solutions Intern",
+    "url": "https://go.vansh.nyc/1SH",
+    "locations": [
+      "Remote",
+      "United States"
+    ],
+    "terms": [
+      "Spring"
+    ],
+    "category": "Other",
+    "date_posted": 1796342400,
+    "date_updated": 1796429264,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "McKinstry",
+    "title": "Software Development Intern, AI",
+    "url": "https://go.vansh.nyc/1SL",
+    "locations": [
+      "Seattle, WA"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1796426657,
+    "date_updated": 1796429264,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Pacific Northwest National Laboratory",
+    "title": "Master's Intern - Chemical & Bio Processing",
+    "url": "https://careers.pnnl.gov/jobs/15398?icims=1&lang=en-us",
+    "locations": [
+      "United States"
+    ],
+    "terms": [
+      "N/A"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1796414700,
+    "date_updated": 1796429041,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "T-Mobile",
+    "title": "Software Engineering AI & Data Intelligence Intern",
+    "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Software-Engineering--AI---Data-Intelligence-Internship_REQ384364",
+    "locations": [
+      "Bellevue, WA"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Software",
+    "date_posted": 1796342400,
+    "date_updated": 1796429038,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Skanska",
+    "title": "Data Intern",
+    "url": "https://careers-skanska.icims.com/jobs/10788/job?mobile=true&needsRedirect=false",
+    "locations": [
+      "Charlotte, NC"
+    ],
+    "terms": [
+      "N/A"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1796342400,
+    "date_updated": 1796428982,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Honeywell",
+    "title": "Full Stack Data Engineer Co-op",
+    "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159301",
+    "locations": [
+      "Atlanta, GA"
+    ],
+    "terms": [
+      "N/A"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1796428629,
+    "date_updated": 1796428849,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Honeywell",
+    "title": "Data Engineer Intern - Data Engineering",
+    "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159289",
+    "locations": [
+      "Atlanta, GA"
+    ],
+    "terms": [
+      "N/A"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1796428628,
+    "date_updated": 1796428848,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Honeywell",
+    "title": "Data Science Engineer PhD Co-op",
+    "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159328",
+    "locations": [
+      "Atlanta, GA"
+    ],
+    "terms": [
+      "N/A"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1796428629,
+    "date_updated": 1796428847,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Xometry",
+    "title": "Marketing Analytics Intern",
+    "url": "https://job-boards.greenhouse.io/xometry/jobs/5317432007",
+    "locations": [
+      "Lexington, KY",
+      "North Bethesda, MD"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1796416065,
+    "date_updated": 1796428814,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "TerraPower",
+    "title": "AI Developer Intern - HR Technology & Workforce Intelligence",
+    "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535157009",
+    "locations": [
+      "Bellevue, WA"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Software",
+    "date_posted": 1796419292,
+    "date_updated": 1796428814,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "TerraPower",
+    "title": "AI Developer Intern - Finance",
+    "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535287009",
+    "locations": [
+      "Bellevue, WA"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Software",
+    "date_posted": 1796420948,
+    "date_updated": 1796428814,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "TerraPower",
+    "title": "Digital Twin Developer Intern",
+    "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535321009",
+    "locations": [
+      "Bellevue, WA"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Software",
+    "date_posted": 1796421579,
+    "date_updated": 1796428814,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Intel",
+    "title": "Research PhD Intern - AI Systems",
+    "url": "https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Oregon-Hillsboro/Research-PhD-Intern---AI-Systems_JR0289305",
+    "locations": [
+      "Hillsboro, OR"
+    ],
+    "terms": [
+      "N/A"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1796342400,
+    "date_updated": 1796428701,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "RaceTrac",
+    "title": "Data Governance Intern",
+    "url": "https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Data-Governance-Intern_R10021042",
+    "locations": [
+      "Atlanta, GA"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1796342400,
+    "date_updated": 1796428699,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "TikTok",
+    "title": "Product Operations Project Intern - Search Model Data",
+    "url": "https://lifeattiktok.com/search/7715241627905100037",
+    "locations": [
+      "San Jose, CA"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1796428495,
+    "date_updated": 1796428688,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Parsons",
+    "title": "Computer Engineering Intern",
+    "url": "https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---Remote-Any-Location/Computer-Engineering---Intern--Spring-2027-_R189303",
+    "locations": [
+      "Remote in USA"
+    ],
+    "terms": [
+      "Spring 2027"
+    ],
+    "category": "Software",
+    "date_posted": 1796342400,
+    "date_updated": 1796428681,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Parsons",
+    "title": "Data Science Intern",
+    "url": "https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---AL-Huntsville/Data-Science-Intern--Summer-2027-_R189304",
+    "locations": [
+      "Huntsville, AL"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1796342400,
+    "date_updated": 1796428622,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Huawei",
+    "title": "Engineer Intern - Research",
+    "url": "https://huaweicanada.recruitee.com/o/intern-engineer-research",
+    "locations": [
+      "Markham, ON, Canada"
+    ],
+    "terms": [
+      "N/A"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1796403738,
+    "date_updated": 1796428528,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Littelfuse",
+    "title": "Engineering Intern - Industrial Fuses",
+    "url": "https://littelfuse.wd1.myworkdayjobs.com/Littelfuse-University-Relations/job/Champaign---Oak-Street/New-Product-Development-Engineering-Intern_JR-113129",
+    "locations": [
+      "Champaign, IL"
+    ],
+    "terms": [
+      "N/A"
+    ],
+    "category": "Hardware",
+    "date_posted": 1796342400,
+    "date_updated": 1796428506,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "CIBC",
+    "title": "Payments Associate Intern - Master\u2019s Student - Alternate Solutions Group",
+    "url": "https://cibc.wd3.myworkdayjobs.com/campus/job/Toronto-ON/Payments--Alternate-Solutions-Group--Summer-2027-Associate_2619549",
+    "locations": [
+      "Toronto, ON, Canada"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Product",
+    "date_posted": 1796428376,
+    "date_updated": 1796428474,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Draper",
+    "title": "Machine Intelligence Intern",
+    "url": "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Machine-Intelligence-Intern--Summer-2027-_JR003212",
+    "locations": [
+      "Cambridge, MA",
+      "Remote in USA"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1796342400,
+    "date_updated": 1796428449,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Hammond Power Solutions",
+    "title": "Software Developer \u2013 AI Co-op",
+    "url": "https://recruiting.ultipro.ca/HAM5000HAMM/JobBoard/d886e470-2a21-498f-9532-54d7b09cb302/OpportunityDetail?opportunityId=2c69a2b5-1c1a-42cf-8ade-e9c1e0822ab6",
+    "locations": [
+      "Guelph, ON, Canada"
+    ],
+    "terms": [
+      "Winter 2027"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1796428252,
+    "date_updated": 1796428311,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "OCLC",
+    "title": "Software Engineer Intern",
+    "url": "https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Summer-Intern_R0003982",
+    "locations": [
+      "Dublin, OH"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Software",
+    "date_posted": 1796342400,
+    "date_updated": 1796428293,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Bloom Energy",
+    "title": "MLOps Software Engineer Intern",
+    "url": "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/MLOps-Software-Engineering-Intern--MS-PhD-_JR-25612",
+    "locations": [
+      "San Jose, CA"
+    ],
+    "terms": [
+      "N/A"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1796342400,
+    "date_updated": 1796428292,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Spotify",
+    "title": "Research Scientist Intern - Content Platform",
+    "url": "https://jobs.lever.co/spotify/a7434f24-4a92-4771-9a5e-82d3f73da02f/apply",
+    "locations": [
+      "London, UK"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1796428107,
+    "date_updated": 1796428285,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Spotify",
+    "title": "Research Scientist Intern - Personalization",
+    "url": "https://jobs.lever.co/spotify/e7f1ad5a-0cde-4c1b-ba0b-b8fcbde00304/apply",
+    "locations": [
+      "London, UK"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1796428114,
+    "date_updated": 1796428281,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Spotify",
+    "title": "Research Scientist Intern - Personalization",
+    "url": "https://jobs.lever.co/spotify/47c5651e-c37c-4bcd-bee5-2a1e701b0c94/apply",
+    "locations": [
+      "NYC"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1796428111,
+    "date_updated": 1796428280,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Texas Instruments",
+    "title": "Magnetics Systems Engineer Intern",
+    "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016327",
+    "locations": [
+      "Santa Clara, CA"
+    ],
+    "terms": [
+      "N/A"
+    ],
+    "category": "Hardware",
+    "date_posted": 1796428104,
+    "date_updated": 1796428279,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Spotify",
+    "title": "Research Scientist Intern - Content Platform",
+    "url": "https://jobs.lever.co/spotify/c71bde83-3569-4602-95ef-8bd438f24e56/apply",
+    "locations": [
+      "NYC"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1796428108,
+    "date_updated": 1796428279,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Bloom Energy",
+    "title": "Data Science Intern - Edge AI / Model Optimization - Master's/PhD",
+    "url": "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/Data-Science-Intern--Edge-AI---Model-Optimization--MS-PhD-_JR-25614",
+    "locations": [
+      "San Jose, CA"
+    ],
+    "terms": [
+      "N/A"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1796342400,
+    "date_updated": 1796428264,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Hammond Power Solutions",
+    "title": "Simulation Platform Developer Co-op",
+    "url": "https://recruiting.ultipro.ca/HAM5000HAMM/JobBoard/d886e470-2a21-498f-9532-54d7b09cb302/OpportunityDetail?opportunityId=9c46ab82-0c7f-409b-82df-c1360984d7d5",
+    "locations": [
+      "Guelph, ON, Canada"
+    ],
+    "terms": [
+      "Winter 2027"
+    ],
+    "category": "Software",
+    "date_posted": 1796428251,
+    "date_updated": 1796428264,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "OCLC",
+    "title": "Test Engineer Intern",
+    "url": "https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Test-Engineer-Intern_R0003980",
+    "locations": [
+      "Dublin, OH"
+    ],
+    "terms": [
+      "N/A"
+    ],
+    "category": "Software",
+    "date_posted": 1796342400,
+    "date_updated": 1796428264,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "NCR Voyix",
+    "title": "Software Engineer Intern",
+    "url": "https://ncr.wd1.myworkdayjobs.com/ext_us/job/ATLANTA-GA-USA/Software-Engineer-Intern--_R0158553-3",
+    "locations": [
+      "Atlanta, GA"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Software",
+    "date_posted": 1796342400,
+    "date_updated": 1796428264,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Applied Materials",
+    "title": "Systems Engineering Intern - Optics",
+    "url": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Systems-Engineering-Intern---Optics_R2634526",
+    "locations": [
+      "Santa Clara, CA"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Hardware",
+    "date_posted": 1796342400,
+    "date_updated": 1796428105,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "University Corporation for Atmospheric Research",
+    "title": "Student Intern",
+    "url": "https://ucar.wd5.myworkdayjobs.com/UCAR_Careers/job/Boulder-CO/XMLNAME-2027-NSF-Unidata-Student-Intern_REQ-2026-252-1",
+    "locations": [
+      "Remote in USA",
+      "Boulder, CO"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Software",
+    "date_posted": 1796342400,
+    "date_updated": 1796428102,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Coherent",
+    "title": "Electrical Engineer Intern",
+    "url": "https://hcwp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2016423",
+    "locations": [
+      "Fremont, CA"
+    ],
+    "terms": [
+      "Spring 2027",
+      "Summer 2027"
+    ],
+    "category": "Hardware",
+    "date_posted": 1796427971,
+    "date_updated": 1796428082,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "General Motors",
+    "title": "AI Acceleration Engineering Intern",
+    "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---AI-Acceleration-Engineering_JR-202625048",
+    "locations": [
+      "Warren, MI"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1796342400,
+    "date_updated": 1796427958,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Code Metal",
+    "title": "Research Intern - Formal Methods",
+    "url": "https://jobs.ashbyhq.com/code-metal/11142e81-d4ef-47cd-a1e7-70e650c68fad/application?embed=true",
+    "locations": [
+      "Boston, MA",
+      "SF"
+    ],
+    "terms": [
+      "N/A"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1796342400,
+    "date_updated": 1796427903,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Kawartha Dairy",
+    "title": "Sales Analytics Student Intern - Sales Strategy & Business Analytics",
+    "url": "https://kawartha.bamboohr.com/careers/694/",
+    "locations": [
+      "Kawartha Lakes, ON, Canada"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1796427673,
+    "date_updated": 1796427759,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Lazard",
+    "title": "Data Governance Intern",
+    "url": "https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardProfessionalCareers/job/6894",
+    "locations": [
+      "NYC"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1796427664,
+    "date_updated": 1796427758,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Tactile Medical",
+    "title": "Data Analytics Intern - Enablement",
+    "url": "https://job-boards.greenhouse.io/tactilemedical/jobs/4531456009",
+    "locations": [
+      "Minneapolis, MN"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1796418942,
+    "date_updated": 1796427757,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Rivian and Volkswagen Group Technologies",
+    "title": "Mechanical Lab Engineering Intern",
+    "url": "https://jobs.ashbyhq.com/rivianvw.tech/69cf5348-3371-44b5-88ad-796c5fc61a61/application?embed=true",
+    "locations": [
+      "Palo Alto, CA"
+    ],
+    "terms": [
+      "Summer 2027",
+      "Fall 2027"
+    ],
+    "category": "Hardware",
+    "date_posted": 1796342400,
+    "date_updated": 1796427726,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Tactile Medical",
+    "title": "Digital Firmware Engineer Intern",
+    "url": "https://job-boards.greenhouse.io/tactilemedical/jobs/4533268009",
+    "locations": [
+      "Minneapolis, MN"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Hardware",
+    "date_posted": 1796422719,
+    "date_updated": 1796427726,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027",
+      "applyguy-2027"
+    ]
+  },
+  {
+    "company_name": "Tactile Medical",
+    "title": "Salesforce Software Engineer Intern",
+    "url": "https://job-boards.greenhouse.io/tactilemedical/jobs/4530529009",
+    "locations": [
+      "Minneapolis, MN"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Software",
+    "date_posted": 1796423443,
+    "date_updated": 1796427726,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027",
+      "applyguy-2027"
+    ]
+  },
+  {
+    "company_name": "USAFacts",
+    "title": "Graduate Research and Data Analyst Intern",
+    "url": "https://job-boards.greenhouse.io/usafacts/jobs/4532708009",
+    "locations": [
+      "Bellevue, WA"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1796414555,
+    "date_updated": 1796427616,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Rescale",
+    "title": "Software Engineer Intern - AI",
+    "url": "https://jobs.ashbyhq.com/rescale/bd05ed91-5452-4e83-8698-f1445aa50912/application?embed=true",
+    "locations": [
+      "Remote in USA"
+    ],
+    "terms": [
+      "N/A"
+    ],
+    "category": "Software",
+    "date_posted": 1796342400,
+    "date_updated": 1796427581,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Rescale",
+    "title": "Agentic AI Solutions Intern",
+    "url": "https://jobs.ashbyhq.com/rescale/c89075b5-eee3-4fbd-b104-ac25ae26e4d3/application?embed=true",
+    "locations": [
+      "Remote in USA"
+    ],
+    "terms": [
+      "Spring 2027"
+    ],
+    "category": "Software",
+    "date_posted": 1796342400,
+    "date_updated": 1796427579,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Tanium",
+    "title": "Product Management Intern",
+    "url": "https://job-boards.greenhouse.io/tanium/jobs/8181019",
+    "locations": [
+      "Durham, NC",
+      "Walnut Creek, CA",
+      "Bellevue, WA",
+      "Addison, TX"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Product",
+    "date_posted": 1796408836,
+    "date_updated": 1796427553,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Ambiq",
+    "title": "Verification Engineer Intern",
+    "url": "https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469655009",
+    "locations": [
+      "Austin, TX"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Hardware",
+    "date_posted": 1796403123,
+    "date_updated": 1796427224,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Crane Co.",
+    "title": "Software Engineer Intern",
+    "url": "https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Software-Engineering-Intern_JR103036",
+    "locations": [
+      "Lynnwood, WA"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Software",
+    "date_posted": 1796342400,
+    "date_updated": 1796427211,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
     "company_name": "First Financial Bank",
     "title": "Advanced Analytics & Product Delivery Intern",
     "url": "https://bankatfirst.wd1.myworkdayjobs.com/ffb/job/OH---Cincinnati---Pictoria-Dr/Intern--Advance-Analytics---Product-Delivery_R9461",
@@ -93,7 +1363,9 @@
     "active": true,
     "is_visible": true,
     "_sources": [
-      "simplify-2026"
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
     ]
   },
   {
@@ -112,7 +1384,9 @@
     "active": true,
     "is_visible": true,
     "_sources": [
-      "simplify-2026"
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
     ]
   },
   {
@@ -305,7 +1579,9 @@
     "active": true,
     "is_visible": true,
     "_sources": [
-      "simplify-2026"
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
     ]
   },
   {
@@ -1628,7 +2904,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1796353606,
     "date_updated": 1796353767,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -1985,6 +3261,25 @@
     ]
   },
   {
+    "company_name": "Air Combat Effectiveness Consulting Group, LLC",
+    "title": "AI Application Developer Intern-Part Time",
+    "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4712568",
+    "locations": [
+      "Manchester, NH"
+    ],
+    "terms": [
+      "Not specified"
+    ],
+    "category": "Software Engineering",
+    "date_posted": 1796342400,
+    "date_updated": 1796342400,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "applyguy-2027"
+    ]
+  },
+  {
     "company_name": "Amazon",
     "title": "Software Engineering Intern",
     "url": "https://www.amazon.jobs/en/jobs/10621267/software-engineering-intern",
@@ -2009,6 +3304,25 @@
     "url": "https://arkbluecross.wd1.myworkdayjobs.com/abcbs_external_careers/job/Little-Rock-AR/Data-Engineer-Intern_R0013896",
     "locations": [
       "Little Rock, AR"
+    ],
+    "terms": [
+      "Not specified"
+    ],
+    "category": "Software Engineering",
+    "date_posted": 1796342400,
+    "date_updated": 1796342400,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "applyguy-2027"
+    ]
+  },
+  {
+    "company_name": "Bloomenergy",
+    "title": "MLOps Software Engineering Intern (MS/PhD)",
+    "url": "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/MLOps-Software-Engineering-Intern--MS-PhD-_JR-25612",
+    "locations": [
+      "San Jose, CA"
     ],
     "terms": [
       "Not specified"
@@ -2137,6 +3451,63 @@
     ]
   },
   {
+    "company_name": "TerraPower LLC.",
+    "title": "Digital Twin Developer Intern",
+    "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535321009",
+    "locations": [
+      "Bellevue, WA"
+    ],
+    "terms": [
+      "Not specified"
+    ],
+    "category": "Software Engineering",
+    "date_posted": 1796342400,
+    "date_updated": 1796342400,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "applyguy-2027"
+    ]
+  },
+  {
+    "company_name": "TerraPower LLC.",
+    "title": "AI Developer Intern - Finance",
+    "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535287009",
+    "locations": [
+      "Bellevue, WA"
+    ],
+    "terms": [
+      "Not specified"
+    ],
+    "category": "Software Engineering",
+    "date_posted": 1796342400,
+    "date_updated": 1796342400,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "applyguy-2027"
+    ]
+  },
+  {
+    "company_name": "TerraPower LLC.",
+    "title": "AI Developer Intern - HR Technology & Workforce Intelligence",
+    "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535157009",
+    "locations": [
+      "Bellevue, WA"
+    ],
+    "terms": [
+      "Not specified"
+    ],
+    "category": "Software Engineering",
+    "date_posted": 1796342400,
+    "date_updated": 1796342400,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "applyguy-2027"
+    ]
+  },
+  {
     "company_name": "The Hartford",
     "title": "Tech & Data Program Summer 2027 - Data Engineer Intern (Chicago)",
     "url": "https://thehartford.wd5.myworkdayjobs.com/careers_restricted/job/Chicago-IL/Tech---Data-Program-Summer-2027---Data-Engineer-Intern--Chicago-_R2626650-1",
@@ -2199,6 +3570,25 @@
     "url": "https://trekbikes.wd1.myworkdayjobs.com/trek/job/Waterloo-Wisconsin/Software-Delivery-Intern_Trek116085",
     "locations": [
       "Waterloo, WI"
+    ],
+    "terms": [
+      "Not specified"
+    ],
+    "category": "Software Engineering",
+    "date_posted": 1796342400,
+    "date_updated": 1796342400,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "applyguy-2027"
+    ]
+  },
+  {
+    "company_name": "Usfoods",
+    "title": "Intern \u2013 Application Developer (Hybrid: Onsite & Remote)",
+    "url": "https://usfoods.wd1.myworkdayjobs.com/usfoodscareersexternal/job/Rosemont-IL/Intern---Application-Developer--Hybrid--Onsite---Remote-_R284447",
+    "locations": [
+      "Rosemont, IL"
     ],
     "terms": [
       "Not specified"
@@ -14879,7 +16269,7 @@
     "category": "Software",
     "date_posted": 1796083200,
     "date_updated": 1796169133,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026",
@@ -18886,7 +20276,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1796124784,
     "date_updated": 1796124964,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -18905,7 +20295,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1796124783,
     "date_updated": 1796124809,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -21555,9 +22945,9 @@
   {
     "company_name": "ENFOS, Inc.",
     "title": "Software Engineer Intern (Summer 2027)",
-    "url": "https://apply.workable.com/j/CA15908E0A",
+    "url": "https://apply.workable.com/enfos-inc/j/CA15908E0A/",
     "locations": [
-      "Chicago, IL"
+      "Durham, NC"
     ],
     "terms": [
       "Summer 2027"
@@ -21596,6 +22986,63 @@
     "url": "https://lnw.wd5.myworkdayjobs.com/lightwonderexternalcareers/job/Las-Vegas-NV/Intern-Software-Engineering_R322982",
     "locations": [
       "Las Vegas, NV"
+    ],
+    "terms": [
+      "Not specified"
+    ],
+    "category": "Software Engineering",
+    "date_posted": 1796083200,
+    "date_updated": 1796083200,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "applyguy-2027"
+    ]
+  },
+  {
+    "company_name": "Microsoft",
+    "title": "Software Engineer: Fullstack Product (Web + Services)  Intern Opportunities for University Students,",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393556922922",
+    "locations": [
+      "United States, Washington, Redmond"
+    ],
+    "terms": [
+      "Not specified"
+    ],
+    "category": "Software Engineering",
+    "date_posted": 1796083200,
+    "date_updated": 1796083200,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "applyguy-2027"
+    ]
+  },
+  {
+    "company_name": "Microsoft",
+    "title": "Software Engineer: Cloud & Distributed Backend Intern Opportunities for University Students, Redmond",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393556922923",
+    "locations": [
+      "United States, Washington, Redmond"
+    ],
+    "terms": [
+      "Not specified"
+    ],
+    "category": "Software Engineering",
+    "date_posted": 1796083200,
+    "date_updated": 1796083200,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "applyguy-2027"
+    ]
+  },
+  {
+    "company_name": "Microsoft",
+    "title": "Software Engineer: AI/ML & LLM Intern Opportunities for University Students, Redmond",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393556922929",
+    "locations": [
+      "United States, Washington, Redmond"
     ],
     "terms": [
       "Not specified"
@@ -26065,6 +27512,25 @@
     ],
     "terms": [
       "Not specified"
+    ],
+    "category": "Software Engineering",
+    "date_posted": 1795996800,
+    "date_updated": 1795996800,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "applyguy-2027"
+    ]
+  },
+  {
+    "company_name": "Walmart",
+    "title": "Summer 2027 Intern:: Software Engineer II",
+    "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-ISD-Office---DGTC-AR-BENTONVILLE-Home-Office/Summer-2027-Intern---Software-Engineer-II_R-2630029-1",
+    "locations": [
+      "(USA) ISD Office"
+    ],
+    "terms": [
+      "Summer 2027"
     ],
     "category": "Software Engineering",
     "date_posted": 1795996800,
@@ -34494,7 +35960,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1795659939,
     "date_updated": 1795660021,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -44944,7 +46410,7 @@
     "category": "Software",
     "date_posted": 1795402070,
     "date_updated": 1795402110,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -45625,7 +47091,7 @@
     "category": "Software",
     "date_posted": 1794924471,
     "date_updated": 1795391363,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -45900,7 +47366,7 @@
     "category": "Hardware",
     "date_posted": 1795360645,
     "date_updated": 1795360696,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026",
@@ -51800,7 +53266,7 @@
     "category": "Hardware",
     "date_posted": 1795181407,
     "date_updated": 1795187523,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -54788,7 +56254,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1795129523,
     "date_updated": 1795130504,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -59834,6 +61300,25 @@
     ]
   },
   {
+    "company_name": "Microsoft",
+    "title": "Research Intern - AI Software Systems",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557075527",
+    "locations": [
+      "United States, Washington, Redmond"
+    ],
+    "terms": [
+      "Not specified"
+    ],
+    "category": "Software Engineering",
+    "date_posted": 1794960000,
+    "date_updated": 1794960000,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "applyguy-2027"
+    ]
+  },
+  {
     "company_name": "Samsung Semiconductor",
     "title": "Intern, SSD Firmware Engineer",
     "url": "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8208662003",
@@ -62262,7 +63747,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1794900567,
     "date_updated": 1794900602,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -62956,6 +64441,25 @@
     ],
     "terms": [
       "Summer 2027"
+    ],
+    "category": "Software Engineering",
+    "date_posted": 1794873600,
+    "date_updated": 1794873600,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "applyguy-2027"
+    ]
+  },
+  {
+    "company_name": "Microsoft",
+    "title": "Research Intern - Firmware Security",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557075140",
+    "locations": [
+      "United States, Washington, Redmond"
+    ],
+    "terms": [
+      "Not specified"
     ],
     "category": "Software Engineering",
     "date_posted": 1794873600,
@@ -63797,7 +65301,7 @@
     "category": "Software",
     "date_posted": 1794870538,
     "date_updated": 1794870597,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -70172,7 +71676,7 @@
   {
     "company_name": "BorgWarner",
     "title": "Software Test Intern",
-    "url": "https://borgwarner.wd5.myworkdayjobs.com/borgwarner_careers/job/Auburn-Hills---Michigan---USA/Software-Test-Intern_R2026-4385-1",
+    "url": "https://go.vansh.nyc/1jb",
     "locations": [
       "Auburn Hills, MI"
     ],
@@ -70186,8 +71690,7 @@
     "is_visible": true,
     "_sources": [
       "vanshb03-2026",
-      "vanshb03-2027",
-      "applyguy-2027"
+      "vanshb03-2027"
     ]
   },
   {
@@ -70863,7 +72366,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1794555446,
     "date_updated": 1794555542,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -71848,7 +73351,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1794537318,
     "date_updated": 1794537364,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -72217,6 +73720,25 @@
     "url": "https://martinmarietta.wd5.myworkdayjobs.com/Martin_Marietta_Careers/job/Raleigh-NC/Intern--Software-Data-Integration-Engineer_JR024146",
     "locations": [
       "Raleigh, NC"
+    ],
+    "terms": [
+      "Not specified"
+    ],
+    "category": "Software Engineering",
+    "date_posted": 1794528000,
+    "date_updated": 1794528000,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "applyguy-2027"
+    ]
+  },
+  {
+    "company_name": "Microsoft",
+    "title": "Research Intern - MSR Software-Hardware Co-design",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557073455",
+    "locations": [
+      "United States, Washington, Redmond"
     ],
     "terms": [
       "Not specified"
@@ -75982,7 +77504,7 @@
     "category": "Software",
     "date_posted": 1794470231,
     "date_updated": 1794470239,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -91087,7 +92609,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1794235776,
     "date_updated": 1794239102,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -93777,7 +95299,7 @@
     "category": "Product",
     "date_posted": 1794017714,
     "date_updated": 1794017715,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026",
@@ -93798,7 +95320,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1794017714,
     "date_updated": 1794017715,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -93817,7 +95339,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1794017715,
     "date_updated": 1794017715,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -94985,7 +96507,7 @@
     "category": "Product",
     "date_posted": 1793989800,
     "date_updated": 1794006722,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -97555,7 +99077,7 @@
     "category": "Product",
     "date_posted": 1793961294,
     "date_updated": 1793961362,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026",
@@ -103485,7 +105007,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1793846226,
     "date_updated": 1793846343,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -104599,63 +106121,6 @@
     ]
   },
   {
-    "company_name": "Apex Technology, Inc.",
-    "title": "Software Engineering Internship, Test & Automation (Summer 2027)",
-    "url": "https://jobs.ashbyhq.com/apex-technology-inc/692bb497-59ba-44df-bacf-fffd2f7c6344",
-    "locations": [
-      "Los Angeles, CA"
-    ],
-    "terms": [
-      "Summer 2027"
-    ],
-    "category": "Software Engineering",
-    "date_posted": 1793836800,
-    "date_updated": 1793836800,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "applyguy-2027"
-    ]
-  },
-  {
-    "company_name": "Apex Technology, Inc.",
-    "title": "Software Engineering Internship, Embedded Systems (Spring or Summer 2027)",
-    "url": "https://jobs.ashbyhq.com/apex-technology-inc/4203604c-2330-4c89-8432-37af718a6bda",
-    "locations": [
-      "Los Angeles, CA"
-    ],
-    "terms": [
-      "Summer 2027"
-    ],
-    "category": "Software Engineering",
-    "date_posted": 1793836800,
-    "date_updated": 1793836800,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "applyguy-2027"
-    ]
-  },
-  {
-    "company_name": "Apex Technology, Inc.",
-    "title": "Ground Software Engineering Internship (Spring or Summer 2027)",
-    "url": "https://jobs.ashbyhq.com/apex-technology-inc/2d5ad921-241f-4e7a-b9ff-9d01763da88c",
-    "locations": [
-      "Los Angeles, CA"
-    ],
-    "terms": [
-      "Summer 2027"
-    ],
-    "category": "Software Engineering",
-    "date_posted": 1793836800,
-    "date_updated": 1793836800,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "applyguy-2027"
-    ]
-  },
-  {
     "company_name": "DwyerOmega",
     "title": "Software Engineering Intern",
     "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4640548",
@@ -104680,25 +106145,6 @@
     "url": "https://job-boards.greenhouse.io/hearst/jobs/4466334009",
     "locations": [
       "Carmel, IN"
-    ],
-    "terms": [
-      "Not specified"
-    ],
-    "category": "Software Engineering",
-    "date_posted": 1793836800,
-    "date_updated": 1793836800,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "applyguy-2027"
-    ]
-  },
-  {
-    "company_name": "Nooks",
-    "title": "Software Engineer, Intern",
-    "url": "https://jobs.ashbyhq.com/nooks/ae2fb7a5-d854-48a3-9948-9585143602eb",
-    "locations": [
-      "San Francisco, CA"
     ],
     "terms": [
       "Not specified"
@@ -104808,25 +106254,6 @@
     ]
   },
   {
-    "company_name": "Shield",
-    "title": "June 2027 Co-Op - Software Engineer Intern",
-    "url": "https://jobs.ashbyhq.com/shield/a28e047a-ee12-452c-883b-ecd995d1b6b2",
-    "locations": [
-      "Dallas, TX"
-    ],
-    "terms": [
-      "2027"
-    ],
-    "category": "Software Engineering",
-    "date_posted": 1793836800,
-    "date_updated": 1793836800,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "applyguy-2027"
-    ]
-  },
-  {
     "company_name": "Student Program Job Board",
     "title": "Software Development Engineer Internship - St. Louis, MO",
     "url": "https://job-boards.greenhouse.io/studentprogram/jobs/5286753007",
@@ -104856,44 +106283,6 @@
       "Not specified"
     ],
     "category": "Software Engineering",
-    "date_posted": 1793836800,
-    "date_updated": 1793836800,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "applyguy-2027"
-    ]
-  },
-  {
-    "company_name": "Vizient",
-    "title": "2027 Summer Internship - Product Operations Metrics & Reporting",
-    "url": "https://vizient.wd1.myworkdayjobs.com/vizient_careers/job/Irving-TX-75062-Vizient-Corporate-HQ/XMLNAME-2027-Summer-Internship---Product-Operations-Metrics---Reporting_36053R-1",
-    "locations": [
-      "Irving, TX 75062 Vizient Corporate HQ"
-    ],
-    "terms": [
-      "Summer 2027"
-    ],
-    "category": "Product",
-    "date_posted": 1793836800,
-    "date_updated": 1793836800,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "applyguy-2027"
-    ]
-  },
-  {
-    "company_name": "Vizient",
-    "title": "2027 Summer Internship - Product Operations",
-    "url": "https://vizient.wd1.myworkdayjobs.com/vizient_careers/job/Irving-TX-75062-Vizient-Corporate-HQ/XMLNAME-2027-Summer-Internship---Product-Operations_36065R",
-    "locations": [
-      "Irving, TX 75062 Vizient Corporate HQ"
-    ],
-    "terms": [
-      "Summer 2027"
-    ],
-    "category": "Product",
     "date_posted": 1793836800,
     "date_updated": 1793836800,
     "active": true,
@@ -129433,7 +130822,7 @@
     "category": "Product",
     "date_posted": 1793063485,
     "date_updated": 1793263182,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -131904,7 +133293,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1793145600,
     "date_updated": 1793225606,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026",
@@ -135262,7 +136651,7 @@
     "category": "Software",
     "date_posted": 1793149905,
     "date_updated": 1793149982,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026",
@@ -153055,7 +154444,7 @@
     "category": "Hardware",
     "date_posted": 1791936000,
     "date_updated": 1792771569,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -173010,7 +174399,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1792114830,
     "date_updated": 1792114935,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -175080,7 +176469,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1792027475,
     "date_updated": 1792027655,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -175291,7 +176680,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1792017649,
     "date_updated": 1792017732,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -175310,7 +176699,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1792017647,
     "date_updated": 1792017732,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -177550,7 +178939,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1791942515,
     "date_updated": 1791942662,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -182599,7 +183988,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1791594738,
     "date_updated": 1791594901,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -183294,7 +184683,7 @@
     "category": "Product",
     "date_posted": 1791584202,
     "date_updated": 1791584955,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -183313,7 +184702,7 @@
     "category": "Product",
     "date_posted": 1791584202,
     "date_updated": 1791584954,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -184767,7 +186156,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1791526546,
     "date_updated": 1791526681,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -186757,7 +188146,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1791450861,
     "date_updated": 1791450902,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -186968,7 +188357,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1791422030,
     "date_updated": 1791422646,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -217484,7 +218873,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1790115275,
     "date_updated": 1790115482,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -218394,7 +219783,7 @@
     "category": "Software",
     "date_posted": 1790029561,
     "date_updated": 1790040061,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -224526,7 +225915,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1789694014,
     "date_updated": 1789694111,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -224545,7 +225934,7 @@
     "category": "Software",
     "date_posted": 1789693685,
     "date_updated": 1789694049,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -230590,7 +231979,7 @@
     "category": "Quant",
     "date_posted": 1789521006,
     "date_updated": 1789521391,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -231467,7 +232856,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1789430400,
     "date_updated": 1789512661,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -231755,7 +233144,7 @@
     "category": "Quant",
     "date_posted": 1789510633,
     "date_updated": 1789512234,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -241471,7 +242860,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1789084800,
     "date_updated": 1789165830,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -251622,7 +253011,7 @@
     "category": "Product",
     "date_posted": 1788934819,
     "date_updated": 1788934903,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -265275,7 +266664,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1786112667,
     "date_updated": 1788483801,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -265405,7 +266794,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1785893037,
     "date_updated": 1788474981,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -265500,7 +266889,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1785824409,
     "date_updated": 1788473001,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -266162,7 +267551,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1781503957,
     "date_updated": 1788459682,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -266181,7 +267570,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1781503898,
     "date_updated": 1788459682,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -266257,7 +267646,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1777425028,
     "date_updated": 1788459682,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -266276,7 +267665,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1776849038,
     "date_updated": 1788459682,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -266524,7 +267913,7 @@
     "category": "Product",
     "date_posted": 1781503911,
     "date_updated": 1788457158,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -270141,7 +271530,7 @@
     "category": "Product",
     "date_posted": 1788401639,
     "date_updated": 1788414127,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -273962,7 +275351,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1788335017,
     "date_updated": 1788335101,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -285391,7 +286780,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1788152841,
     "date_updated": 1788152941,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -285410,7 +286799,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1788152841,
     "date_updated": 1788152941,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -290889,7 +292278,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1787704451,
     "date_updated": 1787704580,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -293244,7 +294633,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1787614654,
     "date_updated": 1787614768,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -293263,7 +294652,7 @@
     "category": "Product",
     "date_posted": 1787614656,
     "date_updated": 1787614768,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -293282,7 +294671,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1787614655,
     "date_updated": 1787614768,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -293301,7 +294690,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1787614656,
     "date_updated": 1787614768,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -293320,7 +294709,7 @@
     "category": "Product",
     "date_posted": 1787614656,
     "date_updated": 1787614768,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -296116,7 +297505,7 @@
     "category": "Product",
     "date_posted": 1787361563,
     "date_updated": 1787361661,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -296135,7 +297524,7 @@
     "category": "Product",
     "date_posted": 1787361562,
     "date_updated": 1787361661,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -298001,7 +299390,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1787305806,
     "date_updated": 1787305862,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -299802,7 +301191,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1787217439,
     "date_updated": 1787217481,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -299821,7 +301210,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1787217444,
     "date_updated": 1787217481,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -300001,7 +301390,7 @@
     "category": "Software",
     "date_posted": 1787190347,
     "date_updated": 1787190481,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -300020,7 +301409,7 @@
     "category": "Software",
     "date_posted": 1787190347,
     "date_updated": 1787190481,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -300039,7 +301428,7 @@
     "category": "Software",
     "date_posted": 1787190347,
     "date_updated": 1787190481,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -300058,7 +301447,7 @@
     "category": "Software",
     "date_posted": 1787190346,
     "date_updated": 1787190481,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -300854,7 +302243,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1787172423,
     "date_updated": 1787172698,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -303071,7 +304460,7 @@
     "category": "Software",
     "date_posted": 1787044949,
     "date_updated": 1787045041,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -303090,7 +304479,7 @@
     "category": "Software",
     "date_posted": 1787044952,
     "date_updated": 1787045041,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -305756,7 +307145,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1786972912,
     "date_updated": 1786973042,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -305775,7 +307164,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1786972909,
     "date_updated": 1786973042,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -305794,7 +307183,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1786972918,
     "date_updated": 1786973042,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -307578,7 +308967,7 @@
     "category": "Product",
     "date_posted": 1786698608,
     "date_updated": 1786698722,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -307597,7 +308986,7 @@
     "category": "Product",
     "date_posted": 1786698606,
     "date_updated": 1786698722,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -307635,7 +309024,7 @@
     "category": "Product",
     "date_posted": 1786698613,
     "date_updated": 1786698722,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -309026,7 +310415,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1786612217,
     "date_updated": 1786612321,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -309618,7 +311007,7 @@
     "category": "Product",
     "date_posted": 1786583342,
     "date_updated": 1786583524,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -310206,7 +311595,7 @@
     "category": "Product",
     "date_posted": 1786545309,
     "date_updated": 1786545361,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -310225,7 +311614,7 @@
     "category": "Product",
     "date_posted": 1786545122,
     "date_updated": 1786545181,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -310244,7 +311633,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1786545121,
     "date_updated": 1786545181,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -310263,7 +311652,7 @@
     "category": "Product",
     "date_posted": 1786545122,
     "date_updated": 1786545181,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -310282,7 +311671,7 @@
     "category": "Product",
     "date_posted": 1786545123,
     "date_updated": 1786545181,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -310301,7 +311690,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1786545120,
     "date_updated": 1786545181,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -310320,7 +311709,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1786545121,
     "date_updated": 1786545181,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -311455,7 +312844,7 @@
     "category": "Product",
     "date_posted": 1786439657,
     "date_updated": 1786439712,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -312119,7 +313508,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1786401263,
     "date_updated": 1786401402,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -313001,7 +314390,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1786371585,
     "date_updated": 1786371661,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -313020,7 +314409,7 @@
     "category": "Software",
     "date_posted": 1786371587,
     "date_updated": 1786371661,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -313776,7 +315165,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1786141165,
     "date_updated": 1786142491,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -314091,7 +315480,7 @@
     "category": "Software",
     "date_posted": 1786141165,
     "date_updated": 1786141261,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -314110,7 +315499,7 @@
     "category": "Product",
     "date_posted": 1786141165,
     "date_updated": 1786141261,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -314733,7 +316122,7 @@
     "category": "Software",
     "date_posted": 1786065501,
     "date_updated": 1786065661,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -315428,7 +316817,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1785997081,
     "date_updated": 1785997261,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -315504,7 +316893,7 @@
     "category": "Software",
     "date_posted": 1785981287,
     "date_updated": 1785981421,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -315523,7 +316912,7 @@
     "category": "Product",
     "date_posted": 1785981295,
     "date_updated": 1785981421,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -315542,7 +316931,7 @@
     "category": "Product",
     "date_posted": 1785979105,
     "date_updated": 1785979388,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -315580,7 +316969,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1785979104,
     "date_updated": 1785979261,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -315599,7 +316988,7 @@
     "category": "Software",
     "date_posted": 1785979104,
     "date_updated": 1785979261,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -315637,7 +317026,7 @@
     "category": "Product",
     "date_posted": 1785979103,
     "date_updated": 1785979261,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -316438,7 +317827,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1785921432,
     "date_updated": 1785921668,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -316457,7 +317846,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1785921474,
     "date_updated": 1785921482,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -316476,7 +317865,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1785921479,
     "date_updated": 1785921482,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -316495,7 +317884,7 @@
     "category": "Software",
     "date_posted": 1785921473,
     "date_updated": 1785921482,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -316773,7 +318162,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1785893052,
     "date_updated": 1785893230,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -316830,7 +318219,7 @@
     "category": "Product",
     "date_posted": 1785893043,
     "date_updated": 1785893050,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -318301,7 +319690,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1785737703,
     "date_updated": 1785839402,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -318358,7 +319747,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1785835206,
     "date_updated": 1785835755,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -318377,7 +319766,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1785835211,
     "date_updated": 1785835735,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -318396,7 +319785,7 @@
     "category": "Product",
     "date_posted": 1785835212,
     "date_updated": 1785835263,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -318415,7 +319804,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1785835213,
     "date_updated": 1785835263,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -318434,7 +319823,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1785835212,
     "date_updated": 1785835263,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -318453,7 +319842,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1785835207,
     "date_updated": 1785835263,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -318491,7 +319880,7 @@
     "category": "Software",
     "date_posted": 1785835212,
     "date_updated": 1785835263,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -318510,7 +319899,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1785835208,
     "date_updated": 1785835263,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -318529,7 +319918,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1785835211,
     "date_updated": 1785835263,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -318548,7 +319937,7 @@
     "category": "Software",
     "date_posted": 1785835212,
     "date_updated": 1785835263,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -318567,7 +319956,7 @@
     "category": "Software",
     "date_posted": 1785835206,
     "date_updated": 1785835263,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -318586,7 +319975,7 @@
     "category": "Software",
     "date_posted": 1785835207,
     "date_updated": 1785835263,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -318605,7 +319994,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1785835210,
     "date_updated": 1785835263,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -318624,7 +320013,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1785835211,
     "date_updated": 1785835263,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -318662,7 +320051,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1785824429,
     "date_updated": 1785825721,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -318681,7 +320070,7 @@
     "category": "Software",
     "date_posted": 1785824407,
     "date_updated": 1785825721,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -318700,7 +320089,7 @@
     "category": "Software",
     "date_posted": 1785824419,
     "date_updated": 1785825721,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -318719,7 +320108,7 @@
     "category": "Software",
     "date_posted": 1785824431,
     "date_updated": 1785825721,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -318738,7 +320127,7 @@
     "category": "Software",
     "date_posted": 1785824416,
     "date_updated": 1785825721,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -318757,7 +320146,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1785824407,
     "date_updated": 1785825721,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -318776,7 +320165,7 @@
     "category": "Software",
     "date_posted": 1785824408,
     "date_updated": 1785825721,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -318795,7 +320184,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1785824410,
     "date_updated": 1785825721,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -318814,7 +320203,7 @@
     "category": "Software",
     "date_posted": 1785824415,
     "date_updated": 1785825721,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -320417,7 +321806,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1785766812,
     "date_updated": 1785767221,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -320436,7 +321825,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1785766812,
     "date_updated": 1785767221,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -321379,7 +322768,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1785737711,
     "date_updated": 1785739206,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -321398,7 +322787,7 @@
     "category": "Software",
     "date_posted": 1785737710,
     "date_updated": 1785739194,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -321417,7 +322806,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1785737711,
     "date_updated": 1785739179,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -321474,7 +322863,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1785737711,
     "date_updated": 1785738601,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -321493,7 +322882,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1785737711,
     "date_updated": 1785738601,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -321512,7 +322901,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1785737711,
     "date_updated": 1785738601,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -321531,7 +322920,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1785737709,
     "date_updated": 1785738601,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -321550,7 +322939,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1785737711,
     "date_updated": 1785738601,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -321569,7 +322958,7 @@
     "category": "Software",
     "date_posted": 1785737700,
     "date_updated": 1785738601,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -321588,7 +322977,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1785737711,
     "date_updated": 1785738601,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -321607,7 +322996,7 @@
     "category": "Software",
     "date_posted": 1785737700,
     "date_updated": 1785738601,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026",
@@ -321628,7 +323017,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1785737710,
     "date_updated": 1785738601,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -321647,7 +323036,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1785737702,
     "date_updated": 1785738601,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -321666,7 +323055,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1785737708,
     "date_updated": 1785738601,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -321704,7 +323093,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1785737703,
     "date_updated": 1785738601,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -321723,7 +323112,7 @@
     "category": "Software",
     "date_posted": 1785737700,
     "date_updated": 1785738601,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -321742,7 +323131,7 @@
     "category": "Software",
     "date_posted": 1785737705,
     "date_updated": 1785738601,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -321761,7 +323150,7 @@
     "category": "Software",
     "date_posted": 1785737704,
     "date_updated": 1785738601,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -321780,7 +323169,7 @@
     "category": "Software",
     "date_posted": 1785737704,
     "date_updated": 1785738601,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -321799,7 +323188,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1785737703,
     "date_updated": 1785738601,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -321818,7 +323207,7 @@
     "category": "Software",
     "date_posted": 1785737701,
     "date_updated": 1785738601,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -321837,7 +323226,7 @@
     "category": "Software",
     "date_posted": 1785737703,
     "date_updated": 1785738601,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -321856,7 +323245,7 @@
     "category": "Software",
     "date_posted": 1785737701,
     "date_updated": 1785738601,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -321875,7 +323264,7 @@
     "category": "Software",
     "date_posted": 1785737700,
     "date_updated": 1785738601,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -321894,7 +323283,7 @@
     "category": "Software",
     "date_posted": 1785737699,
     "date_updated": 1785738601,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -321913,7 +323302,7 @@
     "category": "Software",
     "date_posted": 1785737700,
     "date_updated": 1785738601,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -321932,7 +323321,7 @@
     "category": "Software",
     "date_posted": 1785737701,
     "date_updated": 1785738601,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -321951,7 +323340,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1785737678,
     "date_updated": 1785738601,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -321970,7 +323359,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1785737684,
     "date_updated": 1785738601,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -338465,7 +339854,7 @@
     "category": "Quant",
     "date_posted": 1783980752,
     "date_updated": 1783981872,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -342809,7 +344198,7 @@
     "category": "Quant",
     "date_posted": 1783318145,
     "date_updated": 1783318624,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -342829,7 +344218,7 @@
     "category": "Software",
     "date_posted": 1783318197,
     "date_updated": 1783318523,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -342851,7 +344240,7 @@
     "category": "Software",
     "date_posted": 1783318141,
     "date_updated": 1783318226,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -345376,7 +346765,7 @@
     "category": "Quant",
     "date_posted": 1782889206,
     "date_updated": 1782889581,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -391098,7 +392487,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1777425028,
     "date_updated": 1777425121,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -402245,7 +403634,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1776406269,
     "date_updated": 1776406681,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -402264,7 +403653,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1776406270,
     "date_updated": 1776406603,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -402283,7 +403672,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1776406269,
     "date_updated": 1776406389,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -406409,26 +407798,6 @@
     "category": "AI/ML/Data",
     "date_posted": 1776175440,
     "date_updated": 1776177913,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Superbet",
-    "title": "Super Erasmus Traineeship",
-    "url": "https://job-boards.eu.greenhouse.io/superbet/jobs/4807395101",
-    "locations": [
-      "London, UK",
-      "Madrid, Spain"
-    ],
-    "terms": [
-      "N/A"
-    ],
-    "category": "AI/ML/Data",
-    "date_posted": 1775696901,
-    "date_updated": 1776162317,
     "active": false,
     "is_visible": true,
     "_sources": [
@@ -411169,25 +412538,6 @@
     "category": "Product",
     "date_posted": 1775714921,
     "date_updated": 1775716393,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Tandem Diabetes Care",
-    "title": "Agentic AI Analytics Intern",
-    "url": "https://tandemdiabetes.wd12.myworkdayjobs.com/tandemdiabetes/job/California---Barnes/Agentic-AI-Analytics-Intern_JR100980-1",
-    "locations": [
-      "Del Mar, CA"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "AI/ML/Data",
-    "date_posted": 1775696758,
-    "date_updated": 1775697670,
     "active": false,
     "is_visible": true,
     "_sources": [
