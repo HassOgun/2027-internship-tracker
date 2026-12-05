@@ -1,4 +1,4 @@
-# Other (3864)
+# Other (3866)
 
 [← back to index](../README.md)
 
@@ -60,12 +60,15 @@
 | [Parsons Corporation](https://parsons.wd5.myworkdayjobs.com/Search/job/US---Remote-Any-Location/Computer-Engineering---Intern--Spring-2027-_R189303) | Computer Engineering - Intern (Spring 2027) | US - Remote (Any Location) |  | 2026-12-04 | 1 | dreamwork-2027 |
 | [Parsons Corporation](https://parsons.wd5.myworkdayjobs.com/Search/job/US---AL-Huntsville/Data-Science-Intern--Summer-2027-_R189304) | Data Science Intern (Summer 2027) | US - AL, Huntsville |  | 2026-12-04 | 1 | dreamwork-2027 |
 | [Cambridge Associates](https://cambridgeassociates.wd5.myworkdayjobs.com/handshake/job/boston/data-science---ai-engineer-internship-program_jr0000493) | Data Science & AI Engineer Internship Program | Boston |  | 2026-12-04 | 1 | dreamwork-2027 |
+| [Chick-fil-A](https://go.vansh.nyc/1Tg) | Digital Transformation & Technology Software Engineer Intern | United States | Summer | 2026-12-04 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Chick-fil-A](https://careers-chickfila.icims.com/jobs/20561/job?in_iframe=1) | Digital Transformation & Technology Software Engineer Intern, Summer 2027 | Support Center |  | 2026-12-04 | 1 | dreamwork-2027 |
 | [Frostbank](https://frostbank.wd5.myworkdayjobs.com/External/job/San-Antonio-TX---One-Frost/College-Intern---Security-Analyst_R262434) | College Intern - Security Analyst | San Antonio, TX - One Frost |  | 2026-12-04 | 1 | dreamwork-2027 |
 | [Toyota Research Institute](https://jobs.lever.co/tri/16ca9377-715c-44e2-a0de-494e3d2bb5a3) | Robotics Intern, Research Transfer and Operations | Los Altos, CA |  | 2026-12-04 | 1 | dreamwork-2027 |
 | [Lennox International](https://globalcareers-lennox.icims.com/jobs/59838/job?in_iframe=1) | Product Management Intern | Richardson, Texas, United States |  | 2026-12-04 | 1 | dreamwork-2027 |
 | [General Dynamics Ordnance & Tactical Systems](https://careers-gd-ots.icims.com/jobs/38365/job?in_iframe=1) | Intern, Business Support (Videographer) | Lincoln, Nebraska, United States |  | 2026-12-04 | 1 | dreamwork-2027 |
 | [Cisco](https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/San-Jose-California-US/Hardware-Engineer-II--Co-op----United-States_2025375) | Hardware Engineer II (Co-op) - United States | San Jose, California, US |  | 2026-12-04 | 1 | dreamwork-2027 |
+| [Reyes Coca-Cola Bottling](https://go.vansh.nyc/1Te) | Data Science Intern | Niles, IL | Summer | 2026-12-04 | 1 | vanshb03-2026, vanshb03-2027 |
+| [Reyes Coca-Cola Bottling](https://go.vansh.nyc/1Tf) | Data Science Intern | Irvine, CA | Summer | 2026-12-04 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Reyes Coca-Cola Bottling](https://careers-reyescocacola.icims.com/jobs/42962/job?in_iframe=1) | Data Science Internship | RCCB Corp Niles |  | 2026-12-04 | 1 | dreamwork-2027 |
 | [Reyes Coca-Cola Bottling](https://careers-reyescocacola.icims.com/jobs/42963/job?in_iframe=1) | Data Science Internship | RCCB Corp Irvine |  | 2026-12-04 | 1 | dreamwork-2027 |
 | [Andersons](https://andersonsinc.wd1.myworkdayjobs.com/theandersonscareers/job/maumee-oh/data-analytics-intern---information-services--summer-2027-_r12474) | Data Analytics Intern - Information Services (Summer 2027) | Central Office Building |  | 2026-12-04 | 1 | dreamwork-2027 |
@@ -1033,7 +1036,6 @@
 | [LLNL](https://jobs.smartrecruiters.com/LLNL/3743990016984696-cybersecurity-undergraduate-intern-cyber-and-critical-infrastructure-summer-institute-summer-2027?oga=true) | Cybersecurity Undergraduate Intern - Cyber and Critical Infrastructure Summer Institute - Summer 2027 | Livermore, CA, United States |  | 2026-11-19 | 16 | dreamwork-2027 |
 | [Ford Motor Company](https://go.vansh.nyc/1DN) | Vehicle Access System Engineering Intern, Advanced EV | Allen Park, MI | Summer | 2026-11-19 | 16 | vanshb03-2026, vanshb03-2027 |
 | [Compassion International](https://go.vansh.nyc/1DA) | Data and Software Engineering Intern | United States | Summer | 2026-11-19 | 16 | vanshb03-2026, vanshb03-2027 |
-| [SAS](https://go.vansh.nyc/1Dy) | Cybersecurity Compliance and AI Automation Intern | Cary, NC | Summer | 2026-11-19 | 16 | vanshb03-2026, vanshb03-2027 |
 | [Pivotal Software](https://go.vansh.nyc/1DE) | Autonomy Intern, Path Planning | Palo Alto, CA | Summer | 2026-11-19 | 16 | vanshb03-2026, vanshb03-2027 |
 | [Lucid Motors](https://lucidmotors.com/careers/search/5290917007?gh_jid=5290917007) | Intern, OTA Test and Validation Automation, Summer 2027 | Newark, CA |  | 2026-11-19 | 16 | dreamwork-2027 |
 | [Lucid Motors](https://lucidmotors.com/careers/search/5290919007?gh_jid=5290919007) | Intern, AI & Data (Applied AI/Machine Learning), Summer 2027 | Newark, CA |  | 2026-11-19 | 16 | dreamwork-2027 |
