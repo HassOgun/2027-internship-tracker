@@ -1,4 +1,4 @@
-# Data Science, AI & Machine Learning (1813)
+# Data Science, AI & Machine Learning (1812)
 
 [← back to index](../README.md)
 
@@ -80,7 +80,7 @@
 | [GlobalFoundries](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Austin/Commercial-Data---Insights-Intern--Summer-2027-_JR-2604230) | Commercial Data & Insights Intern | Austin, TX, Santa Clara, CA | Summer 2027 | 2026-12-03 | 2 | simplify-2026 |
 | [CME Group](https://cmegroup.wd1.myworkdayjobs.com/en-US/cme_careers/job/Chicago---20-S-Wacker/Data---Analytics-Intern---Summer-2027_35094) | Data & Analytics Intern | Chicago, IL | Summer 2027 | 2026-12-03 | 2 | simplify-2026 |
 | [Blue Cross Blue Shield of Massachusetts](https://bcbsma.wd5.myworkdayjobs.com/bcbsma/job/Hingham/Student-Intern--Healthcare-Data-Analytics---Cost-Reporting_R09112) | Healthcare Data Analytics & Cost Reporting Intern | Hingham, MA | Summer 2027 | 2026-12-03 | 2 | simplify-2026 |
-| [Arkansas Blue Cross](https://arkbluecross.wd1.myworkdayjobs.com/abcbs_external_careers/job/Little-Rock-AR/Data-Engineer-Intern_R0013896) | Data Engineer Intern | Little Rock, AR | Summer 2027 | 2026-12-03 | 2 | simplify-2026, vanshb03-2026, vanshb03-2027 |
+| [Arkansas Blue Cross](https://arkbluecross.wd1.myworkdayjobs.com/abcbs_external_careers/job/Little-Rock-AR/Data-Engineer-Intern_R0013896) | Data Engineer Intern | Little Rock, AR | Summer 2027 | 2026-12-03 | 2 | simplify-2026, vanshb03-2026, vanshb03-2027, dreamwork-2027 |
 | [Cambridge Associates](https://cambridgeassociates.wd5.myworkdayjobs.com/Handshake/job/Boston/Data-Science---AI-Engineer-Internship-Program_JR0000493) | Data Science & AI Engineer Intern | Boston, MA | Summer 2027 | 2026-12-03 | 2 | simplify-2026 |
 | [Motorola Solutions](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Data-Scientist-Intern--Summer-2027-Internship-Program-_R71024) | Data Scientist Intern | Schaumburg, IL | Summer 2027 | 2026-12-03 | 2 | simplify-2026 |
 | [KLA](https://kla.wd1.myworkdayjobs.com/AnnArbor/job/Ann-Arbor-MI/Internship--Machine-Learning---AI-Intern--Physics-Informed-Modeling-of-Wafer-Shape-and-Bonding-Induced-Overlay_2642804-1) | Machine Learning / AI Intern: Physics-Informed Modeling of Wafer Shape and | Ann Arbor, MI | N/A | 2026-12-03 | 2 | simplify-2026 |
@@ -131,7 +131,6 @@
 | [Moog](https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Buffalo-NY/Intern--IT-Computer-Science---Data-Analytics_R-26-21766) | Computer Science Intern - Data Analytics | Buffalo, NY | Spring 2027 | 2026-12-02 | 3 | simplify-2026 |
 | [Veradigm](https://veradigm.wd12.myworkdayjobs.com/VR/job/Raleigh-NC/Client-Success-Analytics-Intern_JR11224) | Client Success Analytics Intern | Raleigh, NC | Spring 2027 | 2026-12-02 | 3 | simplify-2026, dreamwork-2027 |
 | [NVIDIA](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Software-Engineering-Intern--AI-Inference-Systems---Summer-2027_JR2030447) | Software Engineer Intern - AI Inference Systems | Canada, Remote in Canada | Summer 2027 | 2026-12-02 | 3 | simplify-2026 |
-| [Raymond James Financial](https://raymondjames.wd1.myworkdayjobs.com/RaymondJamesEarlyCareers/job/Pittsburgh-Pennsylvania---United-States/XMLNAME-2027-TriState-Capital---Technology-Summer-Associate---Pittsburgh--PA_R-0013984) | Technology Summer Associate Intern | Pittsburgh, PA | Summer 2027 | 2026-12-02 | 3 | simplify-2026 |
 | [Raymond James Financial](https://raymondjames.wd1.myworkdayjobs.com/RaymondJamesEarlyCareers/job/Pittsburgh-Pennsylvania---United-States/XMLNAME-2027-TriState-Capital---Enterprise-Data-Office-Summer-Associate---Pittsburgh--PA_R-0013980) | Enterprise Data Office Summer Associate Intern | Pittsburgh, PA | Summer 2027 | 2026-12-02 | 3 | simplify-2026 |
 | [W.R. Berkley](https://careers-berkley.icims.com/jobs/15835/job?mobile=true&needsRedirect=false) | Data Science Intern | Chesterfield, MO | N/A | 2026-12-02 | 3 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [General Dynamics Mission Systems](https://careers-gdms.icims.com/jobs/76212/job?mobile=true&needsRedirect=false) | Enterprise Software Asset Management Data Quality Intern | McLeansville, NC, Chantilly, VA, Pittsfield, MA, Scottsdale, AZ | N/A | 2026-12-02 | 3 | simplify-2026 |
