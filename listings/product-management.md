@@ -1,9 +1,10 @@
-# Product Management (317)
+# Product Management (315)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [Iheartmedia](https://iheartmedia.wd5.myworkdayjobs.com/external_ihm/job/New-York-NY-55th-St/Digital-Product-Management-Intern_Req39758-3) | Digital Product Management Intern | New York City, NY | Not specified | 2026-12-05 | 0 | applyguy-2027 |
 | [CIBC](https://cibc.wd3.myworkdayjobs.com/campus/job/Toronto-ON/Payments--Alternate-Solutions-Group--Summer-2027-Associate_2619549) | Payments Associate Intern - Master’s Student - Alternate Solutions Group | Toronto, ON, Canada | Summer 2027 | 2026-12-04 | 1 | simplify-2026 |
 | [Tanium](https://job-boards.greenhouse.io/tanium/jobs/8181019) | Product Management Intern | Durham, NC, Walnut Creek, CA, Bellevue, WA, Addison, TX | Summer 2027 | 2026-12-04 | 1 | simplify-2026 |
 | [Live Nation Entertainment](https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/New-York-NY-USA/Product-Management---Festiverse--College-Associate_JR-94753) | Product Management Intern - Festiverse - College Associate | NYC | Summer 2027 | 2026-12-04 | 1 | simplify-2026 |
@@ -139,8 +140,6 @@
 | [Parspec](https://jobs.ashbyhq.com/parspec/aa7b7f63-b31f-47fa-a711-b76d93028e56/application?embed=true) | Product Management Intern - Agentic AI | San Mateo, CA | N/A | 2026-11-10 | 25 | simplify-2026 |
 | [Parspec](https://jobs.ashbyhq.com/parspec/aa7b7f63-b31f-47fa-a711-b76d93028e56) | Product Management Intern, Agentic AI | San Mateo, CA | Not specified | 2026-11-10 | 25 | applyguy-2027 |
 | [Rubrik Job Board](https://www.rubrik.com/company/careers/departments/job.8350601?gh_jid=8350601) | Product Management Intern (RCV), Summer 2027 | Palo Alto, CA | Summer 2027 | 2026-11-10 | 25 | applyguy-2027 |
-| [DreamWorks Animation](https://jobs.smartrecruiters.com/NBCUniversal3/744000160686479) | Advertising & Partnerships: Ad Products Intern | NYC | Summer 2027 | 2026-11-09 | 26 | simplify-2026 |
-| [DreamWorks Animation](https://jobs.smartrecruiters.com/NBCUniversal3/744000160661249) | Streaming Platforms – Product Management Intern | NYC | Summer 2027 | 2026-11-09 | 26 | simplify-2026 |
 | [NVIDIA](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-Space-Compute-MBA-Intern---Summer-2027_JR2029628) | Product Management Space Compute MBA Intern | Canada, Santa Clara, CA, United States | Summer 2027 | 2026-11-09 | 26 | simplify-2026 |
 | [Constellation Brands](https://cbrands.wd5.myworkdayjobs.com/en-US/CBI_External_Careers/job/Rochester-New-York/Intern--IT---Marketing-Technology-Product-Management_R-41678) | IT Intern - Marketing Technology Product Management | Rochester, NY, Chicago, IL | N/A | 2026-11-09 | 26 | simplify-2026 |
 | [Badger Meter](https://badgermeter.wd5.myworkdayjobs.com/US_CareerSite/job/US---WI---Milwaukee-HQ/Product-Management-Intern_4676) | Product Management Intern | Milwaukee, WI | Summer 2027 | 2026-11-09 | 26 | simplify-2026 |
@@ -160,7 +159,6 @@
 | [Constellation Brands](https://cbrands.wd5.myworkdayjobs.com/en-US/CBI_External_Careers/job/Rochester-New-York/Intern--Marketing-Technology---Digital-Product_R-41658) | Marketing Technology & Digital Product Intern | Rochester, NY, Chicago, IL | N/A | 2026-11-04 | 31 | simplify-2026 |
 | [Kabam](https://jobs.lever.co/kabam/3c37f284-4ba4-4f74-93f7-d224b910e5c9/apply) | Operations Product Manager Co-op | Vancouver, BC, Canada | Winter 2027 | 2026-11-03 | 32 | simplify-2026 |
 | [USAFacts](https://job-boards.greenhouse.io/usafacts/jobs/4478239009) | AI Product Intern | Bellevue, WA | Summer 2026 | 2026-11-03 | 32 | simplify-2026 |
-| [LexisNexis Risk Solutions](https://relx.wd3.myworkdayjobs.com/en-US/RiskSolutions/job/Alpharetta-GA-Alderman/Product-Management-Intern--Insurance_R118879) | Product Management Intern - Insurance | Alpharetta, GA | Summer 2027 | 2026-11-02 | 33 | simplify-2026 |
 | [ParetoHealth](https://job-boards.greenhouse.io/paretocaptiveservicesllc/jobs/4725351006) | Product Manager Intern | Philadelphia, PA | Summer 2027 | 2026-11-02 | 33 | simplify-2026 |
 | [ODL](https://odl.wd5.myworkdayjobs.com/odl/job/Zeeland-MI/Corporate-Product-Management-Intern_R004251) | Corporate Product Management Intern | Zeeland, MI | N/A | 2026-11-02 | 33 | simplify-2026 |
 | [Signify](https://lighting.wd3.myworkdayjobs.com/jobs-and-careers/job/Aurora/Product-Management-Intern--Cooper-Lighting-Solutions---Spring-2027_366897) | Product Manager Intern | Aurora, CO | Spring 2027 | 2026-10-30 | 36 | simplify-2026 |
