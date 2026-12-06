@@ -29,4 +29,4 @@ Ranked by MIS role relevance, posting freshness, and location (Greater Houston, 
 | 19 | GD Information Technology | GDIT Summer Internship Program – Summer 2027 Summer Enterprise IT Internship | IT / Information Systems | USA LA Bossier City - 6310 E Texas St (LAS004) | Other Texas | 2026-12-02 | [Apply](https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/usa-la-bossier-city/gdit-summer-internship-program---summer-2027-summer-enterprise-it-internship_rq233176) |
 | 20 | Myhrabc | Intern,Technical Business Analyst / Product Owner | Business Analysis | Carrollton, TX | Other Texas | 2026-09-26 | [Apply](https://myhrabc.wd5.myworkdayjobs.com/Global/job/Carrollton-TX/Intern-Technical-Business-Analyst---Product-Owner_R2613660) |
 
-*Generated 2026-12-06 14:44 UTC.*
+*Generated 2026-12-06 17:34 UTC.*
