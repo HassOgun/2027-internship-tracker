@@ -1,10 +1,11 @@
-# Other (3854)
+# Other (3859)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
 | [Rockwell Automation](https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/United-States-of-America-Mayfield-Heights/Spring-2027-Co-op--Embedded-Software-Engineer--January-2027---August-2027-_R26-3473-1) | Co-op, Embedded Software Engineer (Jun - Dec 2027) | United States of America Mayfield Heights |  | 2026-12-06 | 0 | dreamwork-2027 |
+| [SemiAnalysis](https://go.vansh.nyc/1TB) | AI Tokenomics Intern | San Francisco, CA | Summer | 2026-12-06 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Squarepoint Capital](https://go.vansh.nyc/1Tw) | Software Developer Intern | Montreal, Canada | Summer | 2026-12-06 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Capital Blue Cross](https://go.vansh.nyc/1Tx) | AI-Assisted Development Intern | Harrisburg, PA | Summer | 2026-12-06 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Frost](https://go.vansh.nyc/1Ts) | Security Analyst Intern | San Antonio, TX | Summer | 2026-12-06 | 0 | vanshb03-2026, vanshb03-2027 |
@@ -13,6 +14,7 @@
 | [North Carolina's Electric Cooperatives](https://recruiting.ultipro.com/nce1000ncem/jobboard/43e4a9c7-9321-42e7-8795-035a140772d9/opportunitydetail?opportunityid=90d42615-ba76-4fb2-bfd9-00b8437360d9) | Cybersecurity Intern - Energy United | Raleigh, North Carolina, 27616, United States |  | 2026-12-05 | 1 | dreamwork-2027 |
 | [TJX](https://tjx.wd1.myworkdayjobs.com/tjx_external/job/framingham-ma-01701/product-development-design-internship_req180685) | Product Development Design Internship | USA Home Office Framingham MA 770 Cochituate Rd |  | 2026-12-05 | 1 | dreamwork-2027 |
 | [Utah Retirement Systems](https://intranet-urs.icims.com/jobs/3946/job?in_iframe=1) | Actuarial Intern | Salt Lake City, Utah, United States |  | 2026-12-05 | 1 | dreamwork-2027 |
+| [ProArch](https://go.vansh.nyc/1TF) | Cybersecurity Intern, Security Consulting | Atlanta, GA | Spring | 2026-12-05 | 1 | vanshb03-2026, vanshb03-2027 |
 | [ProArch](https://apply.workable.com/proarch-3/j/BD5ADDAFB9) | Cybersecurity Intern - Security Consulting | Atlanta, Georgia, United States |  | 2026-12-05 | 1 | dreamwork-2027 |
 | [YAZAKI](https://career55.sapsf.eu/career?career_ns=job_listing&company=yazaki&career_job_req_id=165216) | Cyber Security Intern | United States |  | 2026-12-05 | 1 | dreamwork-2027 |
 | [Lincoln Saogs](https://jobs.ourcareerpages.com/job/1020361?source=nebcoinc&jobFeedCode=nebcoinc) | Video Production Intern | Lincoln, NE 68508 |  | 2026-12-05 | 1 | dreamwork-2027 |
@@ -29,6 +31,7 @@
 | [Crane Company](https://cranecompany.wd5.myworkdayjobs.com/careers/job/lynnwood-washington/software-engineering-intern_jr103036) | Software Engineering Intern | 23000-USA2001 AE Lynnwood |  | 2026-12-05 | 1 | dreamwork-2027 |
 | [North Carolina's Electric Cooperatives](https://recruiting.ultipro.com/nce1000ncem/jobboard/43e4a9c7-9321-42e7-8795-035a140772d9/opportunitydetail?opportunityid=605f8100-2409-4b52-9664-56ea0375ee9e) | Cybersecurity Intern | Raleigh, North Carolina, 27616, United States |  | 2026-12-05 | 1 | dreamwork-2027 |
 | [North Carolina's Electric Cooperatives](https://recruiting.ultipro.com/nce1000ncem/jobboard/43e4a9c7-9321-42e7-8795-035a140772d9/opportunitydetail?opportunityid=2858a1e0-ec5c-4588-8539-9f52aa3a9e18) | Cybersecurity Intern - Tri-County EMC | Raleigh, North Carolina, 27616, United States |  | 2026-12-05 | 1 | dreamwork-2027 |
+| [Lindsay](https://go.vansh.nyc/1TE) | Cybersecurity Intern | Omaha, NE | Summer | 2026-12-05 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Lindsay](https://career4.successfactors.com/career?career_ns=job_listing&company=C0000222018P&career_job_req_id=3672) | Cybersecurity Intern | NE - Omaha - Corp HQ |  | 2026-12-05 | 1 | dreamwork-2027 |
 | [Tanium](https://boards.greenhouse.io/tanium/jobs/8181019) | Product Management Intern – Summer 2027 | Addison, TX (Hybrid); Bellevue, WA (Hybrid); Durham, NC (Hybrid); Walnut Creek, CA (Hybrid) |  | 2026-12-05 | 1 | dreamwork-2027 |
 | [North Carolina's Electric Cooperatives](https://recruiting.ultipro.com/nce1000ncem/jobboard/43e4a9c7-9321-42e7-8795-035a140772d9/opportunitydetail?opportunityid=be6e8fc5-24d3-498e-a427-3d30d36fc354) | Data Analyst Intern | Raleigh, North Carolina, 27616, United States |  | 2026-12-05 | 1 | dreamwork-2027 |
@@ -67,6 +70,7 @@
 | [American Eagle Financial Credit Unionorporated](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=591867b0-3ac8-477e-b882-022a555ed1ef&jobId=593227) | Intern, IT Systems & Endpoint | East Hartford, CT, US |  | 2026-12-05 | 1 | dreamwork-2027 |
 | [Tactile Medical](https://boards.greenhouse.io/tactilemedical/jobs/4531456009) | Data Analytics & Enablement Intern | Minneapolis, Minnesota |  | 2026-12-05 | 1 | dreamwork-2027 |
 | [Toyota Industries](https://myjobs.adp.com/tmhcareers/cx/job-details?reqId=5001241678900) | Product Design & Experience Co-Op | 5559 Inwood Drive |  | 2026-12-05 | 1 | dreamwork-2027 |
+| [Cintas](https://go.vansh.nyc/1TD) | IT Intern, Security, Governance, Risk, & Compliance | Mason, OH | Summer | 2026-12-05 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Boston Public Health Commission](https://myjobs.adp.com/bphccareers/cx/job-details?reqId=5001241313006) | AI Engineer Intern | 1010 Massachusetts Avenue |  | 2026-12-05 | 1 | dreamwork-2027 |
 | [YAZAKI](https://career55.sapsf.eu/career?career_ns=job_listing&company=yazaki&career_job_req_id=165217) | Intern, IT Administration | United States |  | 2026-12-05 | 1 | dreamwork-2027 |
 | [PMA Companies](https://myjobs.adp.com/externalpmacompanies/cx/job-details?reqId=5001239884700) | Cyber Security Intern | Wallingford, Connecticut, United States |  | 2026-12-05 | 1 | dreamwork-2027 |
@@ -86,6 +90,7 @@
 | [Frostbank](https://frostbank.wd5.myworkdayjobs.com/External/job/San-Antonio-TX---One-Frost/College-Intern---Security-Analyst_R262434) | College Intern - Security Analyst | San Antonio, TX - One Frost |  | 2026-12-05 | 1 | dreamwork-2027 |
 | [First Financial Bank](https://bankatfirst.wd1.myworkdayjobs.com/ffb/job/oh---cincinnati---pictoria-dr/intern--fraud_r9463) | Intern, Fraud | OH - Cincinnati - Pictoria Dr |  | 2026-12-05 | 1 | dreamwork-2027 |
 | [Amazon](https://amazon.jobs/jobs/10621266) | Software Engineering Intern | San Francisco, California, USA |  | 2026-12-05 | 1 | dreamwork-2027 |
+| [Americo: We’re in this for life!](https://go.vansh.nyc/1TC) | Cybersecurity Intern | Kansas City, MO | Summer | 2026-12-05 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Americo: We’re in this for life!](https://apply.clearcompany.com/americo?jobId=c9689fad-a09d-fd04-54a0-214b33631c79) | Cybersecurity Intern | Kansas City MO |  | 2026-12-05 | 1 | dreamwork-2027 |
 | [Frost Bank](https://frostbank.wd5.myworkdayjobs.com/external/job/san-antonio-tx---one-frost/college-intern---security-analyst_r262434) | College Intern - Security Analyst | San Antonio, TX - One Frost |  | 2026-12-05 | 1 | dreamwork-2027 |
 | [Starfish Space](https://jobs.ashbyhq.com/starfish-space-inc/f45f0297-e21f-4c74-bf22-d8c30e72db9e) | Software Engineering Intern | Tukwila, Washington |  | 2026-12-05 | 1 | dreamwork-2027 |

@@ -1,4 +1,4 @@
-# Data Science, AI & Machine Learning (1816)
+# Data Science, AI & Machine Learning (1815)
 
 [← back to index](../README.md)
 
@@ -559,7 +559,6 @@
 | [Addepar](https://job-boards.greenhouse.io/addepar1/jobs/8910327002) | Data Engineer Intern | NYC | Summer 2027 | 2026-11-10 | 26 | simplify-2026 |
 | [Meta](https://www.metacareers.com/jobs/2432079507324778) | Research Scientist Intern - AI Core Machine Learning | Menlo Park, CA, Sunnyvale, CA | N/A | 2026-11-10 | 26 | simplify-2026 |
 | [Vizient](https://vizient.wd1.myworkdayjobs.com/Vizient_Careers/job/Irving-TX-75062-Vizient-Corporate-HQ/XMLNAME-2027-Summer-Internship---Spend-Management-Insights_36212R) | Spend Management Insights Intern | Irving, TX | Summer 2027 | 2026-11-10 | 26 | simplify-2026 |
-| [Rambus](https://careers-rambus.icims.com/jobs/23119/job?mobile=true&needsRedirect=false) | Product Engineer Intern | San Jose, CA | Summer 2027 | 2026-11-10 | 26 | simplify-2026 |
 | [Samsung](https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6555-Excellence-Way-Plano-TX-USA/XMLNAME-5G-Network-Intelligence-and-Automation-Intern_R121959) | 5G Network Intelligence and Automation Intern | Plano, TX | N/A | 2026-11-10 | 26 | simplify-2026 |
 | [Eversource Energy](https://eversource.wd1.myworkdayjobs.com/ExternalSite/job/Manchester-NH/XMLNAME-2027-Summer--GIS-Intern--NH-_R-032537) | GIS Intern | Manchester, NH | Summer 2027 | 2026-11-10 | 26 | simplify-2026 |
 | [Omnicom Group](https://interpublic.wd5.myworkdayjobs.com/omc/job/Washington-District-of-Columbia-United-States-of-America/Intern--Analytics_R16262) | Analytics Intern | Washington, DC | N/A | 2026-11-10 | 26 | simplify-2026 |

@@ -1,4 +1,4 @@
-# Software Engineering (1539)
+# Software Engineering (1538)
 
 [← back to index](../README.md)
 
@@ -143,7 +143,7 @@
 | [Asml](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship-Firmware-Engineer_J-00357390) | Internship-Firmware Engineer | San Jose, CA | Not specified | 2026-12-01 | 5 | applyguy-2027 |
 | [Asml](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship---Software-Engineer_J-00359214) | Internship - Software Engineer | San Diego, CA | Not specified | 2026-12-01 | 5 | applyguy-2027 |
 | [Caresource](https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---Software-Engineer_R14137) | 2027 Summer Internship Program - Software Engineer | Remote, U.S. | Summer 2027 | 2026-12-01 | 5 | applyguy-2027 |
-| [ENFOS, Inc.](https://apply.workable.com/enfos-inc/j/CA15908E0A/) | Software Engineer Intern (Summer 2027) | Durham, NC | Summer 2027 | 2026-12-01 | 5 | applyguy-2027 |
+| [ENFOS, Inc.](https://apply.workable.com/j/CA15908E0A) | Software Engineer Intern (Summer 2027) | Chicago, IL | Summer 2027 | 2026-12-01 | 5 | applyguy-2027 |
 | [Lnw](https://lnw.wd5.myworkdayjobs.com/lightwonderexternalcareers/job/Las-Vegas-NV/Intern-Software-Engineering_R322982) | Intern Software Engineering | Las Vegas, NV | Not specified | 2026-12-01 | 5 | applyguy-2027 |
 | [Moloco](https://job-boards.greenhouse.io/moloco/jobs/8220103003) | Machine Learning Engineer Intern (2027 Summer U.S.) | Menlo Park, CA | Summer 2027 | 2026-12-01 | 5 | applyguy-2027 |
 | [Moloco](https://job-boards.greenhouse.io/moloco/jobs/8220100003) | Software Engineer Intern (2027 Summer U.S.) | Menlo Park, CA | Summer 2027 | 2026-12-01 | 5 | applyguy-2027 |
@@ -595,7 +595,6 @@
 | [Notion](https://jobs.ashbyhq.com/notion/43ffba97-b64a-4c6a-ac13-c803253c9413/application?embed=true) | Software Engineer Intern - Frontend | NYC | Summer 2027 | 2026-11-06 | 30 | simplify-2026 |
 | [DataRobot](https://datarobot.wd1.myworkdayjobs.com/en-US/DataRobot_External_Careers/job/Boston-Massachusetts-US/Software-Design-Engineer-Intern_R-102764) | Software Design Engineer Intern | Boston, MA, Seattle, WA, SF, Ontario, Canada | N/A | 2026-11-06 | 30 | simplify-2026 |
 | [CACI](https://caci.wd1.myworkdayjobs.com/external/job/King-of-Prussia-PA-US/Software-Engineering-Co-op---Spring-2027_334665) | Software Engineering Co-op | King of Prussia, PA | Spring 2027 | 2026-11-06 | 30 | simplify-2026 |
-| [Astranis](https://job-boards.greenhouse.io/astranis/jobs/4704571006) | Embedded Software Developer, Network/Payload Intern (Winter 2027) | San Francisco, CA | Winter 2027 | 2026-11-06 | 30 | applyguy-2027 |
 | [Varda Space Industries](https://job-boards.greenhouse.io/vardaspace/jobs/8198267003) | Site Reliability Internship - Summer 2027 | El Segundo, CA | Summer 2027 | 2026-11-06 | 30 | applyguy-2027 |
 | [Palantir](https://jobs.lever.co/palantir/40840cef-bbd7-4557-bb21-cbdcf4be616e/apply) | Software Engineer Intern - Sovereign AI Systems | London, UK | N/A | 2026-11-05 | 31 | simplify-2026 |
 | [Palantir](https://jobs.lever.co/palantir/cd64bcd4-50bb-4aeb-a135-4e0487ffd312/apply) | Software Engineer Intern - Sovereign AI Systems | NYC | N/A | 2026-11-05 | 31 | simplify-2026 |

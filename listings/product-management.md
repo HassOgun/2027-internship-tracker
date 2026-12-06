@@ -1,4 +1,4 @@
-# Product Management (315)
+# Product Management (314)
 
 [← back to index](../README.md)
 
@@ -26,7 +26,6 @@
 | [Arch Capital Group](https://archgroup.wd1.myworkdayjobs.com/careers/job/Greensboro-NC-United-States-of-America/Digital-Product-Management-Intern_R26_1134) | Digital Product Management Intern | Greensboro, NC | Summer 2027 | 2026-12-02 | 4 | simplify-2026 |
 | [Veradigm](https://veradigm.wd12.myworkdayjobs.com/vr/job/Raleigh-NC/Product-Management-Intern---Payerpath_JR11252) | Product Management Intern - Payerpath | Raleigh, NC | Not specified | 2026-12-02 | 4 | applyguy-2027 |
 | [Podium](https://job-boards.greenhouse.io/podium81/jobs/8395930) | Product Intern | Lehi, UT | Spring 2027, Summer 2027 | 2026-12-01 | 5 | simplify-2026 |
-| [United Educators](https://www.ue.org/about-ue/careers/job-openings?gh_jid=5313569007) | Product Management Intern | Bethesda, MD | N/A | 2026-12-01 | 5 | simplify-2026 |
 | [Hootsuite](https://job-boards.greenhouse.io/hootsuite/jobs/8435156) | Product Management Co-op Intern - Product Management | London, UK | Winter 2027 | 2026-12-01 | 5 | simplify-2026 |
 | [Insulet](https://insulet.wd5.myworkdayjobs.com/insuletcareers/job/US---Massachusetts/Intern--Product-Management--June---August-2027--Hybrid-_REQ-2026-18170) | Product Management Intern | Massachusetts | Summer 2027 | 2026-12-01 | 5 | simplify-2026 |
 | [Veradigm](https://veradigm.wd12.myworkdayjobs.com/VR/job/Raleigh-NC/Product-Management-Intern---Payerpath_JR11252) | Product Management Intern | Raleigh, NC | Spring 2027 | 2026-12-01 | 5 | simplify-2026 |
