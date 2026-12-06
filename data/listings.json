@@ -1,5 +1,88 @@
 [
   {
+    "company_name": "Parsons",
+    "title": "Computer Engineering Intern",
+    "url": "https://go.vansh.nyc/1Tn",
+    "locations": [
+      "Remote",
+      "United States"
+    ],
+    "terms": [
+      "Spring"
+    ],
+    "category": "Other",
+    "date_posted": 1796342400,
+    "date_updated": 1796519261,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "CCC Intelligent Solutions",
+    "title": "Security Intern",
+    "url": "https://go.vansh.nyc/1Tk",
+    "locations": [
+      "Chicago, IL"
+    ],
+    "terms": [
+      "Spring"
+    ],
+    "category": "Other",
+    "date_posted": 1796428800,
+    "date_updated": 1796519167,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Marathon Petroleum",
+    "title": "Digital/Information Technology Co-op",
+    "url": "https://go.vansh.nyc/1Tl",
+    "locations": [
+      "Findlay, OH",
+      "San Antonio, TX"
+    ],
+    "terms": [
+      "Fall"
+    ],
+    "category": "Other",
+    "date_posted": 1796428800,
+    "date_updated": 1796519167,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "KLA",
+    "title": "Materials Science & Data Analytics R&D Intern",
+    "url": "https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Materials-Science---Data-Analytics-R-D-Intern_2643463",
+    "locations": [
+      "Milpitas, CA"
+    ],
+    "terms": [
+      "Winter 2027",
+      "Spring 2028",
+      "Summer 2028"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1796428800,
+    "date_updated": 1796512698,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
     "company_name": "SAS",
     "title": "Cybersecurity Compliance and AI Automation Intern",
     "url": "https://go.vansh.nyc/1Dy",
@@ -1310,7 +1393,9 @@
     "active": true,
     "is_visible": true,
     "_sources": [
-      "simplify-2026"
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
     ]
   },
   {
@@ -1387,7 +1472,9 @@
     "active": true,
     "is_visible": true,
     "_sources": [
-      "simplify-2026"
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
     ]
   },
   {
@@ -1953,7 +2040,9 @@
     "active": true,
     "is_visible": true,
     "_sources": [
-      "simplify-2026"
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
     ]
   },
   {
@@ -2133,7 +2222,9 @@
     "active": true,
     "is_visible": true,
     "_sources": [
-      "simplify-2026"
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
     ]
   },
   {
@@ -24861,63 +24952,6 @@
     ]
   },
   {
-    "company_name": "Microsoft",
-    "title": "Software Engineer: Cloud & Distributed Backend Intern Opportunities for University Students, Redmond",
-    "url": "https://apply.careers.microsoft.com/careers/job/1970393556922923",
-    "locations": [
-      "United States, Washington, Redmond"
-    ],
-    "terms": [
-      "Not specified"
-    ],
-    "category": "Software Engineering",
-    "date_posted": 1796083200,
-    "date_updated": 1796083200,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "applyguy-2027"
-    ]
-  },
-  {
-    "company_name": "Microsoft",
-    "title": "Software Engineer: Fullstack Product (Web + Services)  Intern Opportunities for University Students,",
-    "url": "https://apply.careers.microsoft.com/careers/job/1970393556922922",
-    "locations": [
-      "United States, Washington, Redmond"
-    ],
-    "terms": [
-      "Not specified"
-    ],
-    "category": "Software Engineering",
-    "date_posted": 1796083200,
-    "date_updated": 1796083200,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "applyguy-2027"
-    ]
-  },
-  {
-    "company_name": "Microsoft",
-    "title": "Software Engineer: AI/ML & LLM Intern Opportunities for University Students, Redmond",
-    "url": "https://apply.careers.microsoft.com/careers/job/1970393556922929",
-    "locations": [
-      "United States, Washington, Redmond"
-    ],
-    "terms": [
-      "Not specified"
-    ],
-    "category": "Software Engineering",
-    "date_posted": 1796083200,
-    "date_updated": 1796083200,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "applyguy-2027"
-    ]
-  },
-  {
     "company_name": "Moloco",
     "title": "Machine Learning Engineer Intern (2027 Summer U.S.)",
     "url": "https://job-boards.greenhouse.io/moloco/jobs/8220103003",
@@ -43580,6 +43614,25 @@
     "is_visible": true,
     "_sources": [
       "dreamwork-2027"
+    ]
+  },
+  {
+    "company_name": "Susquehanna International Group",
+    "title": "Machine Learning Research Intern",
+    "url": "https://careers-sig.icims.com/jobs/10785/job?mobile=true&needsRedirect=false",
+    "locations": [
+      "Bala Cynwyd, PA"
+    ],
+    "terms": [
+      "N/A"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1793865150,
+    "date_updated": 1795514589,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
     ]
   },
   {
@@ -62421,25 +62474,6 @@
     ]
   },
   {
-    "company_name": "Microsoft",
-    "title": "Research Intern - AI Software Systems",
-    "url": "https://apply.careers.microsoft.com/careers/job/1970393557075527",
-    "locations": [
-      "United States, Washington, Redmond"
-    ],
-    "terms": [
-      "Not specified"
-    ],
-    "category": "Software Engineering",
-    "date_posted": 1794960000,
-    "date_updated": 1794960000,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "applyguy-2027"
-    ]
-  },
-  {
     "company_name": "Samsung Semiconductor",
     "title": "Intern, SSD Firmware Engineer",
     "url": "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8208662003",
@@ -65614,25 +65648,6 @@
     ],
     "terms": [
       "Summer 2027"
-    ],
-    "category": "Software Engineering",
-    "date_posted": 1794873600,
-    "date_updated": 1794873600,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "applyguy-2027"
-    ]
-  },
-  {
-    "company_name": "Microsoft",
-    "title": "Research Intern - Firmware Security",
-    "url": "https://apply.careers.microsoft.com/careers/job/1970393557075140",
-    "locations": [
-      "United States, Washington, Redmond"
-    ],
-    "terms": [
-      "Not specified"
     ],
     "category": "Software Engineering",
     "date_posted": 1794873600,
@@ -74842,25 +74857,6 @@
     "url": "https://martinmarietta.wd5.myworkdayjobs.com/Martin_Marietta_Careers/job/Raleigh-NC/Intern--Software-Data-Integration-Engineer_JR024146",
     "locations": [
       "Raleigh, NC"
-    ],
-    "terms": [
-      "Not specified"
-    ],
-    "category": "Software Engineering",
-    "date_posted": 1794528000,
-    "date_updated": 1794528000,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "applyguy-2027"
-    ]
-  },
-  {
-    "company_name": "Microsoft",
-    "title": "Research Intern - MSR Software-Hardware Co-design",
-    "url": "https://apply.careers.microsoft.com/careers/job/1970393557073455",
-    "locations": [
-      "United States, Washington, Redmond"
     ],
     "terms": [
       "Not specified"
@@ -97164,7 +97160,7 @@
   {
     "company_name": "Danaher",
     "title": "Firmware Engineer Co-op",
-    "url": "https://danaher.wd1.myworkdayjobs.com/danaherjobs/job/Indianapolis-Indiana-United-States/Firmware-Engineer-Co-op_R1321509",
+    "url": "https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Indianapolis-Indiana-United-States/Firmware-Engineer-Co-op_R1321509",
     "locations": [
       "Indianapolis, IN"
     ],
@@ -97177,8 +97173,7 @@
     "active": true,
     "is_visible": true,
     "_sources": [
-      "simplify-2026",
-      "applyguy-2027"
+      "simplify-2026"
     ]
   },
   {
@@ -101094,163 +101089,11 @@
     ]
   },
   {
-    "company_name": "CACI",
-    "title": "Software Engineering Co-op - Spring 2027",
-    "url": "https://caci.wd1.myworkdayjobs.com/external/job/King-of-Prussia-PA-US/Software-Engineering-Co-op---Spring-2027_334665",
-    "locations": [
-      "King of Prussia, PA"
-    ],
-    "terms": [
-      "Spring 2027"
-    ],
-    "category": "Software Engineering",
-    "date_posted": 1793923200,
-    "date_updated": 1793923200,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "applyguy-2027"
-    ]
-  },
-  {
-    "company_name": "Datarobot",
-    "title": "Software Design Engineer Intern",
-    "url": "https://datarobot.wd1.myworkdayjobs.com/datarobot_external_careers/job/Boston-Massachusetts-US/Software-Design-Engineer-Intern_R-102764",
-    "locations": [
-      "Boston Massachusetts"
-    ],
-    "terms": [
-      "Not specified"
-    ],
-    "category": "Software Engineering",
-    "date_posted": 1793923200,
-    "date_updated": 1793923200,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "applyguy-2027"
-    ]
-  },
-  {
     "company_name": "Enovation Controls LLC",
     "title": "Manufacturing Software Engineering Intern - Summer 2027",
     "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4648416",
     "locations": [
       "Oklahoma"
-    ],
-    "terms": [
-      "Summer 2027"
-    ],
-    "category": "Software Engineering",
-    "date_posted": 1793923200,
-    "date_updated": 1793923200,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "applyguy-2027"
-    ]
-  },
-  {
-    "company_name": "Motorolasolutions",
-    "title": "Software Presales Enablement Intern - Summer Internship 2027",
-    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/careers/job/Illinois-Remote-Work/Software-Presales-Enablement-Intern---Summer-Internship-2027_R70228",
-    "locations": [
-      "Remote, U.S."
-    ],
-    "terms": [
-      "Summer 2027"
-    ],
-    "category": "Software Engineering",
-    "date_posted": 1793923200,
-    "date_updated": 1793923200,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "applyguy-2027"
-    ]
-  },
-  {
-    "company_name": "Notion",
-    "title": "Software Engineering Intern, iOS (Summer 2027)",
-    "url": "https://jobs.ashbyhq.com/notion/27090d0f-07d3-419b-adaa-837b5e22f947",
-    "locations": [
-      "New York City, NY"
-    ],
-    "terms": [
-      "Summer 2027"
-    ],
-    "category": "Software Engineering",
-    "date_posted": 1793923200,
-    "date_updated": 1793923200,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "applyguy-2027"
-    ]
-  },
-  {
-    "company_name": "Notion",
-    "title": "Software Engineering Intern, Frontend (Summer 2027)",
-    "url": "https://jobs.ashbyhq.com/notion/43ffba97-b64a-4c6a-ac13-c803253c9413",
-    "locations": [
-      "New York City, NY"
-    ],
-    "terms": [
-      "Summer 2027"
-    ],
-    "category": "Software Engineering",
-    "date_posted": 1793923200,
-    "date_updated": 1793923200,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "applyguy-2027"
-    ]
-  },
-  {
-    "company_name": "Raft Company Website",
-    "title": "Full Stack Engineering Intern - Summer 2027",
-    "url": "https://job-boards.greenhouse.io/raft/jobs/6240549004",
-    "locations": [
-      "McLean, VA"
-    ],
-    "terms": [
-      "Summer 2027"
-    ],
-    "category": "Software Engineering",
-    "date_posted": 1793923200,
-    "date_updated": 1793923200,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "applyguy-2027"
-    ]
-  },
-  {
-    "company_name": "Raft Company Website",
-    "title": "DevOps Engineering Intern - Summer 2027",
-    "url": "https://job-boards.greenhouse.io/raft/jobs/6239819004",
-    "locations": [
-      "McLean, VA"
-    ],
-    "terms": [
-      "Summer 2027"
-    ],
-    "category": "Software Engineering",
-    "date_posted": 1793923200,
-    "date_updated": 1793923200,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "applyguy-2027"
-    ]
-  },
-  {
-    "company_name": "Shield",
-    "title": "2027 Summer Intern - Hardware Test, Software Engineering #6342",
-    "url": "https://jobs.ashbyhq.com/shield/35c4e10c-ec77-46dd-b587-e847c9618a29",
-    "locations": [
-      "Seattle, WA"
     ],
     "terms": [
       "Summer 2027"
@@ -132792,7 +132635,7 @@
     "category": "Hardware",
     "date_posted": 1792005868,
     "date_updated": 1793236121,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026",
@@ -133886,6 +133729,25 @@
     "date_posted": 1793145600,
     "date_updated": 1793225882,
     "active": false,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Intuitive Surgical",
+    "title": "Manufacturing Software Engineer Intern",
+    "url": "https://jobs.smartrecruiters.com/Intuitive/744000158313919",
+    "locations": [
+      "Sunnyvale, CA"
+    ],
+    "terms": [
+      "Summer 2026"
+    ],
+    "category": "Software",
+    "date_posted": 1793198514,
+    "date_updated": 1793225749,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -220312,7 +220174,7 @@
     "category": "Software",
     "date_posted": 1790029561,
     "date_updated": 1790040061,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -409125,28 +408987,6 @@
     ]
   },
   {
-    "company_name": "Anthropic",
-    "title": "Anthropic Fellows Program - Reinforcement Learning",
-    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5183052008",
-    "locations": [
-      "London, UK",
-      "SF",
-      "Ontario, Canada",
-      "United States"
-    ],
-    "terms": [
-      "N/A"
-    ],
-    "category": "AI/ML/Data",
-    "date_posted": 1775783144,
-    "date_updated": 1776120310,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
     "company_name": "TMX Group",
     "title": "Fixed Income and Reference Data Analyst Intern",
     "url": "https://tmx.wd3.myworkdayjobs.com/TMX_Careers/job/Toronto---100-Adelaide-St-W/Fixed-Income-and-Reference-Data-Analyst-Intern--Summer-2026-_R-5727",
@@ -411242,251 +411082,6 @@
       "simplify-2026",
       "vanshb03-2026",
       "vanshb03-2027"
-    ]
-  },
-  {
-    "company_name": "Lucid Motors",
-    "title": "Intern Electrical Machines Testing & Data Analytics",
-    "url": "https://job-boards.greenhouse.io/lucidmotors/jobs/4953725007",
-    "locations": [
-      "Newark, CA"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "AI/ML/Data",
-    "date_posted": 1775783976,
-    "date_updated": 1775785662,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Teledyne",
-    "title": "Business Data Analyst Intern - Report Automation Focus",
-    "url": "https://flir.wd1.myworkdayjobs.com/flircareers/job/US---Mountain-View-CA/Business-Data-Analyst---Report-Automation-Focus--Intern-_REQ33990",
-    "locations": [
-      "Mountain View, CA"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "AI/ML/Data",
-    "date_posted": 1775783312,
-    "date_updated": 1775785585,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Intuitive Surgical",
-    "title": "Manufacturing Software Engineer Intern",
-    "url": "https://jobs.smartrecruiters.com/Intuitive/744000119712947",
-    "locations": [
-      "Sunnyvale, CA"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Hardware",
-    "date_posted": 1775783191,
-    "date_updated": 1775785565,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Paccar",
-    "title": "Embedded Software Engineering",
-    "url": "https://jobs.paccar.com/job/Lewisville-Embedded-Software-Engineering-Intern-Autonomous-Vehicle-Program-TX-75067/1382442433/?ats=successfactors",
-    "locations": [
-      "Lewisville, TX",
-      "Kirkland, WA"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Hardware",
-    "date_posted": 1775783308,
-    "date_updated": 1775785549,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Draper",
-    "title": "Microelectronics Integration & Test Co-op",
-    "url": "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Microelectronics-Integration---Test-Fall-Co-op_JR002396",
-    "locations": [
-      "Cambridge, MA"
-    ],
-    "terms": [
-      "Fall 2026"
-    ],
-    "category": "Hardware",
-    "date_posted": 1775783083,
-    "date_updated": 1775785505,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "RTX",
-    "title": "Intern - Digital Technology",
-    "url": "https://globalhr.wd5.myworkdayjobs.com/fr-CA/Private_Posting_No_TMP/job/US-CT-FARMINGTON-0010--10-Farm-Springs-Rd--10-FARM-SPRINGS/Intern--Summer-2026---Digital-Technology--Hybrid-_01820783-1",
-    "locations": [
-      "Dallas, TX",
-      "Farmington, CT"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "AI/ML/Data",
-    "date_posted": 1775783175,
-    "date_updated": 1775785495,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "NVIDIA",
-    "title": "Technical Product Manager Intern",
-    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Product-Management-Intern--Enterprise-Products---Fall-2026_JR2015879-1",
-    "locations": [
-      "Santa Clara, CA"
-    ],
-    "terms": [
-      "Fall 2026"
-    ],
-    "category": "Product",
-    "date_posted": 1775783306,
-    "date_updated": 1775785468,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "KION Group",
-    "title": "RSD Intern - Test Engineering",
-    "url": "https://kiongroup.wd3.myworkdayjobs.com/kiongroup/job/Holland-MI-United-States/RSD-Intern---Test-Engineering_JR-0088332-1",
-    "locations": [
-      "Grand Rapids, MI",
-      "Holland, MI"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Hardware",
-    "date_posted": 1775783260,
-    "date_updated": 1775785156,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Anthropic",
-    "title": "Anthropic Fellows Program - ML Systems & Performance",
-    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5183051008",
-    "locations": [
-      "London, UK",
-      "SF",
-      "Remote in USA",
-      "Remote in Canada"
-    ],
-    "terms": [
-      "N/A"
-    ],
-    "category": "AI/ML/Data",
-    "date_posted": 1775783144,
-    "date_updated": 1775785156,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Fortive",
-    "title": "AI / Software Engineering Intern",
-    "url": "https://ejta.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/9464",
-    "locations": [
-      "Boston, MA",
-      "Seattle, WA",
-      "Nashville, TN",
-      "Tampa, FL",
-      "Phoenix, AZ",
-      "Minneapolis, MN"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Software",
-    "date_posted": 1775783258,
-    "date_updated": 1775785156,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Rolls-Royce Motorcars",
-    "title": "Intern \u2013 Computer Science Emissions Lab",
-    "url": "https://jobs.bmwgroup.com/job/Oxnard-Intern,-Computer-Science-Emissions-Lab-Cali/1382441833/?ats=successfactors",
-    "locations": [
-      "Oxnard, CA"
-    ],
-    "terms": [
-      "Fall 2026",
-      "Winter 2027",
-      "Spring 2027"
-    ],
-    "category": "Software",
-    "date_posted": 1775783280,
-    "date_updated": 1775785156,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Anthropic",
-    "title": "Anthropic Fellows Program - AI Safety",
-    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5183044008",
-    "locations": [
-      "London, UK",
-      "SF",
-      "Ontario, Canada",
-      "Berkeley, CA",
-      "United States"
-    ],
-    "terms": [
-      "N/A"
-    ],
-    "category": "AI/ML/Data",
-    "date_posted": 1775783144,
-    "date_updated": 1775785156,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
     ]
   },
   {

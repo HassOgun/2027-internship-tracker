@@ -1,4 +1,4 @@
-# MIS Internship Top 20 — 2026-12-05
+# MIS Internship Top 20 — 2026-12-06
 
 Ranked by MIS role relevance, posting freshness, and location (Greater Houston, US remote, other Texas, then nationwide).
 
@@ -8,10 +8,10 @@ Ranked by MIS role relevance, posting freshness, and location (Greater Houston, 
 
 | # | Company | Role | Category | Location | Location status | Posted | Apply |
 |---|---|---|---|---|---|---|---|
-| 1 | Vibrantz Technologies | Business Intelligence Intern | Data / BI | Houston, TX | Houston area | 2026-12-02 | [Apply](https://go.vansh.nyc/1Pb) |
-| 2 | Group 1 Automotive | IT Intern | IT / Information Systems | Houston, TX | Houston area | 2026-11-07 | [Apply](https://go.vansh.nyc/1ms) |
-| 3 | Kinder Morgan | Information Technology Intern - Application Development | IT / Information Systems | Houston, TX | Houston area | 2026-09-01 | [Apply](https://careers.kindermorgan.com/jobs/6032?icims=1) |
-| 4 | Kinder Morgan | Information Technology Intern, Application Development | IT / Information Systems | Houston, TX | Houston area | 2026-09-01 | [Apply](https://go.vansh.nyc/LX) |
+| 1 | Group 1 Automotive | IT Intern | IT / Information Systems | Houston, TX | Houston area | 2026-11-07 | [Apply](https://go.vansh.nyc/1ms) |
+| 2 | Kinder Morgan | Information Technology Intern - Application Development | IT / Information Systems | Houston, TX | Houston area | 2026-09-01 | [Apply](https://careers.kindermorgan.com/jobs/6032?icims=1) |
+| 3 | Kinder Morgan | Information Technology Intern, Application Development | IT / Information Systems | Houston, TX | Houston area | 2026-09-01 | [Apply](https://go.vansh.nyc/LX) |
+| 4 | Vibrantz Technologies | Business Intelligence Intern | Data / BI | Houston, TX | Houston area | 2026-12-02 | [Apply](https://go.vansh.nyc/1Pb) |
 | 5 | Constellation Energy | Powerfolio Data Analyst Intern | Data / BI | Houston, TX | Houston area | 2026-11-20 | [Apply](https://jobs.constellationenergy.com/jobs/143909?icims=1&lang=en-us) |
 | 6 | AspenTech | Product Owner Intern - Product Management | Product | Houston, TX, Bedford, MA | Houston area | 2026-09-16 | [Apply](https://aspentech.wd5.myworkdayjobs.com/aspentech/job/Bedford-Massachusetts/Product-Owner-Intern---Product-Management----Summer-2027_R9471) |
 | 7 | Hewlett Packard Enterprise | Product Management Intern | Product | Andover, MA, Bloomington, MN, San Jose, CA, Spring, TX, Durham, NC, Westford, MA, Chippewa Falls, WI, Fort Collins, CO, Sunnyvale, CA, Roseville, CA | Houston area | 2026-08-28 | [Apply](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Spring-Texas-United-States-of-America/Product-Management-Intern--Master-s-MBA-_1213634) |
@@ -29,4 +29,4 @@ Ranked by MIS role relevance, posting freshness, and location (Greater Houston, 
 | 19 | GD Information Technology | GDIT Summer Internship Program – Summer 2027 Summer Enterprise IT Internship | IT / Information Systems | USA LA Bossier City - 6310 E Texas St (LAS004) | Other Texas | 2026-12-02 | [Apply](https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/usa-la-bossier-city/gdit-summer-internship-program---summer-2027-summer-enterprise-it-internship_rq233176) |
 | 20 | Myhrabc | Intern,Technical Business Analyst / Product Owner | Business Analysis | Carrollton, TX | Other Texas | 2026-09-26 | [Apply](https://myhrabc.wd5.myworkdayjobs.com/Global/job/Carrollton-TX/Intern-Technical-Business-Analyst---Product-Owner_R2613660) |
 
-*Generated 2026-12-05 22:52 UTC.*
+*Generated 2026-12-06 02:01 UTC.*
