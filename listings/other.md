@@ -1,10 +1,19 @@
-# Other (3862)
+# Other (3857)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [iCapital Network](https://go.vansh.nyc/1U3) | Data Governance, Engineering and Analytics Intern | New York, NY | Summer | 2026-12-07 | 0 | vanshb03-2026, vanshb03-2027 |
+| [HeartFlow](https://go.vansh.nyc/1U4) | Information Security Analyst Intern | San Francisco, CA | Summer | 2026-12-07 | 0 | vanshb03-2026, vanshb03-2027 |
+| [Textron](https://go.vansh.nyc/1U1) | Software Engineer 1 Intern | Hunt Valley, MD, Cockeysville, MD | Summer | 2026-12-07 | 0 | vanshb03-2026, vanshb03-2027 |
+| [KPMG](https://go.vansh.nyc/1TZ) | Cybersecurity Incident Response Intern | Montreal, Canada, Quebec City, Canada | Summer | 2026-12-07 | 0 | vanshb03-2026, vanshb03-2027 |
+| [KPMG](https://go.vansh.nyc/1TW) | Cyber Security Intern | Montreal, Canada, Brossard, Canada, Mount Royal, Canada, Saint-Laurent, Canada, Terrebonne, Canada | Summer | 2026-12-07 | 0 | vanshb03-2026, vanshb03-2027 |
+| [Shure](https://go.vansh.nyc/1TX) | Artificial Intelligence (AI) Engineering Intern | Niles, IL | Summer | 2026-12-07 | 0 | vanshb03-2026, vanshb03-2027 |
+| [KPMG](https://go.vansh.nyc/1TV) | Cyber Security Intern, Risk Services | Montreal, Canada | Summer | 2026-12-07 | 0 | vanshb03-2026, vanshb03-2027 |
 | [ProArch](https://go.vansh.nyc/1TK) | Cybersecurity Intern, Security Consulting | Rochester, NY | Spring | 2026-12-07 | 0 | vanshb03-2026, vanshb03-2027 |
+| [KLA](https://go.vansh.nyc/1U0) | AI and Machine Learning Engineering Intern, Multiple Teams | Milpitas, CA | Summer | 2026-12-07 | 0 | vanshb03-2026, vanshb03-2027 |
+| [Constellation Energy](https://go.vansh.nyc/1TS) | AI Analyst Co-op | Baltimore, MD | Spring | 2026-12-07 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Rockwell Automation](https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/United-States-of-America-Mayfield-Heights/Spring-2027-Co-op--Embedded-Software-Engineer--January-2027---August-2027-_R26-3473-1) | Co-op, Embedded Software Engineer (Jun - Dec 2027) | United States of America Mayfield Heights |  | 2026-12-06 | 1 | dreamwork-2027 |
 | [SemiAnalysis](https://go.vansh.nyc/1TB) | AI Tokenomics Intern | San Francisco, CA | Summer | 2026-12-06 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Squarepoint Capital](https://go.vansh.nyc/1Tw) | Software Developer Intern | Montreal, Canada | Summer | 2026-12-06 | 1 | vanshb03-2026, vanshb03-2027 |
@@ -14,6 +23,7 @@
 | [Exo Group](https://secure6.saashr.com/ta/6216432.careers?ShowJob=654808013) | Line Design Services - Intern II | Magnolia, TX, 77355, USA |  | 2026-12-05 | 2 | dreamwork-2027 |
 | [North Carolina's Electric Cooperatives](https://recruiting.ultipro.com/nce1000ncem/jobboard/43e4a9c7-9321-42e7-8795-035a140772d9/opportunitydetail?opportunityid=90d42615-ba76-4fb2-bfd9-00b8437360d9) | Cybersecurity Intern - Energy United | Raleigh, North Carolina, 27616, United States |  | 2026-12-05 | 2 | dreamwork-2027 |
 | [TJX](https://tjx.wd1.myworkdayjobs.com/tjx_external/job/framingham-ma-01701/product-development-design-internship_req180685) | Product Development Design Internship | USA Home Office Framingham MA 770 Cochituate Rd |  | 2026-12-05 | 2 | dreamwork-2027 |
+| [Black Diamond Group](https://go.vansh.nyc/1TN) | Software Engineer Intern | Calgary, Canada | Summer | 2026-12-05 | 2 | vanshb03-2026, vanshb03-2027 |
 | [Utah Retirement Systems](https://intranet-urs.icims.com/jobs/3946/job?in_iframe=1) | Actuarial Intern | Salt Lake City, Utah, United States |  | 2026-12-05 | 2 | dreamwork-2027 |
 | [ProArch](https://go.vansh.nyc/1TF) | Cybersecurity Intern, Security Consulting | Atlanta, GA | Spring | 2026-12-05 | 2 | vanshb03-2026, vanshb03-2027 |
 | [ProArch](https://apply.workable.com/proarch-3/j/BD5ADDAFB9) | Cybersecurity Intern - Security Consulting | Atlanta, Georgia, United States |  | 2026-12-05 | 2 | dreamwork-2027 |
@@ -72,7 +82,6 @@
 | [American Eagle Financial Credit Unionorporated](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=591867b0-3ac8-477e-b882-022a555ed1ef&jobId=593227) | Intern, IT Systems & Endpoint | East Hartford, CT, US |  | 2026-12-05 | 2 | dreamwork-2027 |
 | [Tactile Medical](https://boards.greenhouse.io/tactilemedical/jobs/4531456009) | Data Analytics & Enablement Intern | Minneapolis, Minnesota |  | 2026-12-05 | 2 | dreamwork-2027 |
 | [Toyota Industries](https://myjobs.adp.com/tmhcareers/cx/job-details?reqId=5001241678900) | Product Design & Experience Co-Op | 5559 Inwood Drive |  | 2026-12-05 | 2 | dreamwork-2027 |
-| [Cintas](https://go.vansh.nyc/1TD) | IT Intern, Security, Governance, Risk, & Compliance | Mason, OH | Summer | 2026-12-05 | 2 | vanshb03-2026, vanshb03-2027 |
 | [Boston Public Health Commission](https://myjobs.adp.com/bphccareers/cx/job-details?reqId=5001241313006) | AI Engineer Intern | 1010 Massachusetts Avenue |  | 2026-12-05 | 2 | dreamwork-2027 |
 | [YAZAKI](https://career55.sapsf.eu/career?career_ns=job_listing&company=yazaki&career_job_req_id=165217) | Intern, IT Administration | United States |  | 2026-12-05 | 2 | dreamwork-2027 |
 | [PMA Companies](https://myjobs.adp.com/externalpmacompanies/cx/job-details?reqId=5001239884700) | Cyber Security Intern | Wallingford, Connecticut, United States |  | 2026-12-05 | 2 | dreamwork-2027 |
@@ -144,10 +153,8 @@
 | [Chick-fil-A](https://go.vansh.nyc/1Sf) | Digital Transformation & Technology Software Engineer Intern | Atlanta, GA | Summer | 2026-12-04 | 3 | vanshb03-2026, vanshb03-2027 |
 | [Wolf Trap Foundation For The Performing Arts](https://paycomonline.net/v4/ats/web.php/portal/8c8dd61bf1ac64c540603ed66b8cd134/jobs/394752) | Intern, Graphic Design (Summer 2027) (33093) | 1645 Trap Rd Vienna, Virginia, 22182 United States |  | 2026-12-04 | 3 | dreamwork-2027 |
 | [Kimley-Horn](https://jobs-kimley-horn.icims.com/jobs/31056/job?in_iframe=1) | Landscape Architecture Intern | Doral, Florida, United States |  | 2026-12-04 | 3 | dreamwork-2027 |
-| [Chick-fil-A](https://go.vansh.nyc/1Se) | Digital Transformation and Technology Software Engineer Intern | Atlanta, GA | Summer | 2026-12-04 | 3 | vanshb03-2026, vanshb03-2027 |
 | [Parsons Corporation](https://parsons.wd5.myworkdayjobs.com/Search/job/US---Remote-Any-Location/Computer-Engineering---Intern--Spring-2027-_R189303) | Computer Engineering - Intern (Spring 2027) | US - Remote (Any Location) |  | 2026-12-04 | 3 | dreamwork-2027 |
 | [Cambridge Associates](https://cambridgeassociates.wd5.myworkdayjobs.com/handshake/job/boston/data-science---ai-engineer-internship-program_jr0000493) | Data Science & AI Engineer Internship Program | Boston |  | 2026-12-04 | 3 | dreamwork-2027 |
-| [Chick-fil-A](https://go.vansh.nyc/1Tg) | Digital Transformation & Technology Software Engineer Intern | United States | Summer | 2026-12-04 | 3 | vanshb03-2026, vanshb03-2027 |
 | [Chick-fil-A](https://careers-chickfila.icims.com/jobs/20561/job?in_iframe=1) | Digital Transformation & Technology Software Engineer Intern, Summer 2027 | Support Center |  | 2026-12-04 | 3 | dreamwork-2027 |
 | [Toyota Research Institute](https://jobs.lever.co/tri/16ca9377-715c-44e2-a0de-494e3d2bb5a3) | Robotics Intern, Research Transfer and Operations | Los Altos, CA |  | 2026-12-04 | 3 | dreamwork-2027 |
 | [Lennox International](https://globalcareers-lennox.icims.com/jobs/59838/job?in_iframe=1) | Product Management Intern | Richardson, Texas, United States |  | 2026-12-04 | 3 | dreamwork-2027 |
@@ -246,12 +253,10 @@
 | [Cornerstones of Care](https://paycomonline.net/v4/ats/web.php/portal/63c88b9658e343fed0c8aeb964a59fe2/jobs/310583) | Graphic Design Intern | 421 E 137th Street KANSAS CITY, Missouri, 64145 United States |  | 2026-12-03 | 4 | dreamwork-2027 |
 | [Los Alamos National Laboratory](https://go.vansh.nyc/1Rw) | Earth System Modeling and Data Analyst Intern | United States | Summer | 2026-12-03 | 4 | vanshb03-2026, vanshb03-2027 |
 | [GlobalFoundries](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Austin/Commercial-Data---Insights-Intern--Summer-2027-_JR-2604230) | Commercial Data & Insights Intern (Summer 2027) | USA - Texas - Austin |  | 2026-12-03 | 4 | dreamwork-2027 |
-| [CARIAD](https://go.vansh.nyc/1RR) | Engineer Intern, VLA Triage & Infrastructure Optimization | Mountain View, CA | Summer | 2026-12-03 | 4 | vanshb03-2026, vanshb03-2027 |
 | [Cariad](https://job-boards.greenhouse.io/cariadinc/jobs/5500796008) | Contract - Intern Engineer I, VLA Triage & Infrastructure Optimization / ​No Relocation Assistance, Must Be Able To Start Right Away | Mountain View, CA |  | 2026-12-03 | 4 | dreamwork-2027 |
 | [Zebra](https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----WLAN-Engineer--Mobile-Computing_JR103933) | 2027 Summer Internship (US) – WLAN Engineer, Mobile Computing | Holtsville, New York |  | 2026-12-03 | 4 | dreamwork-2027 |
 | [Analysis Group](https://datasciencecareers-analysisgroup.icims.com/jobs/3287/job?in_iframe=1) | Data Science Intern (Master's) - Boston (2027 Start Date) | Boston, Massachusetts, United States |  | 2026-12-03 | 4 | dreamwork-2027 |
 | [Systems Engineering](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4701665) | Information Technology Internship | Portland, ME |  | 2026-12-03 | 4 | dreamwork-2027 |
-| [CARIAD](https://go.vansh.nyc/1Rx) | Engineer I Intern, VLA Data | Mountain View, CA | Summer | 2026-12-03 | 4 | vanshb03-2026, vanshb03-2027 |
 | [Cariad](https://job-boards.greenhouse.io/cariadinc/jobs/5500380008) | Contract - Intern Engineer, I VLA Data / ​No Relocation Assistance, Must Be Able To Start Right Away | Mountain View, CA |  | 2026-12-03 | 4 | dreamwork-2027 |
 | [JPL](https://jpl.applytojob.com/apply/oDHlQXnigi/Digital-Design-Intern-Summer-2027) | Digital Design Intern (Summer 2027) | Harrisburg, PA |  | 2026-12-03 | 4 | dreamwork-2027 |
 | [Teradyne](https://go.vansh.nyc/1SU) | Software Engineering Intern | Tualatin, OR | Summer | 2026-12-03 | 4 | vanshb03-2026, vanshb03-2027 |
@@ -477,11 +482,7 @@
 | [SMRT](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4700015) | Paid Interior Design Student Intern | Portland, ME |  | 2026-12-02 | 5 | dreamwork-2027 |
 | [Emerson Electric](https://go.vansh.nyc/1Pi) | Hardware Engineering Intern, Digital | Austin, TX | Summer | 2026-12-02 | 5 | vanshb03-2026, vanshb03-2027 |
 | [Klick](https://go.vansh.nyc/1OL) | Associate Data Solutions Consultant Intern | Toronto, Canada | Summer | 2026-12-02 | 5 | vanshb03-2026, vanshb03-2027 |
-| [Intuitive](https://go.vansh.nyc/1OC) | Data Science & Analytics Engineering Intern | Sunnyvale, CA | Summer | 2026-12-02 | 5 | vanshb03-2026, vanshb03-2027 |
-| [Intuitive](https://go.vansh.nyc/1OD) | AI Solutions Engineering Intern, Global Operations | Sunnyvale, CA | Summer | 2026-12-02 | 5 | vanshb03-2026, vanshb03-2027 |
 | [Samsung Semiconductor](https://go.vansh.nyc/1Oz) | AI Storage Systems Engineering Intern | San Jose, CA | Summer | 2026-12-02 | 5 | vanshb03-2026, vanshb03-2027 |
-| [Intuitive](https://go.vansh.nyc/1OA) | Software Engineering Intern | Sunnyvale, CA | Summer | 2026-12-02 | 5 | vanshb03-2026, vanshb03-2027 |
-| [Intuitive](https://go.vansh.nyc/1OB) | Embedded Software Engineering Intern | Sunnyvale, CA | Summer | 2026-12-02 | 5 | vanshb03-2026, vanshb03-2027 |
 | [Intuitive](https://jobs.smartrecruiters.com/Intuitive/744000164668224-data-science-analytics-engineering-intern?oga=true) | Data Science & Analytics Engineering Intern | Sunnyvale, CA, United States |  | 2026-12-02 | 5 | dreamwork-2027 |
 | [Intuitive](https://jobs.smartrecruiters.com/Intuitive/744000164668000-ai-solutions-engineering-intern-global-operations?oga=true) | AI Solutions Engineering Intern, Global Operations | Sunnyvale, CA, United States |  | 2026-12-02 | 5 | dreamwork-2027 |
 | [Intuitive](https://jobs.smartrecruiters.com/Intuitive/744000164668929-software-engineering-intern?oga=true) | Software Engineering Intern | Sunnyvale, CA, United States |  | 2026-12-02 | 5 | dreamwork-2027 |
@@ -530,7 +531,6 @@
 | [Hook Music](https://jobs.ashbyhq.com/hookmusic/4a8aecb9-9876-4019-83d9-8479dd364ff1) | QA Intern | New York City |  | 2026-12-01 | 6 | dreamwork-2027 |
 | [United Educators](https://www.ue.org/about-ue/careers/job-openings?gh_jid=5313569007) | Product Management Intern | Bethesda, Maryland |  | 2026-12-01 | 6 | dreamwork-2027 |
 | [T-Mobile](https://go.vansh.nyc/1O1) | Site Reliability Engineering Intern, Supply Chain Technology | Atlanta, GA | Summer | 2026-12-01 | 6 | vanshb03-2026, vanshb03-2027 |
-| [Intuitive](https://go.vansh.nyc/1O2) | Product Analytics & Data Science Intern | Sunnyvale, CA | Summer | 2026-12-01 | 6 | vanshb03-2026, vanshb03-2027 |
 | [Intuitive](https://jobs.smartrecruiters.com/Intuitive/744000164650119-product-analytics-data-science-intern?oga=true) | Product Analytics & Data Science Intern | Sunnyvale, CA, United States |  | 2026-12-01 | 6 | dreamwork-2027 |
 | [Ralliant](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/cx_1001/job/11150) | Software Architecture Intern (Summer 2027) | Beaverton, OR, United States |  | 2026-12-01 | 6 | dreamwork-2027 |
 | [Trane Technologies](https://go.vansh.nyc/1Ru) | BrainBox AI Intern | Montreal, Canada | Summer | 2026-12-01 | 6 | vanshb03-2026, vanshb03-2027 |
@@ -1084,7 +1084,6 @@
 | [Worthington Enterprises](https://go.vansh.nyc/1Gj) | AI Intern | Columbus, OH | Summer | 2026-11-20 | 17 | vanshb03-2026, vanshb03-2027 |
 | [Piper Sandler](https://go.vansh.nyc/1G3) | Equities Trading Technology Intern | Greenwich, CT | Summer | 2026-11-20 | 17 | vanshb03-2026, vanshb03-2027 |
 | [TMX Group](https://go.vansh.nyc/1Fp) | Junior Vulnerability Management Analyst Intern | Toronto, Canada | Winter | 2026-11-20 | 17 | vanshb03-2026, vanshb03-2027 |
-| [Mackenzie Investments](https://go.vansh.nyc/1F8) | AI Program Intern | Toronto, Canada | Winter | 2026-11-20 | 17 | vanshb03-2026, vanshb03-2027 |
 | [Ralliant](https://go.vansh.nyc/1EU) | Software Engineering Intern, AI Building | Beaverton, OR | Summer | 2026-11-20 | 17 | vanshb03-2026, vanshb03-2027 |
 | [Caesars Entertainment](https://go.vansh.nyc/1ES) | IAM Cybersecurity Intern | Las Vegas, NV | Summer | 2026-11-20 | 17 | vanshb03-2026, vanshb03-2027 |
 | [Lucid Motors](https://go.vansh.nyc/1DI) | AI & Data Intern, Applied AI/Machine Learning | Newark, CA | Summer | 2026-11-20 | 17 | vanshb03-2026, vanshb03-2027 |
@@ -1426,7 +1425,6 @@
 | [Bask Health](https://go.vansh.nyc/1vy) | Product Engineering Intern | Remote, United States | Summer | 2026-11-11 | 26 | vanshb03-2026, vanshb03-2027 |
 | [Systems Planning and Analysis](https://go.vansh.nyc/1xp) | UI/UX Software Intern | Alexandria, VA | Summer | 2026-11-11 | 26 | vanshb03-2026, vanshb03-2027 |
 | [Systems Planning and Analysis](https://go.vansh.nyc/1xq) | Data Engineering Intern | Alexandria, VA | Summer | 2026-11-11 | 26 | vanshb03-2026, vanshb03-2027 |
-| [Selective Insurance Company of America](https://go.vansh.nyc/1xn) | IT Information Management Intern | Charlotte, NC | Summer | 2026-11-11 | 26 | vanshb03-2026, vanshb03-2027 |
 | [Medpace](https://go.vansh.nyc/1xj) | Clinical Informatics Co-op | Cincinnati, OH | Summer | 2026-11-11 | 26 | vanshb03-2026, vanshb03-2027 |
 | [Johnson Financial Group](https://go.vansh.nyc/1Qz) | Information Technology / Security Rotational Intern | Racine, WI | Summer | 2026-11-11 | 26 | vanshb03-2026, vanshb03-2027 |
 | [Garmin International](https://go.vansh.nyc/1xf) | IT DevOps Administrator Intern | Olathe, KS | Summer | 2026-11-11 | 26 | vanshb03-2026, vanshb03-2027 |
@@ -2190,7 +2188,6 @@
 | [Tri](https://jobs.lever.co/tri/0e7063a7-7761-4843-bc28-bf7870fa44b3) | Human Interactive Driving Intern, Platform Research Systems Integration | Los Altos, CA |  | 2026-10-29 | 39 | dreamwork-2027 |
 | [Walmart](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-Always-AR-Bentonville-Home-Office/R-2690844--USA--Corporate-Intern---Market-Strategy-Data-Science-Intern_R-2690844) | R-2690844 (USA) Corporate Intern: Market Strategy Data Science Intern | (USA) Always AR Bentonville Home Office |  | 2026-10-29 | 39 | dreamwork-2027 |
 | [Nintendo](https://careers.nintendo.com/?gh_jid=4472147009) | Intern - Software Engineer, Connectivity (NTD) | Redmond, WA |  | 2026-10-29 | 39 | dreamwork-2027 |
-| [Interco](https://go.vansh.nyc/Zy) | Software Development Intern, React | St. Louis, MO | Summer | 2026-10-29 | 39 | vanshb03-2026, vanshb03-2027 |
 | [Interco](https://jobs.smartrecruiters.com/Interco/744000158581114-paid-internship-software-development-react-?oga=true) | Paid Internship -- Software Development -- React | St. Louis, MO, United States |  | 2026-10-29 | 39 | dreamwork-2027 |
 | [National Interstate Insurance](https://go.vansh.nyc/Zd) | Extreme Programming Engineer Intern | Cincinnati, OH | Summer | 2026-10-29 | 39 | vanshb03-2026, vanshb03-2027 |
 | [National Interstate Insurance](https://go.vansh.nyc/Zf) | IT Data Intern | Cincinnati, OH | Summer | 2026-10-29 | 39 | vanshb03-2026, vanshb03-2027 |
@@ -3444,7 +3441,6 @@
 | [Tencent](https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-California-Los-Angeles/Tencent-Cloud-CPaaS-Product-Management-Intern_R108020) | Tencent Cloud CPaaS Product Management Intern | US-California-Los Angeles |  | 2026-09-01 | 97 | dreamwork-2027 |
 | [R.E. Mason](https://job-boards.greenhouse.io/remason/jobs/4390538009) | Co-Op Opportunity - IT/OT Services Engineering | Charlotte, North Carolina, United States; Raleigh, North Carolina, United States; Richmond, Virginia, United States |  | 2026-09-01 | 97 | dreamwork-2027 |
 | [R.E. Mason](https://job-boards.greenhouse.io/remason/jobs/4390458009) | Co-Op Opportunity - Automation Engineering | Charlotte, North Carolina, United States; Raleigh, North Carolina, United States; Richmond, Virginia, United States |  | 2026-09-01 | 97 | dreamwork-2027 |
-| [Textron](https://go.vansh.nyc/LE) | Autonomy Engineer Intern, Air Systems | Hunt Valley, MD, Cockeysville, MD | Summer | 2026-09-01 | 97 | vanshb03-2026, vanshb03-2027 |
 | [Salesforce](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Software-Engineer_JR340771-1) | Summer 2027 Intern - Software Engineer | California - San Francisco |  | 2026-09-01 | 97 | dreamwork-2027 |
 | [Uscareers Lennox](https://uscareers-lennox.icims.com/jobs/54691/mobile-applications-intern/job) | Mobile Applications Intern | Richardson, TX, US |  | 2026-09-01 | 97 | dreamwork-2027 |
 | [Elanco](https://elanco.wd5.myworkdayjobs.com/External_Career/job/Indianapolis-IN/Junior-IT-Engineer---Information-Technology-Intern--Summer-2027-_R0026986-1) | Junior IT Engineer – Information Technology Intern (Summer 2027) | Indianapolis, IN |  | 2026-09-01 | 97 | dreamwork-2027 |
@@ -3697,7 +3693,6 @@
 | [Serval](https://go.vansh.nyc/1kU) | Software Engineer Intern | San Francisco, CA | Summer | 2026-07-13 | 147 | vanshb03-2026, vanshb03-2027 |
 | [DRW](https://job-boards.greenhouse.io/drweng/jobs/7668776) | Quantitative Trading Analyst Intern | Chicago, Illinois |  | 2026-07-13 | 147 | dreamwork-2027 |
 | [Jump Trading](https://go.vansh.nyc/3t) | Campus Systems Engineer Intern | Chicago, IL | Summer | 2026-07-10 | 150 | vanshb03-2026, vanshb03-2027 |
-| [Jump Trading](https://go.vansh.nyc/3k) | Quantitative Trader Intern | Chicago, IL, New York, NY | Summer | 2026-07-09 | 151 | vanshb03-2026, vanshb03-2027 |
 | [Labelbox](https://job-boards.greenhouse.io/labelbox/jobs/5177341007) | Cyber Security Intern (contract) | Remote, United States |  | 2026-07-07 | 153 | dreamwork-2027 |
 | [Anduril](https://go.vansh.nyc/3h) | Software Engineer Intern | Atlanta, GA, Boston, MA, Costa Mesa, CA, Irvine, CA, Reston, VA, Seattle, WA | Summer | 2026-07-07 | 153 | vanshb03-2026, vanshb03-2027 |
 | [DE Shaw](https://go.vansh.nyc/3g) | Software Developer Intern | New York, NY | Summer | 2026-07-07 | 153 | vanshb03-2026, vanshb03-2027 |
