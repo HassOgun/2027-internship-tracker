@@ -1,5 +1,25 @@
 [
   {
+    "company_name": "Samsung Semiconductor",
+    "title": "Generative AI Software Engineer Intern",
+    "url": "https://go.vansh.nyc/1UO",
+    "locations": [
+      "San Jose, CA"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1796708421,
+    "date_updated": 1796710041,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
     "company_name": "Ally Financial",
     "title": "Technology Intern, Software Engineering",
     "url": "https://go.vansh.nyc/1UN",
@@ -773,7 +793,7 @@
   {
     "company_name": "NVIDIA",
     "title": "Product Management MBA Intern, Nemotron - Summer 2027",
-    "url": "https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Nemotron---Summer-2027_JR2030440",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Nemotron---Summer-2027_JR2030440",
     "locations": [
       "Santa Clara, CA"
     ],
@@ -35286,25 +35306,6 @@
   },
   {
     "company_name": "NVIDIA",
-    "title": "Business Operations Innovation Intern, Software and Services Operations \u2013 2027",
-    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Business-Operations-Innovation-Intern--Software-and-Services-Operations---2027_JR2029794",
-    "locations": [
-      "Santa Clara, CA"
-    ],
-    "terms": [
-      "2027"
-    ],
-    "category": "Software Engineering",
-    "date_posted": 1795996800,
-    "date_updated": 1795996800,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "applyguy-2027"
-    ]
-  },
-  {
-    "company_name": "NVIDIA",
     "title": "Developer Relationship Management Intern, NVIDIA DRIVE Automotive \u2013 Summer 2027",
     "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Relationship-Management-Intern--NVIDIA-DRIVE-Automotive---Summer-2027_JR2029332",
     "locations": [
@@ -37575,7 +37576,7 @@
     "category": "Software",
     "date_posted": 1795478400,
     "date_updated": 1795829118,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -67487,7 +67488,7 @@
     "category": "Hardware",
     "date_posted": 1794986036,
     "date_updated": 1794986105,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"

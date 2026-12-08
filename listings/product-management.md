@@ -4,7 +4,7 @@
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
-| [NVIDIA](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Nemotron---Summer-2027_JR2030440) | Product Management MBA Intern, Nemotron - Summer 2027 | Santa Clara, CA | Summer 2027 | 2026-12-08 | 0 | applyguy-2027 |
+| [NVIDIA](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Nemotron---Summer-2027_JR2030440) | Product Management MBA Intern, Nemotron - Summer 2027 | Santa Clara, CA | Summer 2027 | 2026-12-08 | 0 | applyguy-2027 |
 | [Smartsheet](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8457673) | Product Management Intern - AI Experiences Team | Bellevue, WA | Summer 2027 | 2026-12-07 | 1 | simplify-2026 |
 | [NVIDIA](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Nemotron---Summer-2027_JR2030440) | Product Management MBA Intern | Canada, Santa Clara, CA, United States | Summer 2027 | 2026-12-07 | 1 | simplify-2026 |
 | [Aireon](https://careers-aireon.icims.com/jobs/5358/product-management-%28sales-%26-marketing%29-internship-%e2%80%93-summer-2027%e2%80%af/job) | Product Management (Sales & Marketing) Internship &ndash; Summer 2027 | McLean, VA | Summer 2027 | 2026-12-07 | 1 | applyguy-2027 |

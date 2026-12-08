@@ -1,4 +1,4 @@
-# Hardware Engineering (857)
+# Hardware Engineering (856)
 
 [← back to index](../README.md)
 
@@ -172,7 +172,6 @@
 | [Samsung](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8206036003) | HBM Memory Architecture Intern | San Jose, CA | N/A | 2026-11-18 | 20 | simplify-2026 |
 | [Samsung](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8208600003) | Architecture Research Engineer Intern - Agentic AI Workload Characterization | San Jose, CA | N/A | 2026-11-18 | 20 | simplify-2026 |
 | [Lightmatter](https://boards.greenhouse.io/lightmatter/jobs/5479849008) | Photonics Circuit Simulation Intern | Mountain View, CA | Summer 2027 | 2026-11-18 | 20 | simplify-2026 |
-| [Canadian Strategic Missions](https://csmc.bamboohr.com/careers/51/) | Engineering Intern - Labs | Waterloo, ON, Canada | N/A | 2026-11-18 | 20 | simplify-2026 |
 | [Analog Devices](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-TX-Austin-Plaza-on-the-Lake/Embedded-Software-Engineer-Intern_R269548) | Embedded Software Engineer Intern | Austin, TX | N/A | 2026-11-18 | 20 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Analog Devices](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-CA-San-Jose-Rio-Robles/Analog-Design-Engineer-Intern_R269549) | Analog Design Engineer Intern | San Jose, CA | N/A | 2026-11-18 | 20 | simplify-2026 |
 | [Bose](https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Software-Engineer-Co-op_R29387) | Software Engineer Co-op | Framingham, MA | Spring 2027 | 2026-11-18 | 20 | simplify-2026, vanshb03-2026, vanshb03-2027 |
