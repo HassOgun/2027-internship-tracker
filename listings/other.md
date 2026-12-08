@@ -1,17 +1,20 @@
-# Other (3846)
+# Other (3852)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [ViaSat](https://go.vansh.nyc/1UL) | Cybersecurity Software Engineer Intern | Carlsbad, CA | Summer | 2026-12-08 | 0 | vanshb03-2026, vanshb03-2027 |
 | [ByteDance](https://go.vansh.nyc/1UD) | Software Engineer Intern, Infrastructure Distributed Storage | San Jose, CA | Summer | 2026-12-08 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Magna](https://magna.wd3.myworkdayjobs.com/Magna/job/Southfield-Michigan-US/Intern---Engineering-Software_R00260232) | Intern - Engineering Software | Southfield, Michigan, US |  | 2026-12-08 | 0 | dreamwork-2027 |
+| [Smartsheet Job Ads](https://go.vansh.nyc/1UF) | Software Engineering Intern, Vsactual | Bellevue, WA | Summer | 2026-12-08 | 0 | vanshb03-2026, vanshb03-2027 |
 | [NC Careers](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Raleigh-Wake/Groundwater-Quality-Data---Visualization-Intern_JR-129687) | Groundwater Quality Data & Visualization Intern | Raleigh Wake |  | 2026-12-07 | 1 | dreamwork-2027 |
 | [NC Careers](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/WNC-Recovery-Grants-Program-Data-Analysis---Program-Evaluation-Intern_JR-129872) | WNC Recovery Grants Program Data Analysis & Program Evaluation Intern | Wake County, NC |  | 2026-12-07 | 1 | dreamwork-2027 |
 | [NC Careers](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Johnston-County-NC/Horticulture-Design-and-Education-Intern_JR-129867) | Horticulture Design and Education Intern | Johnston County, NC |  | 2026-12-07 | 1 | dreamwork-2027 |
 | [NC Careers](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/McDowell-County-NC/A-V-Production-Technology-Intern_JR-129840) | A/V Production Technology Intern | McDowell County, NC |  | 2026-12-07 | 1 | dreamwork-2027 |
 | [NC Careers](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Carteret-County-NC/Commercial-Fisheries-Characterization-Analyst-Intern_JR-129742) | Commercial Fisheries Characterization Analyst Intern | Carteret County, NC |  | 2026-12-07 | 1 | dreamwork-2027 |
 | [NC Careers](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Raleigh-Wake/Curriculum-Development-for-Wastewater-Operators-Intern_JR-129719) | Curriculum Development for Wastewater Operators Intern | Raleigh Wake |  | 2026-12-07 | 1 | dreamwork-2027 |
+| [Smartsheet Job Ads](https://go.vansh.nyc/1UE) | Software Engineer Intern, Find Team | Bellevue, WA | Summer | 2026-12-07 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Modmed](https://modmed.wd501.myworkdayjobs.com/ModMed12/job/Boca-Raton-FL/Security-Operations-Intern-1_R5359) | Security Operations Intern-1 | Boca Raton, FL |  | 2026-12-07 | 1 | dreamwork-2027 |
 | [Milliman](https://go.vansh.nyc/1Uk) | AI Product Engineer Intern, CMH Health | Remote, United States | Spring | 2026-12-07 | 1 | vanshb03-2026, vanshb03-2027 |
 | [XPENG Motors](https://go.vansh.nyc/1Ul) | Research Scientist Intern, Foundation Models, World Models, and Closed-Loop RL | Santa Clara, CA | Summer | 2026-12-07 | 1 | vanshb03-2026, vanshb03-2027 |
@@ -35,6 +38,9 @@
 | [Rockwell Automation](https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/United-States-of-America-Mayfield-Heights/Spring-2027-Co-op--Embedded-Software-Engineer--January-2027---August-2027-_R26-3473-1) | Co-op, Embedded Software Engineer (Jun - Dec 2027) | United States of America Mayfield Heights |  | 2026-12-07 | 1 | dreamwork-2027 |
 | [ProArch](https://go.vansh.nyc/1TK) | Cybersecurity Intern, Security Consulting | Rochester, NY | Spring | 2026-12-07 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Healthcare](https://healthcare.wd1.myworkdayjobs.com/Search/job/US-Minnesota-Eagan/Data-Science-Intern--Solventum---Summer-2027-_R01135929) | Data Science Intern (Solventum) (Summer 2027) | US, Minnesota, Eagan |  | 2026-12-07 | 1 | dreamwork-2027 |
+| [Ally Financial](https://go.vansh.nyc/1UN) | Technology Intern, Software Engineering | Detroit, MI, Charlotte, NC | Summer | 2026-12-07 | 1 | vanshb03-2026, vanshb03-2027 |
+| [Cooper Standard](https://go.vansh.nyc/1UH) | AI & Digital Tools Intern, Fluids Product Development | Northville, MI | Summer | 2026-12-07 | 1 | vanshb03-2026, vanshb03-2027 |
+| [Bristol Myers Squibb](https://go.vansh.nyc/1UG) | Agentic AI & Enterprise Workflow Automation Intern | Remote, United States, Princeton, NJ | Summer | 2026-12-07 | 1 | vanshb03-2026, vanshb03-2027 |
 | [STV](https://go.vansh.nyc/1UB) | Data Analyst Intern | San Francisco, CA | Spring | 2026-12-07 | 1 | vanshb03-2026, vanshb03-2027 |
 | [RAVE Aerospace](https://go.vansh.nyc/1Uz) | Software Engineering Intern, Test Automation | Laramie, WY | Summer | 2026-12-07 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Underwriters Laboratories](https://go.vansh.nyc/1Uy) | Data Science Intern | Remote, United States | Summer | 2026-12-07 | 1 | vanshb03-2026, vanshb03-2027 |
