@@ -1,5 +1,45 @@
 [
   {
+    "company_name": "Autonomique",
+    "title": "Robotics/Physical AI Manipulation Intern",
+    "url": "https://go.vansh.nyc/1VD",
+    "locations": [
+      "Menlo Park, CA"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1796789267,
+    "date_updated": 1796789349,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Generac",
+    "title": "Software Engineer Co-op",
+    "url": "https://go.vansh.nyc/1VC",
+    "locations": [
+      "Toronto, Canada"
+    ],
+    "terms": [
+      "Winter"
+    ],
+    "category": "Other",
+    "date_posted": 1796688000,
+    "date_updated": 1796789206,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
     "company_name": "Nuclear Promise X",
     "title": "Software Developer Intern",
     "url": "https://go.vansh.nyc/1kV",
@@ -17,6 +57,44 @@
     "_sources": [
       "vanshb03-2026",
       "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "The Aerospace Corporation",
+    "title": "Computer Science/Data Engineering Intern - Datacentric Platforms and Architectures Department - Information Systems and Cyber Division",
+    "url": "https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Computer-Science-Data-Engineering-Grad-Intern_R017436",
+    "locations": [
+      "El Segundo, CA"
+    ],
+    "terms": [
+      "N/A"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1796688000,
+    "date_updated": 1796782167,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Samsung Research America",
+    "title": "Machine Learning Research Engineer Intern - AI Agent Security",
+    "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8971522002",
+    "locations": [
+      "Mountain View, CA"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1796776348,
+    "date_updated": 1796782029,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
     ]
   },
   {
@@ -505,7 +583,8 @@
     "is_visible": true,
     "_sources": [
       "simplify-2026",
-      "vanshb03-2026"
+      "vanshb03-2026",
+      "vanshb03-2027"
     ]
   },
   {
@@ -3873,6 +3952,25 @@
     ]
   },
   {
+    "company_name": "Geoprobe Systems\u00ae",
+    "title": "Software Development Intern",
+    "url": "https://apply.workable.com/geoprobe/j/C17B5D6E69/",
+    "locations": [
+      "Salina, KS"
+    ],
+    "terms": [
+      "Not specified"
+    ],
+    "category": "Software Engineering",
+    "date_posted": 1796688000,
+    "date_updated": 1796688000,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "applyguy-2027"
+    ]
+  },
+  {
     "company_name": "HRL Laboratories",
     "title": "GNC Embedded Software Engineer Co-Op/Intern",
     "url": "https://jobs.lever.co/dodmg/c83a4640-9804-4c03-9964-f148665318c4",
@@ -6837,7 +6935,7 @@
     "category": "Quant",
     "date_posted": 1796658486,
     "date_updated": 1796658676,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -7530,25 +7628,6 @@
       "Summer 2027"
     ],
     "category": "Product",
-    "date_posted": 1796601600,
-    "date_updated": 1796601600,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "applyguy-2027"
-    ]
-  },
-  {
-    "company_name": "Microsoft",
-    "title": "Software Engineer: Intern Opportunities for University Students, CoreAI, Redmond, WA",
-    "url": "https://apply.careers.microsoft.com/careers/job/1970393557114913",
-    "locations": [
-      "United States, Washington, Redmond"
-    ],
-    "terms": [
-      "Not specified"
-    ],
-    "category": "Software Engineering",
     "date_posted": 1796601600,
     "date_updated": 1796601600,
     "active": true,
@@ -29495,7 +29574,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1796166583,
     "date_updated": 1796166758,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -70160,25 +70239,6 @@
     ]
   },
   {
-    "company_name": "Microsoft",
-    "title": "Research Intern - AI Software Systems",
-    "url": "https://apply.careers.microsoft.com/careers/job/1970393557075527",
-    "locations": [
-      "United States, Washington, Redmond"
-    ],
-    "terms": [
-      "Not specified"
-    ],
-    "category": "Software Engineering",
-    "date_posted": 1794960000,
-    "date_updated": 1794960000,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "applyguy-2027"
-    ]
-  },
-  {
     "company_name": "Samsung Semiconductor",
     "title": "Intern, SSD Firmware Engineer",
     "url": "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8208662003",
@@ -73215,25 +73275,6 @@
     ],
     "terms": [
       "Summer 2027"
-    ],
-    "category": "Software Engineering",
-    "date_posted": 1794873600,
-    "date_updated": 1794873600,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "applyguy-2027"
-    ]
-  },
-  {
-    "company_name": "Microsoft",
-    "title": "Research Intern - Firmware Security",
-    "url": "https://apply.careers.microsoft.com/careers/job/1970393557075140",
-    "locations": [
-      "United States, Washington, Redmond"
-    ],
-    "terms": [
-      "Not specified"
     ],
     "category": "Software Engineering",
     "date_posted": 1794873600,
@@ -82343,25 +82384,6 @@
     "url": "https://martinmarietta.wd5.myworkdayjobs.com/Martin_Marietta_Careers/job/Raleigh-NC/Intern--Software-Data-Integration-Engineer_JR024146",
     "locations": [
       "Raleigh, NC"
-    ],
-    "terms": [
-      "Not specified"
-    ],
-    "category": "Software Engineering",
-    "date_posted": 1794528000,
-    "date_updated": 1794528000,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "applyguy-2027"
-    ]
-  },
-  {
-    "company_name": "Microsoft",
-    "title": "Research Intern - MSR Software-Hardware Co-design",
-    "url": "https://apply.careers.microsoft.com/careers/job/1970393557073455",
-    "locations": [
-      "United States, Washington, Redmond"
     ],
     "terms": [
       "Not specified"
@@ -168726,7 +168748,7 @@
     "category": "Hardware",
     "date_posted": 1792540800,
     "date_updated": 1792621667,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -173913,7 +173935,7 @@
     "category": "Software",
     "date_posted": 1792449243,
     "date_updated": 1792449423,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -173933,7 +173955,7 @@
     "category": "Software",
     "date_posted": 1792449243,
     "date_updated": 1792449418,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026",
@@ -225479,7 +225501,7 @@
     "category": "Software",
     "date_posted": 1790029561,
     "date_updated": 1790040061,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -234905,7 +234927,7 @@
     "category": "Software",
     "date_posted": 1789598653,
     "date_updated": 1789599623,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -257886,7 +257908,7 @@
     "category": "Software",
     "date_posted": 1788962702,
     "date_updated": 1788963160,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -295012,7 +295034,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1787868884,
     "date_updated": 1787868901,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026",
@@ -329457,7 +329479,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1782943888,
     "date_updated": 1785600341,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -330030,7 +330052,7 @@
     "category": "Hardware",
     "date_posted": 1779844123,
     "date_updated": 1785580217,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -371499,25 +371521,6 @@
     ]
   },
   {
-    "company_name": "On the Go",
-    "title": "Software Intern",
-    "url": "https://jobs.dayforcehcm.com/en-US/otg/CANDIDATEPORTAL/jobs/39712",
-    "locations": [
-      "New York, NY"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Software Engineering",
-    "date_posted": 1776054371,
-    "date_updated": 1779873153,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
     "company_name": "GAINS",
     "title": "Data Science Intern",
     "url": "https://gainsystems.applytojob.com/apply/LYgorNYL2m/Data-Science-Intern",
@@ -372010,7 +372013,7 @@
     "category": "Software",
     "date_posted": 1779844123,
     "date_updated": 1779844183,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -372048,7 +372051,7 @@
     "category": "Quant",
     "date_posted": 1779844123,
     "date_updated": 1779844142,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -379975,7 +379978,7 @@
     "category": "Software",
     "date_posted": 1779152916,
     "date_updated": 1779152941,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -408168,25 +408171,6 @@
     "category": "AI/ML/Data",
     "date_posted": 1776463424,
     "date_updated": 1776463561,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Leonardo DRS",
-    "title": "Technical Co-Op Intern - Software Engineering",
-    "url": "https://careers.leonardodrs.com/job/Cypress-2026-Technical-Co-Op-Intern-Software-Engineering-Cypress-CA-CA-90630/1381187400",
-    "locations": [
-      "Cypress, CA"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Software Engineering",
-    "date_posted": 1776054294,
-    "date_updated": 1776440234,
     "active": false,
     "is_visible": true,
     "_sources": [

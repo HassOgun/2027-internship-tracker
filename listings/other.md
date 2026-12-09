@@ -1,9 +1,10 @@
-# Other (3760)
+# Other (3762)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [Autonomique](https://go.vansh.nyc/1VD) | Robotics/Physical AI Manipulation Intern | Menlo Park, CA | Summer | 2026-12-09 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Intel](https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Data-Science-and-Analytics-Graduate-Intern-New-2027_JR0287857) | Data Science and Analytics Graduate Intern New 2027 | US, Oregon, Hillsboro |  | 2026-12-08 | 1 | dreamwork-2027 |
 | [Booz Allen Hamilton](https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/Dayton-OH/University---2027-Summer-Games-Software-Developer-Intern---Dayton--OH_R0252345) | University - 2027 Summer Games Software Developer Intern - Dayton, OH | Dayton, OH |  | 2026-12-08 | 1 | dreamwork-2027 |
 | [Booz Allen Hamilton](https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/McLean-VA/Corporate-Growth-AI---Data-Intelligence-Intern_R0254911) | Corporate Growth AI & Data Intelligence Intern | McLean, VA |  | 2026-12-08 | 1 | dreamwork-2027 |
@@ -32,6 +33,7 @@
 | [ViaSat](https://go.vansh.nyc/1UL) | Cybersecurity Software Engineer Intern | Carlsbad, CA | Summer | 2026-12-08 | 1 | vanshb03-2026, vanshb03-2027 |
 | [ByteDance](https://go.vansh.nyc/1UD) | Software Engineer Intern, Infrastructure Distributed Storage | San Jose, CA | Summer | 2026-12-08 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Smartsheet Job Ads](https://go.vansh.nyc/1UF) | Software Engineering Intern, Vsactual | Bellevue, WA | Summer | 2026-12-08 | 1 | vanshb03-2026, vanshb03-2027 |
+| [Generac](https://go.vansh.nyc/1VC) | Software Engineer Co-op | Toronto, Canada | Winter | 2026-12-08 | 1 | vanshb03-2026, vanshb03-2027 |
 | [T-Mobile](https://go.vansh.nyc/1Vu) | Software Engineering Intern, AI & Data Intelligence | Bellevue, WA | Summer | 2026-12-08 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Proofpoint](https://go.vansh.nyc/1Vq) | AI Platform Engineer Intern, Enterprise AI Enablement | Sunnyvale, CA | Summer | 2026-12-08 | 1 | vanshb03-2026, vanshb03-2027 |
 | [IDT](https://go.vansh.nyc/1Vg) | AI Software Engineer Intern | Mount Laurel, NJ | Summer | 2026-12-08 | 1 | vanshb03-2026, vanshb03-2027 |
