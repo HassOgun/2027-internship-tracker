@@ -1,9 +1,10 @@
-# Product Management (317)
+# Product Management (316)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [Sallie Mae](https://sallie-mae.wd5.myworkdayjobs.com/Careers/job/Newark-DE/College-Intern---Product-Management-Student-Lending_R26_000743) | College Intern - Product Management - Student Lending | Newark, DE | Summer 2027 | 2026-12-09 | 0 | simplify-2026 |
 | [FieldPulse](https://ats.rippling.com/fieldpulse/jobs/687b0e5c-fa21-41e4-bc28-a61d801329f3) | AI Product Manager Intern | Dallas, TX | Summer 2027 | 2026-12-08 | 1 | simplify-2026 |
 | [RAVE Aerospace](https://apply.workable.com/raveaerospace/j/3DB5554B06/apply) | Product Management Intern | Brea, CA | Winter 2027 | 2026-12-08 | 1 | simplify-2026 |
 | [Nasdaq](https://job-boards.greenhouse.io/nasdaq/jobs/4537613009) | Product Strategy Intern | London, UK | Summer 2027 | 2026-12-08 | 1 | simplify-2026 |
@@ -105,7 +106,6 @@
 | [APEX Analytix](https://ats.rippling.com/apexanalytix-careers/jobs/101ae05c-1f3c-4d80-9f71-216aa078c164) | Product Management Intern - DevOps | Greensboro, NC | Summer 2027 | 2026-11-17 | 22 | simplify-2026 |
 | [Schneider Electric](https://se.jibeapply.com/jobs/141204?icims=1&lang=en-us) | Offer Management Intern | Boston, MA, Foxborough, MA | Summer 2026 | 2026-11-17 | 22 | simplify-2026 |
 | [JP Morgan Chase](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210808799) | Payments Intern | London, UK | Spring 2027 | 2026-11-17 | 22 | simplify-2026 |
-| [Great American Insurance Company](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Technical-Product-Management-Intern---Summer-2027_R9883-1) | Technical Product Management Intern - Summer 2027 | Cincinnati, OH | Summer 2027 | 2026-11-17 | 22 | simplify-2026 |
 | [Gaig](https://gaig.wd1.myworkdayjobs.com/gaig_external/job/Cincinnati-OH-USA/Technical-Product-Management-Intern---Summer-2027_R9883-1) | Technical Product Management Intern - Summer 2027 | Cincinnati, OH | Summer 2027 | 2026-11-17 | 22 | applyguy-2027 |
 | [Duetti](https://jobs.lever.co/duetti/cbc1ad6f-ec3d-42d8-8a53-9cd2712787b2/apply) | Product Intern | NYC | Summer 2027 | 2026-11-16 | 23 | simplify-2026 |
 | [GM Financial](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261247) | Product Owner Intern | Arlington, TX | Summer 2027 | 2026-11-16 | 23 | simplify-2026 |
@@ -158,7 +158,7 @@
 | [Honeywell](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159658) | Product Management Intern - MBA | Atlanta, GA | Summer 2027 | 2026-11-06 | 33 | simplify-2026 |
 | [Cummins](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2441495) | Product Manager Intern | Peterborough, UK | Summer 2027 | 2026-11-06 | 33 | simplify-2026 |
 | [TikTok](https://lifeattiktok.com/search/7696000179569854725) | POI Content Product Manager Intern | San Jose, CA | Summer 2027 | 2026-11-06 | 33 | simplify-2026, vanshb03-2026, vanshb03-2027 |
-| [DwyerOmega](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4645741) | Product Management Intern - Pressure & Force | Michigan City, IN, Sunbury, OH | Summer 2027 | 2026-11-06 | 33 | simplify-2026, applyguy-2027 |
+| [DwyerOmega](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4645741) | Product Management Intern - Pressure & Force | Michigan City, IN, Sunbury, OH | Summer 2027 | 2026-11-06 | 33 | simplify-2026 |
 | [Equitable Bank](https://jobs.lever.co/eqbank/e4ed38f2-5de1-405f-a02d-c21f421bc7c1/apply) | Product Management Intern - Digital Banking | Toronto, ON, Canada | Winter 2027 | 2026-11-05 | 34 | simplify-2026 |
 | [Vizient](https://vizient.wd1.myworkdayjobs.com/Vizient_Careers/job/Irving-TX-75062-Vizient-Corporate-HQ/XMLNAME-2027-Summer-Internship---Product-Operations_36065R) | Product Operations Intern | Irving, TX | Summer 2027 | 2026-11-05 | 34 | simplify-2026 |
 | [SharkNinja](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4726452006) | Product Development Co-op | Needham, MA | Spring 2027 | 2026-11-04 | 35 | simplify-2026 |
@@ -174,7 +174,6 @@
 | [Cloudflare](https://boards.greenhouse.io/cloudflare/jobs/8328914) | Product Manager Intern | London, UK | Summer 2027 | 2026-10-29 | 41 | simplify-2026 |
 | [Cloudflare](https://boards.greenhouse.io/cloudflare/jobs/8274790) | Product Manager Intern | Austin, TX | Summer 2027 | 2026-10-29 | 41 | simplify-2026 |
 | [Skyworks](https://careers.skyworksinc.com/job/Greensboro-Product-Management-Intern-NC-27409/1444620700/?ats=successfactors) | Product Management Intern | United States | N/A | 2026-10-28 | 42 | simplify-2026 |
-| [TikTok](https://lifeattiktok.com/search/7701072604556642613) | Brand Search Ads Intern | NYC | N/A | 2026-10-27 | 43 | simplify-2026 |
 | [Dover](https://dover.wd103.myworkdayjobs.com/Dover/job/Keosauqua-Iowa-USA/Product-Management-Intern_JR102326) | Product Management Intern | Keosauqua, IA | N/A | 2026-10-27 | 43 | simplify-2026 |
 | [Micron Technology](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---NAND-Storage-Strategic-Roadmap-Planning_JR115838) | NAND Storage Strategic Roadmap Planning Intern | Boise, ID | N/A | 2026-10-27 | 43 | simplify-2026 |
 | [Micron Technology](https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/Intern---CMBU-Product-Management_JR115941) | CMBU Product Management Intern | San Jose, CA | N/A | 2026-10-27 | 43 | simplify-2026 |
