@@ -1,4 +1,4 @@
-# MIS Internship Top 20 — 2026-12-09
+# MIS Internship Top 20 — 2026-12-10
 
 Ranked by MIS role relevance, posting freshness, and location (Greater Houston, US remote, other Texas, then nationwide).
 
@@ -21,12 +21,12 @@ Ranked by MIS role relevance, posting freshness, and location (Greater Houston, 
 | 11 | Susquehanna International Group | Technical Business Analyst Co-op | Business Analysis | Remote (US) | US remote | 2026-10-15 | [Apply](https://go.vansh.nyc/a6) |
 | 12 | Centene Corporation | Undergraduate Data Analyst Intern | Data / BI | Remote, United States | US remote | 2026-12-01 | [Apply](https://go.vansh.nyc/1O9) |
 | 13 | Lifeway | Summer Internship - Business Intelligence | Data / BI | Remote in USA | US remote | 2026-11-23 | [Apply](https://hq-lifeway.icims.com/jobs/27218/job?mobile=true&needsRedirect=false) |
-| 14 | Bask Health | Product Operations Intern | Operations / Transformation | Remote in USA | US remote | 2026-11-11 | [Apply](https://apply.workable.com/bask-health-1/j/69C7B282BF/apply) |
-| 15 | Ancestry | Product Manager Co-op - DNA to Family History - Bridges | Product | Remote in USA | US remote | 2026-11-25 | [Apply](https://ancestry.wd501.myworkdayjobs.com/Careers/job/Remote/Product-Manager-Co-op---DNA-to-Family-History--Bridges-_R003505) |
+| 14 | Businessolver | Product Manager Intern - Accounting Majors | Product | Remote in USA | US remote | 2026-12-09 | [Apply](https://businessolver.com/careers/openings?gh_jid=8360510) |
+| 15 | Bask Health | Product Operations Intern | Operations / Transformation | Remote in USA | US remote | 2026-11-11 | [Apply](https://apply.workable.com/bask-health-1/j/69C7B282BF/apply) |
 | 16 | Amplify | Product Management Intern | Product | Remote in USA | US remote | 2026-10-19 | [Apply](https://jobs.ashbyhq.com/amplify/c95f690f-28af-42b1-8847-5dcf14c1155e) |
-| 17 | Bask Health | Product Management Intern | Product | Remote in USA | US remote | 2026-11-11 | [Apply](https://apply.workable.com/bask-health-1/j/AAE5145A49/apply) |
-| 18 | Method | Product Management Intern | Product | Remote in USA, Santa Clara, CA, Charlotte, NC, NYC, Remote in Canada | US remote | 2026-11-20 | [Apply](https://job-boards.greenhouse.io/method/jobs/8207585003) |
-| 19 | OneEthos | Product Management Intern | Product | Remote in USA | US remote | 2026-10-21 | [Apply](https://job-boards.greenhouse.io/oneethos/jobs/4459298009) |
-| 20 | Teamworks | Product Management MBA Intern | Product | Remote in USA | US remote | 2026-10-30 | [Apply](https://jobs.ashbyhq.com/teamworks/13cc2066-5dfe-45ec-8064-3d7a20d9fc06) |
+| 17 | Ancestry | Product Manager Co-op - DNA to Family History - Bridges | Product | Remote in USA | US remote | 2026-11-25 | [Apply](https://ancestry.wd501.myworkdayjobs.com/Careers/job/Remote/Product-Manager-Co-op---DNA-to-Family-History--Bridges-_R003505) |
+| 18 | Bask Health | Product Management Intern | Product | Remote in USA | US remote | 2026-11-11 | [Apply](https://apply.workable.com/bask-health-1/j/AAE5145A49/apply) |
+| 19 | Method | Product Management Intern | Product | Remote in USA, Santa Clara, CA, Charlotte, NC, NYC, Remote in Canada | US remote | 2026-11-20 | [Apply](https://job-boards.greenhouse.io/method/jobs/8207585003) |
+| 20 | OneEthos | Product Management Intern | Product | Remote in USA | US remote | 2026-10-21 | [Apply](https://job-boards.greenhouse.io/oneethos/jobs/4459298009) |
 
-*Generated 2026-12-09 23:47 UTC.*
+*Generated 2026-12-10 03:57 UTC.*
