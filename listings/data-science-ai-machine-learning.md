@@ -1,4 +1,4 @@
-# Data Science, AI & Machine Learning (1807)
+# Data Science, AI & Machine Learning (1805)
 
 [← back to index](../README.md)
 
@@ -33,7 +33,7 @@
 | [Baird](https://baird.wd1.myworkdayjobs.com/careers/job/WI-Milwaukee/Internship---Finance-Data---Analytics--Year-Roud--Immediate-Start-_R20261394-2) | Finance Data & Analytics Intern | Milwaukee, WI | Summer 2027 | 2026-12-09 | 1 | simplify-2026 |
 | [Bayesian Health](https://jobs.ashbyhq.com/bayesianhealth/4fc0701b-2fd3-4ee0-b39a-04c15e93b269/application?embed=true) | Data Science Intern | Remote in USA | Summer 2027 | 2026-12-09 | 1 | simplify-2026 |
 | [Motorola Solutions](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Edge-AI-Engineering-Intern--Summer-2027-_R71568) | Edge AI Engineer Intern | Plantation, FL | Summer 2027 | 2026-12-09 | 1 | simplify-2026, vanshb03-2026, vanshb03-2027 |
-| [Motorola Solutions](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Audio-Software-Engineering-Intern--Summer-2027-_R71567) | Audio Software Engineering Intern | Plantation, FL | Summer 2027 | 2026-12-09 | 1 | simplify-2026 |
+| [Motorola Solutions](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Audio-Software-Engineering-Intern--Summer-2027-_R71567) | Audio Software Engineering Intern | Plantation, FL | Summer 2027 | 2026-12-09 | 1 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Caterpillar](https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Irving-Texas/XMLNAME-2027-Summer-Corporate-Intern---Autonomy---Intelligent-Systems-Engineering--AISE-_R0000409025-1) | Corporate Intern - Autonomy & Intelligent Systems Engineering | SF, Irving, TX, Tucson, AZ, Illinois | Summer 2027 | 2026-12-09 | 1 | simplify-2026 |
 | [Bose](https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Audio-Machine-Learning-Research-Intern---Summer-2027_R29446) | Audio Machine Learning Research Intern - Summer 2027 | Framingham, MA | Summer 2027 | 2026-12-09 | 1 | simplify-2026 |
 | [Genentech](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Fall-Intern---Pharmaceutical-Technical-Development---Analytical-Development---Digital-Sciences_202612-131225) | 2027 Fall Intern - Multiple Teams | South SF | Summer 2027 | 2026-12-09 | 1 | simplify-2026 |
@@ -46,7 +46,6 @@
 | [Persona AI](https://jobs.ashbyhq.com/persona.ai/6ba25521-d9d2-481a-bb68-5385f1939f38/application?embed=true) | Perception Engineer Intern | Houston, TX, Pensacola, FL | Spring 2027, Summer 2027, Fall 2027 | 2026-12-09 | 1 | simplify-2026 |
 | [Sanofi](https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Framingham-MA/XMLNAME-2027-Summer-Co-op-Operational-Excellence-Digital-Analytics--Framingham--MA_R2851646-1) | Operational Excellence Digital Analytics Co-op | Framingham, MA | Summer 2027 | 2026-12-09 | 1 | simplify-2026 |
 | [American University](https://american.wd1.myworkdayjobs.com/au/job/Main-Campus-Washington-DC/OMA-Program-Assistant--Data--Student-_R5273) | OMA Program Assistant Intern - Data - Student | Washington, DC | Winter 2027 | 2026-12-09 | 1 | simplify-2026 |
-| [Elevance Health](https://elevancehealth.wd1.myworkdayjobs.com/en-US/ANT/job/VA-RICHMOND-2015-STAPLES-MILL-RD/Graduate-Clinical-Analytics-Intern--Summer-2027_JR210775-2) | Graduate Clinical Analytics Intern | Richmond, VA | Summer 2027 | 2026-12-09 | 1 | simplify-2026 |
 | [World Mechanics](https://jobs.ashbyhq.com/worldmechanics/3c632989-dcdc-49dc-881b-2b5b73ba71c8/application?embed=true) | Fellow | Montreal, QC, Canada, Berkeley, CA | N/A | 2026-12-09 | 1 | simplify-2026 |
 | [EPRI](https://vhr-epri.wd1.myworkdayjobs.com/epricareers/job/Charlotte-NC/Energy-Supply-Student-Internship--Data-Analytics-and-Data-Science--_REQ-4209) | Energy Supply Student Internship: Data Analytics and Data Science Intern | Remote in USA, Charlotte, NC | Summer 2027 | 2026-12-09 | 1 | simplify-2026 |
 | [Viking Forest Products](https://vikingforestproductsllc.applytojob.com/apply/z4hyxmNCVs/Business-Analytics-Intern) | Business Analytics Intern - Trading Operations | Eden Prairie, MN | Summer 2027 | 2026-12-08 | 2 | simplify-2026 |
@@ -822,7 +821,6 @@
 | [National Laboratory of the Rockies](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Graduate-Intern---Power-Data-Analysis-for-AI-Data-Centers_R14575) | Graduate Intern - Power Data Analysis for AI Data Centers | Golden, CO | N/A | 2026-10-28 | 43 | simplify-2026 |
 | [Revantage Corporate Services](https://revantage.wd1.myworkdayjobs.com/Revantage/job/Chicago-IL/Insurance-Technology---AI-Analytics-Intern--Summer-2027_JR104539) | Insurance Technology & AI Analytics Intern | Dallas, TX, Chicago, IL | Summer 2027 | 2026-10-28 | 43 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Boston Dynamics](https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Atlas-VLA-Research-Intern_R3317) | VLA Research Intern | Waltham, MA | N/A | 2026-10-28 | 43 | simplify-2026 |
-| [Florida Atlantic University](https://fau.wd1.myworkdayjobs.com/FAU/job/Boca-Raton/Data-Analyst-Internship_REQ23060) | Data Analyst Intern | Boca Raton, FL | N/A | 2026-10-28 | 43 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Applied Materials](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-Data-Scientist-Intern---Master-s--Santa-Clara--CA-_R2627691) | Data Scientist Intern - Master's | Santa Clara, CA | Summer 2027 | 2026-10-28 | 43 | simplify-2026 |
 | [T-Mobile](https://tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Summer-2027-Assoc-AI-Engineer-Internship_REQ380492) | Associate AI Engineer Intern | Frisco, TX, Overland Park, KS | Summer 2027 | 2026-10-28 | 43 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Federal Home Loan Bank of Indianapolis](https://fhlbi.wd1.myworkdayjobs.com/FHLBI_Careers/job/Indianapolis/MPP-Data-Analytics-Intern_R641) | MPP Data Analytics Intern | Indianapolis, IN | Summer 2027 | 2026-10-28 | 43 | simplify-2026, vanshb03-2026, vanshb03-2027 |

@@ -1,9 +1,11 @@
-# Other (3830)
+# Other (3835)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [Lockheed Martin](https://go.vansh.nyc/1WM) | AI Intern, IT Health Digital Solutions | Fort Worth, TX, Orlando, FL, Owego, NY, Littleton, CO, Middlebury, CT, Arlington, VA | Summer | 2026-12-10 | 0 | vanshb03-2026, vanshb03-2027 |
+| [nLIGHT](https://go.vansh.nyc/1WI) | Software Engineering Intern | Camas, WA | Summer | 2026-12-10 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Massgeneralbrigham](https://massgeneralbrigham.wd1.myworkdayjobs.com/MGBExternal/job/Boston-MA/Security-Co-op_RQ4089096) | Security Co-op | Boston-MA |  | 2026-12-10 | 0 | dreamwork-2027 |
 | [Centene](https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/Digital-Design-Operations-Intern--Master-s---Summer-2027-_1667736) | UX Digital Design Operations Intern (Master's - Summer 2027) | Remote-MO |  | 2026-12-10 | 0 | dreamwork-2027 |
 | [Motorola Solutions](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Audio-Software-Engineering-Intern--Summer-2027-_R71567) | Audio Software Engineering Intern (Summer 2027) | Plantation, FL |  | 2026-12-10 | 0 | dreamwork-2027 |
@@ -157,6 +159,7 @@
 | [Iridium](https://careers-iridium.icims.com/jobs/5358/job?in_iframe=1) | Product Management (Sales & Marketing) Internship – Summer 2027 | McLean, Virginia, United States |  | 2026-12-08 | 2 | dreamwork-2027 |
 | [Andis Company](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7438bb46-1da0-4d48-9595-b3b6547a5bc7&jobId=599682) | Graphic Design/Marketing Intern - Summer 2027 | Renaissance, Sturtevant, WI, US |  | 2026-12-08 | 2 | dreamwork-2027 |
 | [RTX (Raytheon)](https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-IA-CEDAR-RAPIDS-143--855-35Th-St-NE--BLDG-143/Software-Engineering-Intern--Summer-2027-_01888055) | Software Engineering Intern (Summer 2027) | US-IA-CEDAR RAPIDS-143 ~ 855 35Th St NE ~ BLDG 143 |  | 2026-12-08 | 2 | dreamwork-2027 |
+| [Teradyne](https://go.vansh.nyc/1WN) | Software Engineering Co-op | North Reading, MA | Spring | 2026-12-08 | 2 | vanshb03-2026, vanshb03-2027 |
 | [Teradyne](https://career41.sapsf.com/career?career_ns=job_listing&company=teradynein&career_job_req_id=12856) | Software Engineering Co-Op, Spring 2027, (Teradyne, North Reading, MA) | USA-Massachusetts-North Reading-Building 700 |  | 2026-12-08 | 2 | dreamwork-2027 |
 | [ATSG](https://recruiting.ultipro.com/air1013atsg/jobboard/19b24670-858f-4e9c-83fe-19af689cc30f/opportunitydetail?opportunityid=b99ddd28-1eab-48f2-9ed9-bda8f85613f4) | Talent Acquisition System Analytics Intern | Wilmington, Ohio, 45177, United States |  | 2026-12-08 | 2 | dreamwork-2027 |
 | [NBCUniversal](https://jobs.smartrecruiters.com/nbcuniversal3/744000165859829) | Universal Studios Hollywood, Universal Creative, Placemaking Design Internship – Summer 2027 | 100 Universal City Plaza, Universal City, CALIFORNIA |  | 2026-12-08 | 2 | dreamwork-2027 |
@@ -1199,6 +1202,7 @@
 | [LLNL](https://jobs.smartrecruiters.com/LLNL/3743990016984696-cybersecurity-undergraduate-intern-cyber-and-critical-infrastructure-summer-institute-summer-2027?oga=true) | Cybersecurity Undergraduate Intern - Cyber and Critical Infrastructure Summer Institute - Summer 2027 | Livermore, CA, United States |  | 2026-11-19 | 21 | dreamwork-2027 |
 | [Ford Motor Company](https://go.vansh.nyc/1DN) | Vehicle Access System Engineering Intern, Advanced EV | Allen Park, MI | Summer | 2026-11-19 | 21 | vanshb03-2026, vanshb03-2027 |
 | [Compassion International](https://go.vansh.nyc/1DA) | Data and Software Engineering Intern | United States | Summer | 2026-11-19 | 21 | vanshb03-2026, vanshb03-2027 |
+| [Emerson Collective](https://go.vansh.nyc/1WJ) | Technology Intern, CRM AI Enablement | New York, NY | Summer | 2026-11-19 | 21 | vanshb03-2026, vanshb03-2027 |
 | [Pivotal Software](https://go.vansh.nyc/1DE) | Autonomy Intern, Path Planning | Palo Alto, CA | Summer | 2026-11-19 | 21 | vanshb03-2026, vanshb03-2027 |
 | [Lucid Motors](https://lucidmotors.com/careers/search/5290917007?gh_jid=5290917007) | Intern, OTA Test and Validation Automation, Summer 2027 | Newark, CA |  | 2026-11-19 | 21 | dreamwork-2027 |
 | [Lucid Motors](https://lucidmotors.com/careers/search/5290919007?gh_jid=5290919007) | Intern, AI & Data (Applied AI/Machine Learning), Summer 2027 | Newark, CA |  | 2026-11-19 | 21 | dreamwork-2027 |
@@ -1366,6 +1370,7 @@
 | [Milliman](https://go.vansh.nyc/1A1) | AI Product Engineer Intern, CMH Health | Chicago, IL, Brookfield, WI | Spring | 2026-11-16 | 24 | vanshb03-2026, vanshb03-2027 |
 | [Milliman](https://go.vansh.nyc/1A2) | Data Analytics Intern, IntelliScript | Brookfield, WI | Summer | 2026-11-16 | 24 | vanshb03-2026, vanshb03-2027 |
 | [Micron Technology](https://go.vansh.nyc/1Ap) | Data Science Intern, SMAI | Boise, ID | Summer | 2026-11-16 | 24 | vanshb03-2026, vanshb03-2027 |
+| [Nabors](https://go.vansh.nyc/1WL) | IT Cybersecurity Intern | Houston, TX | Summer | 2026-11-16 | 24 | vanshb03-2026, vanshb03-2027 |
 | [Reliable Robotics Corporation](https://go.vansh.nyc/1AA) | Displays Software Engineer Intern | Mountain View, CA | Summer | 2026-11-16 | 24 | vanshb03-2026, vanshb03-2027 |
 | [Carnival Corporation](https://go.vansh.nyc/1Av) | Data Analytics Intern | Miami, FL | Summer | 2026-11-16 | 24 | vanshb03-2026, vanshb03-2027 |
 | [Carnival Corporation](https://go.vansh.nyc/1Ag) | Data & AI Solutions Intern | Miami, FL | Summer | 2026-11-16 | 24 | vanshb03-2026, vanshb03-2027 |

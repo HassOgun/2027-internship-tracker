@@ -1,5 +1,110 @@
 [
   {
+    "company_name": "Teradyne",
+    "title": "Software Engineering Co-op",
+    "url": "https://go.vansh.nyc/1WN",
+    "locations": [
+      "North Reading, MA"
+    ],
+    "terms": [
+      "Spring"
+    ],
+    "category": "Other",
+    "date_posted": 1796719024,
+    "date_updated": 1796882976,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Lockheed Martin",
+    "title": "AI Intern, IT Health Digital Solutions",
+    "url": "https://go.vansh.nyc/1WM",
+    "locations": [
+      "Fort Worth, TX",
+      "Orlando, FL",
+      "Owego, NY",
+      "Littleton, CO",
+      "Middlebury, CT",
+      "Arlington, VA"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1796879251,
+    "date_updated": 1796879335,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Nabors",
+    "title": "IT Cybersecurity Intern",
+    "url": "https://go.vansh.nyc/1WL",
+    "locations": [
+      "Houston, TX"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1794787200,
+    "date_updated": 1796876226,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Emerson Collective",
+    "title": "Technology Intern, CRM AI Enablement",
+    "url": "https://go.vansh.nyc/1WJ",
+    "locations": [
+      "New York, NY"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1795131793,
+    "date_updated": 1796875999,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "nLIGHT",
+    "title": "Software Engineering Intern",
+    "url": "https://go.vansh.nyc/1WI",
+    "locations": [
+      "Camas, WA"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1796868473,
+    "date_updated": 1796875730,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
     "company_name": "Proterra",
     "title": "Cybersecurity Intern",
     "url": "https://go.vansh.nyc/1WG",
@@ -610,25 +715,6 @@
     ]
   },
   {
-    "company_name": "Bah",
-    "title": "University, 2027 Summer Games Software Developer Intern - McLean, VA",
-    "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/McLean-VA/University--2027-Summer-Games-Software-Developer-Intern---McLean--VA_R0255033",
-    "locations": [
-      "McLean, VA"
-    ],
-    "terms": [
-      "Summer 2027"
-    ],
-    "category": "Software Engineering",
-    "date_posted": 1796860800,
-    "date_updated": 1796860800,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "applyguy-2027"
-    ]
-  },
-  {
     "company_name": "Cisco",
     "title": "Software Engineer Data & AI I (Intern) \u2013 United States",
     "url": "https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Fulton-Maryland-US/Software-Engineer-Data---AI-I--Intern----United-States_2033704",
@@ -658,6 +744,44 @@
       "Not specified"
     ],
     "category": "Software Engineering",
+    "date_posted": 1796860800,
+    "date_updated": 1796860800,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "applyguy-2027"
+    ]
+  },
+  {
+    "company_name": "Until",
+    "title": "Robotics & Software Intern",
+    "url": "https://jobs.lever.co/until/b4d67737-7062-458d-8fa9-96faef5f320c",
+    "locations": [
+      "California"
+    ],
+    "terms": [
+      "Not specified"
+    ],
+    "category": "Software Engineering",
+    "date_posted": 1796860800,
+    "date_updated": 1796860800,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "applyguy-2027"
+    ]
+  },
+  {
+    "company_name": "UX Woman",
+    "title": "Entry Level Product Manager Apprenticeship",
+    "url": "https://ux-woman.breezy.hr/p/a20596efa239-entry-level-product-manager-apprenticeship",
+    "locations": [
+      "Remote, U.S."
+    ],
+    "terms": [
+      "Apprenticeship"
+    ],
+    "category": "Product",
     "date_posted": 1796860800,
     "date_updated": 1796860800,
     "active": true,
@@ -838,7 +962,9 @@
     "active": true,
     "is_visible": true,
     "_sources": [
-      "simplify-2026"
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
     ]
   },
   {
@@ -2992,7 +3118,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1796774400,
     "date_updated": 1796830237,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -3955,6 +4081,25 @@
     ]
   },
   {
+    "company_name": "Bah",
+    "title": "University, 2027 Summer Games Software Developer Intern - McLean, VA",
+    "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/McLean-VA/University--2027-Summer-Games-Software-Developer-Intern---McLean--VA_R0255033",
+    "locations": [
+      "McLean, VA"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Software Engineering",
+    "date_posted": 1796774400,
+    "date_updated": 1796774400,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "applyguy-2027"
+    ]
+  },
+  {
     "company_name": "Businessolver",
     "title": "Product Manager Internship, Accounting Majors  (Remote)",
     "url": "https://www.businessolver.com/careers/openings/?gh_jid=8360510",
@@ -4250,6 +4395,25 @@
       "Not specified"
     ],
     "category": "Software Engineering",
+    "date_posted": 1796774400,
+    "date_updated": 1796774400,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "applyguy-2027"
+    ]
+  },
+  {
+    "company_name": "UX Woman",
+    "title": "Entry Level Product Manager Apprenticeship",
+    "url": "https://ux-woman.breezy.hr/p/9ee4a806d775-entry-level-product-manager-apprenticeship",
+    "locations": [
+      "Philadelphia, PA"
+    ],
+    "terms": [
+      "Apprenticeship"
+    ],
+    "category": "Product",
     "date_posted": 1796774400,
     "date_updated": 1796774400,
     "active": true,
@@ -13443,25 +13607,6 @@
     ],
     "terms": [
       "Summer 2027"
-    ],
-    "category": "Software Engineering",
-    "date_posted": 1796601600,
-    "date_updated": 1796601600,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "applyguy-2027"
-    ]
-  },
-  {
-    "company_name": "Microsoft",
-    "title": "Software Engineer: Intern Opportunities for University Students, CoreAI, Redmond, WA",
-    "url": "https://apply.careers.microsoft.com/careers/job/1970393557114913",
-    "locations": [
-      "United States, Washington, Redmond"
-    ],
-    "terms": [
-      "Not specified"
     ],
     "category": "Software Engineering",
     "date_posted": 1796601600,
@@ -38244,9 +38389,9 @@
   {
     "company_name": "ENFOS, Inc.",
     "title": "Software Engineer Intern (Summer 2027)",
-    "url": "https://apply.workable.com/enfos-inc/j/CA15908E0A/",
+    "url": "https://apply.workable.com/j/CA15908E0A",
     "locations": [
-      "Durham, NC"
+      "Chicago, IL"
     ],
     "terms": [
       "Summer 2027"
@@ -54302,25 +54447,6 @@
     ]
   },
   {
-    "company_name": "NVIDIA",
-    "title": "Developer Technology Intern, AI - Summer 2027",
-    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Technology-Intern--AI---Summer-2027_JR2030178",
-    "locations": [
-      "Santa Clara, CA"
-    ],
-    "terms": [
-      "Summer 2027"
-    ],
-    "category": "Software Engineering",
-    "date_posted": 1795564800,
-    "date_updated": 1795564800,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "applyguy-2027"
-    ]
-  },
-  {
     "company_name": "P 3 It",
     "title": "Cloud Engineer Intern",
     "url": "https://p3it.bamboohr.com/careers/37",
@@ -57435,6 +57561,25 @@
     "url": "https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-LA-Bossier-City/GDIT-Summer-Internship-Program---Summer-2027-AI-ML-Software-Development-and-Engineering-Internship_RQ233023",
     "locations": [
       "Bossier City, LA"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Software Engineering",
+    "date_posted": 1795478400,
+    "date_updated": 1795478400,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "applyguy-2027"
+    ]
+  },
+  {
+    "company_name": "NVIDIA",
+    "title": "Developer Technology Intern, AI - Summer 2027",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Developer-Technology-Intern--AI---Summer-2027_JR2030178",
+    "locations": [
+      "Santa Clara, CA"
     ],
     "terms": [
       "Summer 2027"
@@ -74175,25 +74320,6 @@
     ]
   },
   {
-    "company_name": "Microsoft",
-    "title": "Research Intern - AI Software Systems",
-    "url": "https://apply.careers.microsoft.com/careers/job/1970393557075527",
-    "locations": [
-      "United States, Washington, Redmond"
-    ],
-    "terms": [
-      "Not specified"
-    ],
-    "category": "Software Engineering",
-    "date_posted": 1794960000,
-    "date_updated": 1794960000,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "applyguy-2027"
-    ]
-  },
-  {
     "company_name": "Samsung Semiconductor",
     "title": "Intern, SSD Firmware Engineer",
     "url": "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8208662003",
@@ -77228,25 +77354,6 @@
     ],
     "terms": [
       "Summer 2027"
-    ],
-    "category": "Software Engineering",
-    "date_posted": 1794873600,
-    "date_updated": 1794873600,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "applyguy-2027"
-    ]
-  },
-  {
-    "company_name": "Microsoft",
-    "title": "Research Intern - Firmware Security",
-    "url": "https://apply.careers.microsoft.com/careers/job/1970393557075140",
-    "locations": [
-      "United States, Washington, Redmond"
-    ],
-    "terms": [
-      "Not specified"
     ],
     "category": "Software Engineering",
     "date_posted": 1794873600,
@@ -86298,25 +86405,6 @@
     "url": "https://martinmarietta.wd5.myworkdayjobs.com/Martin_Marietta_Careers/job/Raleigh-NC/Intern--Software-Data-Integration-Engineer_JR024146",
     "locations": [
       "Raleigh, NC"
-    ],
-    "terms": [
-      "Not specified"
-    ],
-    "category": "Software Engineering",
-    "date_posted": 1794528000,
-    "date_updated": 1794528000,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "applyguy-2027"
-    ]
-  },
-  {
-    "company_name": "Microsoft",
-    "title": "Research Intern - MSR Software-Hardware Co-design",
-    "url": "https://apply.careers.microsoft.com/careers/job/1970393557073455",
-    "locations": [
-      "United States, Washington, Redmond"
     ],
     "terms": [
       "Not specified"
@@ -119876,7 +119964,7 @@
     "category": "Software",
     "date_posted": 1793664000,
     "date_updated": 1793747721,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -142982,7 +143070,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1793145600,
     "date_updated": 1793226099,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026",
