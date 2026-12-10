@@ -1,5 +1,82 @@
 [
   {
+    "company_name": "Morgan Street",
+    "title": "Security Intern",
+    "url": "https://go.vansh.nyc/1WQ",
+    "locations": [
+      "Chicago, IL"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1796708298,
+    "date_updated": 1796893716,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026"
+    ]
+  },
+  {
+    "company_name": "Northrop Grumman",
+    "title": "Hardware Electronics Engineering Intern",
+    "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Florida-Apopka/XMLNAME-2027-H-W-Electronics-Engineering-Intern---Apopka-FL_R10263120",
+    "locations": [
+      "Apopka, FL"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Hardware",
+    "date_posted": 1796860800,
+    "date_updated": 1796889456,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Danaher",
+    "title": "Hardware Engineer Intern",
+    "url": "https://danaher.wd1.myworkdayjobs.com/danaherjobs/job/Irvine-California-United-States/Hardware-Engineer-Intern_R1322349",
+    "locations": [
+      "Irvine, CA"
+    ],
+    "terms": [
+      "N/A"
+    ],
+    "category": "Hardware",
+    "date_posted": 1796774400,
+    "date_updated": 1796887262,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Troon",
+    "title": "Information Technology Intern, Security",
+    "url": "https://go.vansh.nyc/1WP",
+    "locations": [
+      "Scottsdale, AZ"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1796752780,
+    "date_updated": 1796886534,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
     "company_name": "Teradyne",
     "title": "Software Engineering Co-op",
     "url": "https://go.vansh.nyc/1WN",
@@ -22878,7 +22955,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1796256000,
     "date_updated": 1796340270,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -25530,7 +25607,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1796256000,
     "date_updated": 1796301010,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -46674,7 +46751,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1795564800,
     "date_updated": 1795827066,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -99579,7 +99656,7 @@
   {
     "company_name": "General Dynamics Mission Systems",
     "title": "Systems and Software Development Intern",
-    "url": "https://careers-gdms.icims.com/jobs/76099/systems-and-software-development-intern/job",
+    "url": "https://careers-gdms.icims.com/jobs/76099/job?mobile=true&needsRedirect=false",
     "locations": [
       "San Antonio, TX",
       "Scottsdale, AZ"
@@ -99595,8 +99672,7 @@
     "_sources": [
       "simplify-2026",
       "vanshb03-2026",
-      "vanshb03-2027",
-      "applyguy-2027"
+      "vanshb03-2027"
     ]
   },
   {
@@ -101583,25 +101659,6 @@
     ],
     "terms": [
       "Summer 2027"
-    ],
-    "category": "Software Engineering",
-    "date_posted": 1794268800,
-    "date_updated": 1794268800,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "applyguy-2027"
-    ]
-  },
-  {
-    "company_name": "Gd Ais",
-    "title": "Systems and Software Development Intern",
-    "url": "https://careers-gdms.icims.com/jobs/76099/systems-and-software-development-intern/job",
-    "locations": [
-      "San Antonio, TX"
-    ],
-    "terms": [
-      "Not specified"
     ],
     "category": "Software Engineering",
     "date_posted": 1794268800,
@@ -150913,7 +150970,7 @@
     "category": "Software",
     "date_posted": 1792972800,
     "date_updated": 1793054564,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -226476,7 +226533,7 @@
     "category": "Software",
     "date_posted": 1790126420,
     "date_updated": 1790126740,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -228813,7 +228870,7 @@
     "category": "Software",
     "date_posted": 1790029561,
     "date_updated": 1790040061,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -229559,7 +229616,7 @@
     "category": "Hardware",
     "date_posted": 1789948800,
     "date_updated": 1790031209,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -236693,7 +236750,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1789603200,
     "date_updated": 1789683122,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -368937,44 +368994,6 @@
     ]
   },
   {
-    "company_name": "ENFOS",
-    "title": "Frontend Engineering Intern (UI/UX Focus)",
-    "url": "https://apply.workable.com/enfos-inc/j/7364AA5599/",
-    "locations": [
-      "Durham, NC"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Software Engineering",
-    "date_posted": 1776155713,
-    "date_updated": 1780659649,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Gr0",
-    "title": "Applied AI Engineering Intern",
-    "url": "https://jobs.lever.co/gr0/81a6ff41-681b-4be1-828b-8853288c2608",
-    "locations": [
-      "Los Angeles, CA"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Data Science, AI & Machine Learning",
-    "date_posted": 1776157173,
-    "date_updated": 1780659649,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
     "company_name": "ChargePoint",
     "title": "Software QA Engineering - Intern",
     "url": "https://www.chargepoint.com/about/opportunities/software-qa-engineering-intern?gh_jid=8505201002",
@@ -388394,44 +388413,6 @@
     ]
   },
   {
-    "company_name": "Advanced Space",
-    "title": "Software Engineering Summer Intern",
-    "url": "https://job-boards.greenhouse.io/advancedspace/jobs/4212371009",
-    "locations": [
-      "Westminster, CO"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Software Engineering",
-    "date_posted": 1776155403,
-    "date_updated": 1778679388,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "MGIC",
-    "title": "Data Engineer Intern",
-    "url": "https://mgic.wd5.myworkdayjobs.com/en-US/mgic/job/Milwaukee-WI/Data-Engineer-Intern_R2214",
-    "locations": [
-      "Milwaukee, WI"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Data Science, AI & Machine Learning",
-    "date_posted": 1776156987,
-    "date_updated": 1778679388,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
     "company_name": "Tricentis",
     "title": "Software Engineering Intern",
     "url": "https://tricentis.wd1.myworkdayjobs.com/en-US/tricentis_careers/job/Austin-Texas/Software-Engineering-Intern_JR105664",
@@ -392159,25 +392140,6 @@
     "date_posted": 1778158094,
     "date_updated": 1778158094,
     "active": true,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Motorola Solutions",
-    "title": "Intern - Embedded Software, System, and Test Engineer",
-    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/careers/job/Los-Angeles-CA/Intern---Embedded-Software--System--and-Test-Engineer---2026_R63804",
-    "locations": [
-      "Los Angeles, CA"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Software Engineering",
-    "date_posted": 1776155335,
-    "date_updated": 1778157806,
-    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -411411,63 +411373,6 @@
     "category": "AI/ML/Data",
     "date_posted": 1776463424,
     "date_updated": 1776463561,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Berkley Technology Services",
-    "title": "Cloud Team Intern",
-    "url": "https://careers-berkley.icims.com/jobs/13838/cloud-team-intern/job",
-    "locations": [
-      "Wilmington, DE"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Software Engineering",
-    "date_posted": 1776155630,
-    "date_updated": 1776440234,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Enterprise Mobility",
-    "title": "Intern - Software Engineer (Fleet IT)",
-    "url": "https://us-erac.icims.com/jobs/549094/intern---software-engineer-%28fleet-it%29%2c-summer-2026/job",
-    "locations": [
-      "St. Louis, MO"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Software Engineering",
-    "date_posted": 1776155827,
-    "date_updated": 1776440234,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Hyundai AutoEver America",
-    "title": "Software Engineer Intern",
-    "url": "https://hyundaiautoeveramerica.applytojob.com/apply/RkFmYUEyd3/Software-Engineer-Intern",
-    "locations": [
-      "Irvine, CA"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Software Engineering",
-    "date_posted": 1776156027,
-    "date_updated": 1776440234,
     "active": false,
     "is_visible": true,
     "_sources": [

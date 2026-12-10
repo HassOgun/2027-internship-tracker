@@ -1,4 +1,4 @@
-# Other (3835)
+# Other (3837)
 
 [← back to index](../README.md)
 
@@ -114,6 +114,7 @@
 | [Solventum](https://healthcare.wd1.myworkdayjobs.com/search/job/us-minnesota-eagan/data-science-intern--solventum---summer-2027-_r01135929) | Data Science Intern (Solventum) (Summer 2027) | US, Minnesota, Eagan |  | 2026-12-08 | 2 | dreamwork-2027 |
 | [Humanscale Corporation](https://careers-humanscale.icims.com/jobs/4525/job?in_iframe=1) | Electrical Design Engineering Intern | New York, New York, United States |  | 2026-12-08 | 2 | dreamwork-2027 |
 | [Clovernook Center for Blind and Visually Impaired](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4717521) | Makerspace Design Intern | Cincinnati, OH |  | 2026-12-08 | 2 | dreamwork-2027 |
+| [Troon](https://go.vansh.nyc/1WP) | Information Technology Intern, Security | Scottsdale, AZ | Summer | 2026-12-08 | 2 | vanshb03-2026, vanshb03-2027 |
 | [Troon](https://recruiting2.ultipro.com/tro1001troo/jobboard/2b13054b-60bb-410d-9136-e52c1c7d9720/opportunitydetail?opportunityid=42999e2e-f258-4463-997b-77765a4c0b72) | Information Technology Intern - Security | Scottsdale, Arizona, 85254, United States |  | 2026-12-08 | 2 | dreamwork-2027 |
 | [Global Infrastructure](https://gi.wd1.myworkdayjobs.com/Global_Infrastructure/job/US--TX--Irving---5601-Executive-Drive/Mechanical-Engineering-Intern--Baggage-Handling-Systems_6692) | Intern, Electrical Engineering Designer (Automation & Controls) Baggage Handling Systems | US | TX | Irving - 5601 Executive Drive |  | 2026-12-08 | 2 | dreamwork-2027 |
 | [HRL Laboratories, LLC](https://go.vansh.nyc/1V3) | GNC Embedded Software Engineer Co-op | Malibu, CA | Winter | 2026-12-08 | 2 | vanshb03-2026, vanshb03-2027 |
@@ -177,6 +178,7 @@
 | [RAVE Aerospace](https://apply.workable.com/raveaerospace/j/0BCE5B00A6) | Intern - Software Engineering | Brea, California, United States |  | 2026-12-08 | 2 | dreamwork-2027 |
 | [Samsung Semiconductor](https://go.vansh.nyc/1UO) | Generative AI Software Engineer Intern | San Jose, CA | Summer | 2026-12-08 | 2 | vanshb03-2026, vanshb03-2027 |
 | [BSA Lifestructures](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=bc8699db-f692-4786-937c-7b5938d995ec&jobId=1013093) | Architecture Summer 2027 Internship - Denver | Denver, CO, US |  | 2026-12-08 | 2 | dreamwork-2027 |
+| [Morgan Street](https://go.vansh.nyc/1WQ) | Security Intern | Chicago, IL | Summer | 2026-12-08 | 2 | vanshb03-2026 |
 | [Morgan Street](https://career55.sapsf.eu/career?career_ns=job_listing&company=havilogistP2&career_job_req_id=1832) | Security Intern | Chicago - 345 North Morgan |  | 2026-12-08 | 2 | dreamwork-2027 |
 | [BWBR ARCHITECTS](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=c5959456-a6e3-4b66-a1f8-20e6ac0a45d5&jobId=609793) | Interior Design Student Intern | St. Paul, MN, US |  | 2026-12-08 | 2 | dreamwork-2027 |
 | [General Dynamics Mission Systems](https://careers-gdms.icims.com/jobs/78114/servicenow-sre-engineer-intern/job) | ServiceNow SRE Engineer Intern | Dedham, MA, US |  | 2026-12-08 | 2 | dreamwork-2027 |
