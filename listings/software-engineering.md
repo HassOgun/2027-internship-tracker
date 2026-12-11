@@ -1,9 +1,12 @@
-# Software Engineering (1501)
+# Software Engineering (1504)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [Atlas Copco Group](https://www.jobs.atlascopcogroup.com/job/Houston-Texas-Applications-Engineer-(AI)-Intern-Texa/1455817433/?ats=successfactors) | Applications Engineer Intern - AI | Houston, TX | N/A | 2026-12-11 | 0 | simplify-2026 |
+| [Atlas Copco Group](https://www.jobs.atlascopcogroup.com/job/Eastbourne-Software-Engineering-Apprentice-(PC-Eastbourne)-Othe/1464179533/?ats=successfactors) | Software Engineering Apprentice | Eastbourne, UK | N/A | 2026-12-11 | 0 | simplify-2026 |
+| [BNSF Railway](https://bnsf.jobs2web.com/job/REMOTE-bnsf-tech-Summer-Intern-2027-(Remote-US)-US-76131/1428273200/?ats=successfactors) | Tech Intern | Remote in USA, Fort Worth, TX | Summer 2027 | 2026-12-11 | 0 | simplify-2026 |
 | [Planet Labs](https://job-boards.greenhouse.io/planetlabs/jobs/8448489) | Software Engineer Intern - Enterprise AI | SF | Summer 2027 | 2026-12-11 | 0 | simplify-2026 |
 | [Gevernova](https://gevernova.wd5.myworkdayjobs.com/only_confidential_executive_recruiting/job/Atlanta/GE-Vernova-GridOS--Software-Test-Engineer---Intern---Summer-2027_R5049907-1) | GE Vernova GridOS  Software Test Engineer - Intern - Summer 2027 | Atlanta, GA | Summer 2027 | 2026-12-11 | 0 | applyguy-2027 |
 | [Planet](https://job-boards.greenhouse.io/planetlabs/jobs/8448489) | Intern, Software Engineer - Enterprise AI | San Francisco, CA | Not specified | 2026-12-11 | 0 | applyguy-2027 |
@@ -55,7 +58,6 @@
 | [Amazon](https://amazon.jobs/en/jobs/10489593/robotics-software-development-engineer-intern) | Robotics Software Development Engineer Intern | Toronto, ON, Canada | N/A | 2026-12-09 | 2 | simplify-2026 |
 | [Waymo](https://careers.withwaymo.com/jobs?gh_jid=8465430) | Software Engineer Intern - Multiple Teams | Mountain View, CA | Summer 2027 | 2026-12-09 | 2 | simplify-2026 |
 | [Smartsheet](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8469895) | Software Engineer Intern - Agent Engineering | Bellevue, WA | Summer 2027 | 2026-12-09 | 2 | simplify-2026 |
-| [M.C. Dean](https://careers.mcdean.com/jobs/35389?icims=1&lang=en-us) | Software Engineer Intern | Tysons, VA | N/A | 2026-12-09 | 2 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Forward Networks](https://job-boards.greenhouse.io/forwardnetworks/jobs/8228737003) | Productivity Engineering Intern | Santa Clara, CA | Summer 2027 | 2026-12-09 | 2 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Forward Networks](https://job-boards.greenhouse.io/forwardnetworks/jobs/8228746003) | Software Engineer Intern - Java - Apps Team | Santa Clara, CA | Summer 2027 | 2026-12-09 | 2 | simplify-2026 |
 | [Forward Networks](https://job-boards.greenhouse.io/forwardnetworks/jobs/8228732003) | AI Engineering Intern | Santa Clara, CA | Summer 2027 | 2026-12-09 | 2 | simplify-2026, vanshb03-2026, vanshb03-2027 |
@@ -161,7 +163,6 @@
 | [RAVE Aerospace LLC](https://jobs.workable.com/view/gRmQCeDEdoy3xpgNvK982k/intern---software-engineering-(test-automation)-in-laramie-at-rave-aerospace-llc) | Intern - Software Engineering (Test Automation) | Laramie, WY | Not specified | 2026-12-07 | 4 | applyguy-2027 |
 | [Raveaerospace](https://apply.workable.com/raveaerospace/j/CB75F1E391/) | Intern - Software Engineering (Test Automation) | Laramie, WY | Not specified | 2026-12-07 | 4 | applyguy-2027 |
 | [Raveaerospace](https://apply.workable.com/raveaerospace/j/0BCE5B00A6/) | Intern - Software Engineering | Brea, CA | Not specified | 2026-12-07 | 4 | applyguy-2027 |
-| [RTX](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Engine-Diagnostics-Analytics-and-Data-Engineer---Intern-Summer-2027---Onsite-Remote_01888654) | Engine Diagnostics Analytics and Data Engineer – Intern Summer 2027 - Onsite/Remote | EAST HARTFORD ETC 400 Main St BLDG ETC, CT | Summer 2027 | 2026-12-07 | 4 | applyguy-2027 |
 | [Smartsheet Job Ads](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8443526) | Software Engineering Internship, Table Team | Bellevue, WA | Not specified | 2026-12-07 | 4 | applyguy-2027 |
 | [Takeda](https://takeda.wd502.myworkdayjobs.com/external/job/Lexington-MA/XMLNAME-2027-Summer-Internship-Program--Process-Data-Engineer-Intern_R0193752) | 2027 Summer Internship Program: Process Data Engineer Intern | Lexington, MA | Summer 2027 | 2026-12-07 | 4 | applyguy-2027 |
 | [U.S. Bank](https://usbank.wd1.myworkdayjobs.com/us_bank_careers/job/Hopkins-MN/Mainframe-Software-Engineer-Apprentice_2026-0037168) | Mainframe Software Engineer Apprentice | Hopkins, MN | Apprenticeship | 2026-12-07 | 4 | applyguy-2027 |
@@ -379,7 +380,6 @@
 | [Artefact](https://job-boards.greenhouse.io/artefactlinkedin/jobs/8958074002) | AI Engineer Intern | NYC | N/A | 2026-11-23 | 18 | simplify-2026 |
 | [Samsung](https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6555-Excellence-Way-Plano-TX-USA/XMLNAME-5G-vRAN-Automation-Intern_R122025) | 5G vRAN Automation Intern | Plano, TX | N/A | 2026-11-23 | 18 | simplify-2026 |
 | [Samsung](https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/645-Clyde-Avenue-Mountain-View-CA-USA/Software-Development-Engineer---Intern_R122018) | Software Development Engineer Intern | Mountain View, CA | N/A | 2026-11-23 | 18 | simplify-2026, vanshb03-2026, vanshb03-2027 |
-| [ASML](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship-Co-Op--AI-Engineer_J-00358477) | AI Engineer Co-op Intern | San Jose, CA | N/A | 2026-11-23 | 18 | simplify-2026 |
 | [Rockwell Automation](https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Milwaukee-Wisconsin-United-States/Intern--Software-Engineer_R26-5303-2) | Software Engineer Intern | Milwaukee, WI | N/A | 2026-11-23 | 18 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Illinois Tool Works](https://itw.wd5.myworkdayjobs.com/external/job/Fairmont---56031/Software-or-Computer-Engineer-Intern---Summer-2027_JR11356) | Software Engineer Intern | Fairmont, MN | Summer 2027 | 2026-11-23 | 18 | simplify-2026 |
 | [Cadence Design Systems](https://cadence.wd1.myworkdayjobs.com/Univ_Careers/job/AUSTIN/Software-Engineering-Intern---Circuit-Simulation_R57251) | Software Engineer Intern - Circuit Simulation | Austin, TX | N/A | 2026-11-23 | 18 | simplify-2026 |
@@ -598,7 +598,6 @@
 | [Apple](https://jobs.apple.com/en-us/details/200693133) | CAD Virtuoso Engineer Intern | Swindon, UK | N/A | 2026-11-11 | 30 | simplify-2026 |
 | [SHOPLINE](https://shopline.applytojob.com/apply/Ujgi4rGMS1/AI-Skill-Agent-Skill-Builder-Intern) | AI Skill Developer Intern | United States | N/A | 2026-11-11 | 30 | simplify-2026 |
 | [Hewlett Packard Enterprise](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Milpitas-California-United-States-of-America/HPE-Labs---Systems-Architecture-Lab-Research-Associate-Intern_1218728) | Systems Architecture Research Associate Intern - Systems Architecture Lab | Milpitas, CA | N/A | 2026-11-11 | 30 | simplify-2026 |
-| [Bloom Energy](https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/RMCC-Systems-Engineering-Intern_JR-25363) | Remote Monitoring Control Center Systems Engineer Intern | San Jose, CA | Summer 2026 | 2026-11-11 | 30 | simplify-2026 |
 | [Bloom Energy](https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/AI-Solutions-Engineer-Intern_JR-25361) | AI Solutions Engineer Intern | San Jose, CA | Summer 2026 | 2026-11-11 | 30 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [PTC](https://ptc.wd1.myworkdayjobs.com/ptc/job/Boston-MA-USA/Creo-Core-Geometry-Intern--Summer-2027-_JR112959) | Creo Core Geometry Intern | Boston, MA | Summer 2027 | 2026-11-11 | 30 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [PTC](https://ptc.wd1.myworkdayjobs.com/ptc/job/Boston-MA-USA/Creo-Graphics-Engineering-Intern--Summer-2027-_JR112970) | Creo Graphics Engineering Intern | Boston, MA | Summer 2027 | 2026-11-11 | 30 | simplify-2026, vanshb03-2026, vanshb03-2027 |
@@ -798,7 +797,6 @@
 | [Metalenz](https://jobs.ashbyhq.com/metalenz/979c12dd-e71a-41b5-9c5f-a0d7204a22f6/application?embed=true) | Camera Software Intern | Boston, MA | N/A | 2026-10-21 | 51 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Anduril](https://boards.greenhouse.io/andurilindustries/jobs/5271686007) | Business Operations Engineer Co-op | Ashville, OH, Costa Mesa, CA | Winter 2027 | 2026-10-21 | 51 | simplify-2026 |
 | [Anduril](https://boards.greenhouse.io/andurilindustries/jobs/5271672007) | Business Operations Engineer Intern | Ashville, OH, Costa Mesa, CA | Summer 2027 | 2026-10-21 | 51 | simplify-2026 |
-| [DP World](https://ehpv.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/27400) | Application Analyst Intern | Itasca, IL | Summer 2027 | 2026-10-21 | 51 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Constellation Energy](https://jobs.constellationenergy.com/jobs/140300?icims=1&lang=en-us) | IT Development Intern | San Diego, CA | Summer 2027 | 2026-10-21 | 51 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Uber](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/303922) | Software Engineer Intern | Seattle, WA, SF, Sunnyvale, CA | N/A | 2026-10-21 | 51 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [General Dynamics Information Technology](https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Falls-Church/Technical-Intern---AI-and-Estimation_RQ230646) | AI and Estimation Intern | Falls Church, VA | Summer 2027 | 2026-10-21 | 51 | simplify-2026, vanshb03-2026, vanshb03-2027 |
@@ -1297,6 +1295,8 @@
 | [Tesla](https://www.tesla.com/careers/search/job/280820) | Internship - Fullstack Engineer - Applications Engineering - Winter/Spring 2027 | Fremont, CA | Winter 2027, Spring 2027 | 2026-08-20 | 113 | simplify-2026 |
 | [Framatome](https://careers-framatome.icims.com/jobs/3295/job?mobile=true&needsRedirect=false) | Computer Science Engineer Intern Co-op - Univ/Co-op Technical | Richland, WA | Fall 2026 | 2026-08-20 | 113 | simplify-2026 |
 | [Abundant](https://jobs.ashbyhq.com/abundant/1ebf7fda-c322-404d-acc3-2757bbd79996/application?embed=true) | Member of Technical Staff Intern - Research | SF | Winter 2027 | 2026-08-20 | 113 | simplify-2026 |
+| [TikTok](https://lifeattiktok.com/search/7675159726676101381) | Software Engineer Intern - Recommendation Infra - Performance Efficiency | San Jose, CA | Summer 2027 | 2026-08-20 | 113 | simplify-2026 |
+| [TikTok](https://lifeattiktok.com/search/7672926068681951493) | Software Engineer Intern - Recommendation Architecture - Feeds Infrastructure | Seattle, WA | Summer 2027 | 2026-08-20 | 113 | simplify-2026 |
 | [TikTok](https://lifeattiktok.com/search/7672934842451577141) | Software Engineer Intern - Recommendation Architecture - Feeds Infrastructure | San Jose, CA | Fall 2027 | 2026-08-20 | 113 | simplify-2026 |
 | [TikTok](https://lifeattiktok.com/search/7675517686256863541) | Software Engineer Intern - TikTok Search Architecture | San Jose, CA | Summer 2027 | 2026-08-20 | 113 | simplify-2026 |
 | [METECS](https://metecs.applytojob.com/apply/XTBhKHIVhQ/Summer-Software-Internship) | Software Intern | Houston, TX | Summer 2026 | 2026-08-20 | 113 | simplify-2026, vanshb03-2026, vanshb03-2027 |
@@ -1347,6 +1347,8 @@
 | [TikTok](https://lifeattiktok.com/search/7670738362521520437) | Fullstack Software Engineer Intern - Global E-Commerce - 2027 Summer | San Jose, CA | Summer 2027 | 2026-08-07 | 126 | simplify-2026 |
 | [ByteDance](https://jobs.bytedance.com/en/position/7670778018960542005/detail) | Network Software Engineer Intern - Network Switch | San Jose, CA | Summer 2027 | 2026-08-07 | 126 | simplify-2026 |
 | [ByteDance](https://jobs.bytedance.com/en/position/7670772641439041797/detail) | Network Software Engineer Intern - Network Observation | San Jose, CA | Summer 2027 | 2026-08-07 | 126 | simplify-2026 |
+| [TikTok](https://lifeattiktok.com/search/7670281449668905269) | Software Engineer Intern - Foundation Platform | San Jose, CA | Summer 2027 | 2026-08-06 | 127 | simplify-2026 |
+| [TikTok](https://lifeattiktok.com/search/7670295535077427509) | Software Engineer Intern - Media Engine | San Jose, CA | Summer 2027 | 2026-08-06 | 127 | simplify-2026 |
 | [ByteDance](https://jobs.bytedance.com/en/position/7669774721406208261/detail) | Software Engineer Intern - Global Payment - Compliance | San Jose, CA | Fall 2027 | 2026-08-06 | 127 | simplify-2026 |
 | [ByteDance](https://jobs.bytedance.com/en/position/7668464504736876853/detail) | GPU/AI Application System Software Engineer Intern - System Technologies and Engineering | San Jose, CA | Summer 2027 | 2026-08-06 | 127 | simplify-2026 |
 | [ByteDance](https://jobs.bytedance.com/en/position/7668489218234157365/detail) | Backend Developer Intern - Infrastructure Platform Delivery | San Jose, CA | Summer 2027 | 2026-08-06 | 127 | simplify-2026 |
@@ -1380,6 +1382,7 @@
 | [Nebo](https://neboagency.applytojob.com/apply/TtGKnP4ODV/FrontEnd-Engineering-Intern) | Front-End Engineer Intern | Atlanta, GA | Fall 2026 | 2026-08-03 | 130 | simplify-2026 |
 | [Nebo](https://neboagency.applytojob.com/apply/VhgOaS6Nx3/BackEnd-Engineering-Intern) | Back-End Engineer Intern | Atlanta, GA | Fall 2026 | 2026-08-03 | 130 | simplify-2026 |
 | [Stellar Science](https://stellarscience.applytojob.com/apply/my4AC4VXHI/Scientific-Software-Developer-Paid-CoopInternship) | Scientific Software Developer Intern Co-op | Albuquerque, NM | Fall 2026 | 2026-08-03 | 130 | simplify-2026 |
+| [TikTok](https://lifeattiktok.com/search/7662684280234232117) | Software Engineer Intern - Trust and Safety Engineering | Seattle, WA | Summer 2027 | 2026-08-03 | 130 | simplify-2026 |
 | [TikTok](https://lifeattiktok.com/search/7667934860750063925) | Backend Software Engineer Intern - Innovative Growth | San Jose, CA | Summer 2027 | 2026-08-03 | 130 | simplify-2026 |
 | [TikTok](https://lifeattiktok.com/search/7667934302872537397) | Backend Software Engineer Intern - Digital Content Center | San Jose, CA | Summer 2027 | 2026-08-03 | 130 | simplify-2026 |
 | [TikTok](https://lifeattiktok.com/search/7667935399050692917) | Software Engineer Intern - Social Friending | San Jose, CA | Summer 2027 | 2026-08-03 | 130 | simplify-2026 |
