@@ -1,4 +1,4 @@
-# Other (3844)
+# Other (3847)
 
 [← back to index](../README.md)
 
@@ -101,6 +101,7 @@
 | [Quinstreet](https://www.quinstreet.com/careers/?gh_jid=8471771) | Performance Marketing & Analytics Internship Program (Undergraduate - Spring 2027 Graduates) | United States |  | 2026-12-10 | 1 | dreamwork-2027 |
 | [DFX5](https://go.vansh.nyc/1Wx) | AI Engineer Intern | Toronto, Canada | Summer | 2026-12-10 | 1 | vanshb03-2026, vanshb03-2027 |
 | [DFX5](https://go.vansh.nyc/1Wu) | AWS Developer Intern | Toronto, Canada | Summer | 2026-12-10 | 1 | vanshb03-2026, vanshb03-2027 |
+| [General Dynamics Information Technology](https://go.vansh.nyc/1XM) | Data Analytics Associate Intern | Chantilly, VA | Summer | 2026-12-10 | 1 | vanshb03-2026, vanshb03-2027 |
 | [General Dynamics Information Technology](https://go.vansh.nyc/1Xs) | Artificial Intelligence/Machine Learning Intern, Defense Agencies | Falls Church, VA | Summer | 2026-12-10 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Proofpoint](https://go.vansh.nyc/1Xt) | AI Integration Intern | Toronto, Canada | Summer | 2026-12-10 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Mackenzie Investments](https://go.vansh.nyc/1Xp) | Data Science Intern | Toronto, Canada | Winter | 2026-12-10 | 1 | vanshb03-2026, vanshb03-2027 |
@@ -151,6 +152,7 @@
 | [Bayesianhealth](https://jobs.ashbyhq.com/bayesianhealth/4fc0701b-2fd3-4ee0-b39a-04c15e93b269) | Data Science Intern | Remote |  | 2026-12-09 | 2 | dreamwork-2027 |
 | [Iridium](https://go.vansh.nyc/1W4) | Data Engineering Intern | Chandler, AZ | Summer | 2026-12-09 | 2 | vanshb03-2026, vanshb03-2027 |
 | [Zotec Partners](https://go.vansh.nyc/1W2) | Information Security Intern | Carmel, IN | Summer | 2026-12-09 | 2 | vanshb03-2026, vanshb03-2027, dreamwork-2027 |
+| [Miru Smart Technologies](https://go.vansh.nyc/1XQ) | Software Developer Co-op | Vancouver, Canada | Winter | 2026-12-09 | 2 | vanshb03-2026, vanshb03-2027 |
 | [Forward Networks](https://go.vansh.nyc/1W1) | Software Engineer Intern, Java Apps Team | Santa Clara, CA | Summer | 2026-12-09 | 2 | vanshb03-2026, vanshb03-2027 |
 | [Forwardnetworks](https://job-boards.greenhouse.io/forwardnetworks/jobs/8228746003) | Software Engineer Intern, Java – Apps Team | Santa Clara |  | 2026-12-09 | 2 | dreamwork-2027 |
 | [Forwardnetworks](https://job-boards.greenhouse.io/forwardnetworks/jobs/8228732003) | AI Engineering Intern | Santa Clara |  | 2026-12-09 | 2 | dreamwork-2027 |
@@ -183,6 +185,7 @@
 | [Tools for Humanity](https://go.vansh.nyc/1VJ) | Software Engineering Fellow | San Francisco, CA | Summer | 2026-12-09 | 2 | vanshb03-2026, vanshb03-2027 |
 | [Skidmore Owings & Merrill](https://som.wd5.myworkdayjobs.com/external/job/chicago/winter-intern---architecture_r-4251) | Winter Intern - Architecture | Chicago |  | 2026-12-09 | 2 | dreamwork-2027 |
 | [Racetrac](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-galleria-parkway-se-suite-900-atlanta-ga-30339/architecture---design-intern_r10021032) | Architecture & Design Intern | 200 Galleria Parkway SE Suite 900 Atlanta, GA 30339 |  | 2026-12-09 | 2 | dreamwork-2027 |
+| [Lucas James Talent Partners](https://go.vansh.nyc/1XP) | Data Science Intern | Columbia, SC | Summer | 2026-12-09 | 2 | vanshb03-2026, vanshb03-2027 |
 | [Lucas James Talent Partners](https://lucasjamestalent.zohorecruit.com/recruit/PortalDetail.na?iframe=true&digest=Nyi9VFWIsbMXNaN0qju4E3GAUnkE7bVo.a85bxdBEmQ-&jobid=461063000122587444&widgetid=461063000000072311&embedsource=CareerSite) | Summer 2027 Data Science Intern | Columbia, South Carolina, 21045, United States |  | 2026-12-09 | 2 | dreamwork-2027 |
 | [Innovative Defense Technologies](https://idtus.pinpointhq.com/jobs/630426) | AI Software Engineer Intern - JobID-0364 | Arlington, VA |  | 2026-12-09 | 2 | dreamwork-2027, applyguy-2027 |
 | [Bristolmyerssquibb](https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS/job/Indianapolis---RayzeBio---IN/Radiopharmaceutical-Engineering-and-Design---Fall-Co-op_R1609417) | Radiopharmaceutical Engineering and Design - Fall Co-op | Indianapolis - RayzeBio - IN |  | 2026-12-09 | 2 | dreamwork-2027 |
@@ -899,7 +902,7 @@
 | [RTX](https://go.vansh.nyc/1Nc) | Software Engineering Intern | Portsmouth, RI | Summer | 2026-12-01 | 10 | vanshb03-2026, vanshb03-2027 |
 | [Blue Cross and Blue Shield of Kansas](https://go.vansh.nyc/1Nd) | Cyber Security/IAM Intern | Topeka, KS | Summer | 2026-12-01 | 10 | vanshb03-2026, vanshb03-2027 |
 | [Blue Cross and Blue Shield of Kansas](https://go.vansh.nyc/1Ne) | Cyber Security Intern | Topeka, KS | Summer | 2026-12-01 | 10 | vanshb03-2026, vanshb03-2027 |
-| [Aero](https://aero.wd5.myworkdayjobs.com/external/job/Colorado-Springs-CO/XMLNAME-2027-Data-Engineer-Grad-Intern_R017343) | 2027 Data Engineer Grad Intern | Colorado Springs, CO |  | 2026-12-01 | 10 | dreamwork-2027, applyguy-2027 |
+| [Aero](https://aero.wd5.myworkdayjobs.com/External/job/Colorado-Springs-CO/XMLNAME-2027-Data-Engineer-Grad-Intern_R017343) | 2027 Data Engineer Grad Intern | Colorado Springs, CO |  | 2026-12-01 | 10 | dreamwork-2027 |
 | [Thrivent](https://thrivent.wd5.myworkdayjobs.com/external/job/Remote-Minnesota/Associate-Software-Engineer---Junior-Intern-Summer-2027_REQ-48334) | Associate Software Engineer - Junior Intern Summer 2027 | Remote-Minnesota |  | 2026-12-01 | 10 | dreamwork-2027 |
 | [RTX (Raytheon)](https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-MA-TEWKSBURY-TB3--50-Apple-Hill-Dr--CONCORD-BLDG-Tewksbury-Tb3-300-Concord/Software-Development-Intern--Summer-2027-_01890492) | Software Development Intern (Summer 2027) | US-MA-TEWKSBURY-TB3 ~ 50 Apple Hill Dr ~ CONCORD BLDG, Tewksbury Tb3 300 Concord |  | 2026-12-01 | 10 | dreamwork-2027 |
 | [NVIDIA](https://go.vansh.nyc/1Pe) | Deep Learning Software Engineer Intern | Toronto, Canada, Remote, Canada | Summer | 2026-12-01 | 10 | vanshb03-2026, vanshb03-2027 |

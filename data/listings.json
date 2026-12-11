@@ -1,5 +1,85 @@
 [
   {
+    "company_name": "Lucas James Talent Partners",
+    "title": "Data Science Intern",
+    "url": "https://go.vansh.nyc/1XP",
+    "locations": [
+      "Columbia, SC"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1796811230,
+    "date_updated": 1796976619,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Miru Smart Technologies",
+    "title": "Software Developer Co-op",
+    "url": "https://go.vansh.nyc/1XQ",
+    "locations": [
+      "Vancouver, Canada"
+    ],
+    "terms": [
+      "Winter"
+    ],
+    "category": "Other",
+    "date_posted": 1796836012,
+    "date_updated": 1796976619,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Adobe",
+    "title": "Design Engineer Intern",
+    "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Engineering-Designer_R173616",
+    "locations": [
+      "SF",
+      "San Jose, CA"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Software",
+    "date_posted": 1796860800,
+    "date_updated": 1796974599,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "General Dynamics Information Technology",
+    "title": "Data Analytics Associate Intern",
+    "url": "https://go.vansh.nyc/1XM",
+    "locations": [
+      "Chantilly, VA"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1796860800,
+    "date_updated": 1796972772,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
     "company_name": "DP World",
     "title": "Information Security Intern",
     "url": "https://go.vansh.nyc/ef",
@@ -224,7 +304,9 @@
     "active": true,
     "is_visible": true,
     "_sources": [
-      "simplify-2026"
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
     ]
   },
   {
@@ -15888,7 +15970,7 @@
     "category": "Hardware",
     "date_posted": 1796601600,
     "date_updated": 1796688048,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -16459,25 +16541,6 @@
     ],
     "terms": [
       "Not specified"
-    ],
-    "category": "Software Engineering",
-    "date_posted": 1796688000,
-    "date_updated": 1796688000,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "applyguy-2027"
-    ]
-  },
-  {
-    "company_name": "zebra",
-    "title": "2027 Summer Internship (US) - Firmware / Software Engineer",
-    "url": "https://zebra.wd501.myworkdayjobs.com/zebra_careers/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----Firmware---Software-Engineer_JR104265",
-    "locations": [
-      "Lincolnshire, IL"
-    ],
-    "terms": [
-      "Summer 2027"
     ],
     "category": "Software Engineering",
     "date_posted": 1796688000,
@@ -24704,7 +24767,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1796406300,
     "date_updated": 1796425801,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026",
@@ -27732,25 +27795,6 @@
     ],
     "terms": [
       "Not specified"
-    ],
-    "category": "Software Engineering",
-    "date_posted": 1796342400,
-    "date_updated": 1796342400,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "applyguy-2027"
-    ]
-  },
-  {
-    "company_name": "Tmobile",
-    "title": "Summer 2027 Software Engineering Intern",
-    "url": "https://tmobile.wd1.myworkdayjobs.com/external/job/Atlanta-Georgia/Summer-2027-Software-Engineering-Intern_REQ384169",
-    "locations": [
-      "Atlanta, GA"
-    ],
-    "terms": [
-      "Summer 2027"
     ],
     "category": "Software Engineering",
     "date_posted": 1796342400,
@@ -39124,7 +39168,7 @@
     "category": "Software",
     "date_posted": 1796083200,
     "date_updated": 1796166321,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -42548,7 +42592,7 @@
   {
     "company_name": "Aero",
     "title": "2027 Data Engineer Grad Intern",
-    "url": "https://aero.wd5.myworkdayjobs.com/external/job/Colorado-Springs-CO/XMLNAME-2027-Data-Engineer-Grad-Intern_R017343",
+    "url": "https://aero.wd5.myworkdayjobs.com/External/job/Colorado-Springs-CO/XMLNAME-2027-Data-Engineer-Grad-Intern_R017343",
     "locations": [
       "Colorado Springs, CO"
     ],
@@ -42559,8 +42603,7 @@
     "active": true,
     "is_visible": true,
     "_sources": [
-      "dreamwork-2027",
-      "applyguy-2027"
+      "dreamwork-2027"
     ]
   },
   {
@@ -65256,11 +65299,11 @@
     ]
   },
   {
-    "company_name": "Takeda",
-    "title": "2027 Summer Internship Program: Digital Complaint System Developer",
-    "url": "https://takeda.wd502.myworkdayjobs.com/external/job/Lexington-MA/XMLNAME-2027-Summer-Internship-Program--Digital-Complaint-System-Developer_R0193480",
+    "company_name": "Tmobile",
+    "title": "Summer 2027 Database Platform Engineering Site Reliability Engineering | SRE | Internship",
+    "url": "https://tmobile.wd1.myworkdayjobs.com/external/job/Atlanta-Georgia/Summer-2027-Database-Platform-Engineering-Site-Reliability-Engineering---SRE---Internship_REQ380923",
     "locations": [
-      "Lexington, MA"
+      "Atlanta, GA"
     ],
     "terms": [
       "Summer 2027"
@@ -79314,7 +79357,7 @@
     "category": "Hardware",
     "date_posted": 1794934897,
     "date_updated": 1794957073,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -106285,7 +106328,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1794182400,
     "date_updated": 1794267193,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026",
@@ -128954,7 +128997,7 @@
     "category": "Software",
     "date_posted": 1793577600,
     "date_updated": 1793660952,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -136481,7 +136524,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1792586400,
     "date_updated": 1793427528,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -145783,7 +145826,7 @@
     "category": "Hardware",
     "date_posted": 1792006568,
     "date_updated": 1793236121,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026",
@@ -232012,7 +232055,7 @@
     "category": "Software",
     "date_posted": 1790029561,
     "date_updated": 1790040061,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -240852,7 +240895,7 @@
     "category": "Software",
     "date_posted": 1789603200,
     "date_updated": 1789625809,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -306291,7 +306334,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1787614656,
     "date_updated": 1787614768,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -312857,7 +312900,7 @@
     "category": "Software",
     "date_posted": 1787190347,
     "date_updated": 1787190481,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -321867,7 +321910,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1786612217,
     "date_updated": 1786612321,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -328327,7 +328370,7 @@
     "category": "Software",
     "date_posted": 1785981287,
     "date_updated": 1785981421,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -334024,7 +334067,7 @@
     "category": "Software",
     "date_posted": 1785737710,
     "date_updated": 1785739194,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -334596,7 +334639,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1785737684,
     "date_updated": 1785738601,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -403425,25 +403468,6 @@
     ]
   },
   {
-    "company_name": "General Dynamics Mission Systems",
-    "title": "Engineering Intern",
-    "url": "https://careers-gdms.icims.com/jobs/71987/job?mobile=true&needsRedirect=false",
-    "locations": [
-      "Bloomington, MN"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Software",
-    "date_posted": 1776232944,
-    "date_updated": 1777450811,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
     "company_name": "RTX",
     "title": "Raytheon Part Time Co-op-Java Software Engineer",
     "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-PA-STATE-COLLEGE-5A--302-Science-Park-Rd--BLDG-5A/XMLNAME-2026-Raytheon-Part-Time-Co-op-Java-Software-Engineer--Remote-_01841272",
@@ -417284,63 +417308,6 @@
     "category": "Product",
     "date_posted": 1776244799,
     "date_updated": 1776245051,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Nutanix",
-    "title": "Software Engineering Intern",
-    "url": "https://jobs.jobvite.com/nutanix/job/oTIbyfw4?nl=1&nl=1&fr=false",
-    "locations": [
-      "San Jose, CA"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Software",
-    "date_posted": 1776233288,
-    "date_updated": 1776234619,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "General Dynamics Mission Systems",
-    "title": "Systems Intern - Cybersecurity and Linux Administration",
-    "url": "https://careers-gdms.icims.com/jobs/72046/job?mobile=true&needsRedirect=false",
-    "locations": [
-      "San Antonio, TX"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Software",
-    "date_posted": 1776232944,
-    "date_updated": 1776234619,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "PG&E",
-    "title": "AC Vehicle-to-Grid Product Intern",
-    "url": "https://careers.pge.com/job/Oakland-AC-Vehicle-to-Grid-Product-Intern-CA-94612/1382451100/?ats=successfactors",
-    "locations": [
-      "Oakland, CA"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Product",
-    "date_posted": 1776232986,
-    "date_updated": 1776234619,
     "active": false,
     "is_visible": true,
     "_sources": [
