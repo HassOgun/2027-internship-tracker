@@ -1,4 +1,4 @@
-# Other (3873)
+# Other (3874)
 
 [← back to index](../README.md)
 
@@ -125,6 +125,7 @@
 | [Callaway Golf](https://tcbrands.wd1.myworkdayjobs.com/callaway-careers/job/cgc---hq---carlsbad/summer-2027-internship---business-data-reporting-and-analytics_jr2023-16991) | Summer 2027 Internship – Business Data Reporting and Analytics | CGC - HQ - Carlsbad |  | 2026-12-10 | 2 | dreamwork-2027 |
 | [General Dynamics Mission Systems](https://referral2-gdms.icims.com/jobs/88072/job?in_iframe=1) | Test Automation Engineering Intern | Arizona |  | 2026-12-10 | 2 | dreamwork-2027 |
 | [Landmark Credit Union](https://jobs.dayforcehcm.com/landmarkcu/candidateportal/jobs/19382) | Intern, Data Analytics | 555 S Executive Dr, Brookfield, WI 53005, USA |  | 2026-12-10 | 2 | dreamwork-2027 |
+| [City of New York](https://go.vansh.nyc/1YJ) | Business Analyst Intern, QA College Aide | New York, NY | Summer | 2026-12-10 | 2 | vanshb03-2026, vanshb03-2027 |
 | [CityOfNewYork](https://jobs.smartrecruiters.com/cityofnewyork/3743990017333816) | Business Analyst Intern (QA College Aide) | New York, NY |  | 2026-12-10 | 2 | dreamwork-2027 |
 | [Port Authority NY NJ](https://go.vansh.nyc/1WX) | Regional Planning Intern | New York, NY | Summer | 2026-12-10 | 2 | vanshb03-2026, vanshb03-2027 |
 | [Winklevoss Capital](https://go.vansh.nyc/1X3) | Software Engineering Intern | New York, NY | Summer | 2026-12-10 | 2 | vanshb03-2026, vanshb03-2027 |

@@ -1,5 +1,63 @@
 [
   {
+    "company_name": "City of New York",
+    "title": "Business Analyst Intern, QA College Aide",
+    "url": "https://go.vansh.nyc/1YJ",
+    "locations": [
+      "New York, NY"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1796918925,
+    "date_updated": 1797063341,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Tiffany & Co.",
+    "title": "Digital Product Analytics Intern",
+    "url": "https://eljs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/64207",
+    "locations": [
+      "NYC"
+    ],
+    "terms": [
+      "N/A"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1797062224,
+    "date_updated": 1797062265,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Tiffany & Co.",
+    "title": "MBA Internship - Global Pricing & Product Reporting Analytics",
+    "url": "https://eljs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/64210",
+    "locations": [
+      "NYC"
+    ],
+    "terms": [
+      "N/A"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1797062220,
+    "date_updated": 1797062224,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
     "company_name": "Philadelphia Gas Works",
     "title": "Data Science Intern, Engineering Services",
     "url": "https://go.vansh.nyc/1YI",
@@ -10345,7 +10403,7 @@
     "category": "Hardware",
     "date_posted": 1796859547,
     "date_updated": 1796859733,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -10364,7 +10422,7 @@
     "category": "Hardware",
     "date_posted": 1796859547,
     "date_updated": 1796859733,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026",
@@ -23841,25 +23899,6 @@
     ]
   },
   {
-    "company_name": "Microsoft",
-    "title": "Software Engineer: Intern Opportunities for University Students, CoreAI, Redmond, WA",
-    "url": "https://apply.careers.microsoft.com/careers/job/1970393557114913",
-    "locations": [
-      "United States, Washington, Redmond"
-    ],
-    "terms": [
-      "Not specified"
-    ],
-    "category": "Software Engineering",
-    "date_posted": 1796601600,
-    "date_updated": 1796601600,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "applyguy-2027"
-    ]
-  },
-  {
     "company_name": "Pinterest",
     "title": "Software Engineer Intern, AI Enablement (USA)",
     "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8443043",
@@ -25109,7 +25148,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1786754275,
     "date_updated": 1796549610,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -25247,7 +25286,7 @@
     "category": "Hardware",
     "date_posted": 1793226498,
     "date_updated": 1796548863,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -25304,7 +25343,7 @@
     "category": "Hardware",
     "date_posted": 1795562355,
     "date_updated": 1796548541,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -25381,7 +25420,7 @@
     "category": "Hardware",
     "date_posted": 1789417907,
     "date_updated": 1796548166,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -41141,7 +41180,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1796083200,
     "date_updated": 1796169294,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026",
@@ -82028,25 +82067,6 @@
     ]
   },
   {
-    "company_name": "Microsoft",
-    "title": "Research Intern - AI Software Systems",
-    "url": "https://apply.careers.microsoft.com/careers/job/1970393557075527",
-    "locations": [
-      "United States, Washington, Redmond"
-    ],
-    "terms": [
-      "Not specified"
-    ],
-    "category": "Software Engineering",
-    "date_posted": 1794960000,
-    "date_updated": 1794960000,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "applyguy-2027"
-    ]
-  },
-  {
     "company_name": "Samsung Semiconductor",
     "title": "Intern, SSD Firmware Engineer",
     "url": "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8208662003",
@@ -85075,25 +85095,6 @@
     ],
     "terms": [
       "Summer 2027"
-    ],
-    "category": "Software Engineering",
-    "date_posted": 1794873600,
-    "date_updated": 1794873600,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "applyguy-2027"
-    ]
-  },
-  {
-    "company_name": "Microsoft",
-    "title": "Research Intern - Firmware Security",
-    "url": "https://apply.careers.microsoft.com/careers/job/1970393557075140",
-    "locations": [
-      "United States, Washington, Redmond"
-    ],
-    "terms": [
-      "Not specified"
     ],
     "category": "Software Engineering",
     "date_posted": 1794873600,
@@ -94023,25 +94024,6 @@
     "url": "https://martinmarietta.wd5.myworkdayjobs.com/Martin_Marietta_Careers/job/Raleigh-NC/Intern--Software-Data-Integration-Engineer_JR024146",
     "locations": [
       "Raleigh, NC"
-    ],
-    "terms": [
-      "Not specified"
-    ],
-    "category": "Software Engineering",
-    "date_posted": 1794528000,
-    "date_updated": 1794528000,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "applyguy-2027"
-    ]
-  },
-  {
-    "company_name": "Microsoft",
-    "title": "Research Intern - MSR Software-Hardware Co-design",
-    "url": "https://apply.careers.microsoft.com/careers/job/1970393557073455",
-    "locations": [
-      "United States, Washington, Redmond"
     ],
     "terms": [
       "Not specified"
@@ -224915,7 +224897,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1790644260,
     "date_updated": 1790645315,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -234820,7 +234802,7 @@
     "category": "Software",
     "date_posted": 1790029561,
     "date_updated": 1790040061,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -282194,6 +282176,25 @@
     ],
     "category": "AI/ML/Data",
     "date_posted": 1776849038,
+    "date_updated": 1788459682,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "ByteDance",
+    "title": "AI Vision Research Scientist Intern - Global Frontier Tech Recruitment Program",
+    "url": "https://jobs.bytedance.com/en/position/7629159699020024069/detail",
+    "locations": [
+      "San Jose, CA"
+    ],
+    "terms": [
+      "Fall 2026"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1780610906,
     "date_updated": 1788459682,
     "active": true,
     "is_visible": true,
@@ -339749,26 +339750,6 @@
     "date_posted": 1778288920,
     "date_updated": 1785536641,
     "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Neuralink",
-    "title": "Electrical Engineer Intern - Implant Embedded Systems",
-    "url": "https://boards.greenhouse.io/neuralink/jobs/7702527003",
-    "locations": [
-      "Austin, TX",
-      "South SF"
-    ],
-    "terms": [
-      "Fall 2026"
-    ],
-    "category": "Hardware",
-    "date_posted": 1776325814,
-    "date_updated": 1785536641,
-    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -413373,6 +413354,25 @@
     ]
   },
   {
+    "company_name": "ByteDance",
+    "title": "Research Scientist Intern - Multiple Teams",
+    "url": "https://jobs.bytedance.com/en/position/7629483617265289525/detail",
+    "locations": [
+      "San Jose, CA"
+    ],
+    "terms": [
+      "N/A"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1776733679,
+    "date_updated": 1776733928,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
     "company_name": "Pinterest",
     "title": "Machine Learning Intern, PhD",
     "url": "https://go.vansh.nyc/1C",
@@ -418720,44 +418720,6 @@
     "date_posted": 1776348336,
     "date_updated": 1776348361,
     "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "ByteDance",
-    "title": "AI Vision Research Scientist Intern - Global Tech Research Program - PhD",
-    "url": "https://jobs.bytedance.com/en/position/7629159699020024069/detail",
-    "locations": [
-      "San Jose, CA"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "AI/ML/Data",
-    "date_posted": 1776323173,
-    "date_updated": 1776324782,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "ByteDance",
-    "title": "Research Scientist Intern - Multiple Teams",
-    "url": "https://jobs.bytedance.com/en/position/7629159746370406661/detail",
-    "locations": [
-      "San Jose, CA"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "AI/ML/Data",
-    "date_posted": 1776323180,
-    "date_updated": 1776324782,
-    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
