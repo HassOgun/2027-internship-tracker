@@ -1,9 +1,10 @@
-# Product Management (309)
+# Product Management (311)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [Pinterest](https://www.pinterestcareers.com/jobs/?gh_jid=8443069) | Product Manager Intern | SF | Summer 2027 | 2026-12-12 | 0 | simplify-2026 |
 | [Pinterest](https://www.pinterestcareers.com/jobs/?gh_jid=8443069) | Product Manager Intern 2027 (USA) | San Francisco, CA | 2027 | 2026-12-12 | 0 | applyguy-2027 |
 | [TikTok](https://lifeattiktok.com/search/7717548092419442949) | AI Product Manager Intern | San Jose, CA | Summer 2027 | 2026-12-11 | 1 | simplify-2026 |
 | [Allianz](https://internal-careers.allianz.com/job/Richmond-Digital-Platforms-Intern-VA-23233/1460033333/?ats=successfactors) | Digital Platforms Intern | Richmond, VA | Summer 2027 | 2026-12-11 | 1 | simplify-2026, vanshb03-2026, vanshb03-2027 |
@@ -27,6 +28,7 @@
 | [Businessolver](https://www.businessolver.com/careers/openings/?gh_jid=8360510) | Product Manager Internship, Accounting Majors  (Remote) | Remote, U.S. | Not specified | 2026-12-09 | 3 | applyguy-2027 |
 | [Iridium Communications Inc.](https://careers-iridium.icims.com/jobs/5357/product-management-%28sales-%26-marketing%29-internship-%e2%80%93-summer-2027%e2%80%af/job) | Product Management (Sales & Marketing) Internship &ndash; Summer 2027 | McLean, VA | Summer 2027 | 2026-12-09 | 3 | applyguy-2027 |
 | [RTX](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-TEWKSBURY-TB2--50-Apple-Hill-Dr--SUDBURY-BLDG-Tewksbury-Tb2-200-Sudbury/Advanced-Integrated-Surface-Sensors---Product-Management-Intern--Summer-2027-_01893751) | Advanced Integrated Surface Sensors - Product Management Intern (Summer 2027) | Tewksbury, MA | Summer 2027 | 2026-12-09 | 3 | applyguy-2027 |
+| [Smartsheet (University)](https://job-boards.greenhouse.io/smartsheetur/jobs/8471315) | Product Management Internship, vsActual Team | Bellevue, WA | Not specified | 2026-12-09 | 3 | applyguy-2027 |
 | [UX Woman](https://ux-woman.breezy.hr/p/9ee4a806d775-entry-level-product-manager-apprenticeship) | Entry Level Product Manager Apprenticeship | Philadelphia, PA | Apprenticeship | 2026-12-09 | 3 | applyguy-2027 |
 | [FieldPulse](https://ats.rippling.com/fieldpulse/jobs/687b0e5c-fa21-41e4-bc28-a61d801329f3) | AI Product Manager Intern | Dallas, TX | Summer 2027 | 2026-12-08 | 4 | simplify-2026 |
 | [RAVE Aerospace](https://apply.workable.com/raveaerospace/j/3DB5554B06/apply) | Product Management Intern | Brea, CA | Winter 2027 | 2026-12-08 | 4 | simplify-2026 |
