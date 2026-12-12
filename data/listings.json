@@ -1,5 +1,66 @@
 [
   {
+    "company_name": "Cantor Fitzgerald",
+    "title": "FPGA Technology Intern",
+    "url": "https://hdow.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/250628",
+    "locations": [
+      "NYC"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Hardware",
+    "date_posted": 1796342158,
+    "date_updated": 1797069638,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Wells Fargo",
+    "title": "Technology Intern, Data Engineering",
+    "url": "https://go.vansh.nyc/1Q1",
+    "locations": [
+      "Iselin, NJ",
+      "Charlotte, NC",
+      "Irving, TX"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1792972800,
+    "date_updated": 1797066651,
+    "active": false,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Johns Hopkins Applied Physics Laboratory",
+    "title": "Electrical & Computer Engineer Intern, Miniature Device Technologies",
+    "url": "https://go.vansh.nyc/1YK",
+    "locations": [
+      "United States"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1796954018,
+    "date_updated": 1797066588,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
     "company_name": "City of New York",
     "title": "Business Analyst Intern, QA College Aide",
     "url": "https://go.vansh.nyc/1YJ",
@@ -17,6 +78,25 @@
     "_sources": [
       "vanshb03-2026",
       "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Tiffany & Co.",
+    "title": "Product Marketing Intern",
+    "url": "https://eljs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/64168",
+    "locations": [
+      "NYC"
+    ],
+    "terms": [
+      "N/A"
+    ],
+    "category": "Product",
+    "date_posted": 1797062225,
+    "date_updated": 1797062432,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
     ]
   },
   {
@@ -35446,28 +35526,6 @@
     ]
   },
   {
-    "company_name": "Wells Fargo",
-    "title": "Technology Intern, Data Engineering",
-    "url": "https://go.vansh.nyc/1Q1",
-    "locations": [
-      "Iselin, NJ",
-      "Charlotte, NC",
-      "Irving, TX"
-    ],
-    "terms": [
-      "Summer"
-    ],
-    "category": "Other",
-    "date_posted": 1792972800,
-    "date_updated": 1796285116,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
     "company_name": "Qube Research and Technologies",
     "title": "FPGA Engineering Intern",
     "url": "https://go.vansh.nyc/1Q2",
@@ -59758,7 +59816,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1794352239,
     "date_updated": 1795649419,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -62418,7 +62476,7 @@
   {
     "company_name": "Waters Corporation",
     "title": "IT Intern - Software Development Platform Engineer",
-    "url": "https://uscareers-waters.icims.com/jobs/30388/2026-30388/job",
+    "url": "https://uscareers-waters.icims.com/jobs/30388/it-intern---software-development-platform-engineer/job",
     "locations": [
       "Milford, MA"
     ],
@@ -84095,7 +84153,7 @@
     "category": "Software",
     "date_posted": 1788559488,
     "date_updated": 1794907474,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -98530,25 +98588,6 @@
     ]
   },
   {
-    "company_name": "Gd Ais",
-    "title": "Software Asset Management Intern Administrative",
-    "url": "https://careers-gdms.icims.com/jobs/76780/software-asset-management-intern-administrative/job",
-    "locations": [
-      "Pittsfield, MA"
-    ],
-    "terms": [
-      "Not specified"
-    ],
-    "category": "Software Engineering",
-    "date_posted": 1794441600,
-    "date_updated": 1794441600,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "applyguy-2027"
-    ]
-  },
-  {
     "company_name": "General Dynamics Mission Systems",
     "title": "Software/Systems Engineering Intern (Summer 2027)",
     "url": "https://careers-gdms.icims.com/jobs/75808/software-systems-engineering-intern-%28summer-2027%29/job",
@@ -98557,25 +98596,6 @@
     ],
     "terms": [
       "Summer 2027"
-    ],
-    "category": "Software Engineering",
-    "date_posted": 1794441600,
-    "date_updated": 1794441600,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "applyguy-2027"
-    ]
-  },
-  {
-    "company_name": "General Dynamics Mission Systems",
-    "title": "Software Asset Management Intern Administrative",
-    "url": "https://careers-gdms.icims.com/jobs/76780/software-asset-management-intern-administrative/job",
-    "locations": [
-      "Pittsfield, MA"
-    ],
-    "terms": [
-      "Not specified"
     ],
     "category": "Software Engineering",
     "date_posted": 1794441600,
@@ -190040,7 +190060,7 @@
     "category": "Software",
     "date_posted": 1788993176,
     "date_updated": 1792140881,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -234802,7 +234822,7 @@
     "category": "Software",
     "date_posted": 1790029561,
     "date_updated": 1790040061,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"

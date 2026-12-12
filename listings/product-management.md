@@ -1,9 +1,10 @@
-# Product Management (311)
+# Product Management (312)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [Tiffany & Co.](https://eljs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/64168) | Product Marketing Intern | NYC | N/A | 2026-12-12 | 0 | simplify-2026 |
 | [Pinterest](https://www.pinterestcareers.com/jobs/?gh_jid=8443069) | Product Manager Intern | SF | Summer 2027 | 2026-12-12 | 0 | simplify-2026 |
 | [Pinterest](https://www.pinterestcareers.com/jobs/?gh_jid=8443069) | Product Manager Intern 2027 (USA) | San Francisco, CA | 2027 | 2026-12-12 | 0 | applyguy-2027 |
 | [TikTok](https://lifeattiktok.com/search/7717548092419442949) | AI Product Manager Intern | San Jose, CA | Summer 2027 | 2026-12-11 | 1 | simplify-2026 |

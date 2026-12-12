@@ -61,6 +61,7 @@
 | [Colpipe](https://colpipe.wd1.myworkdayjobs.com/Search/job/Alpharetta-GA/Cyber-Intern_R0002102) | Cyber Intern | Alpharetta, GA |  | 2026-12-11 | 1 | dreamwork-2027 |
 | [UMBExternal](https://umb.wd1.myworkdayjobs.com/UMBExternal/job/Kansas-City-MO/Data-Product-Management-Intern_R-9900-1) | Data Product Management Intern | Kansas City MO |  | 2026-12-11 | 1 | dreamwork-2027 |
 | [UMB Bank](https://umb.wd1.myworkdayjobs.com/umbexternal/job/kansas-city-mo/data-product-management-intern_r-9900-1) | Data Product Management Intern | MO - Kansas City - 1010 Grand Blvd |  | 2026-12-11 | 1 | dreamwork-2027 |
+| [Johns Hopkins Applied Physics Laboratory](https://go.vansh.nyc/1YK) | Electrical & Computer Engineer Intern, Miniature Device Technologies | United States | Summer | 2026-12-11 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Johns Hopkins Applied Physics Laboratory](https://studentcareers-jhuapl.icims.com/jobs/59993/job?in_iframe=1) | 2027 Internship – Electrical & Computer Engineer - Miniature Device Technologies | JHU/APL Main Facility |  | 2026-12-11 | 1 | dreamwork-2027 |
 | [RTX (Raytheon)](https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-TX-RICHARDSON-C17--1717-Cityline-Dr--CITYLINE-C17/Part-Time-Co-op---Software-Engineer---Remote-_01893003) | Part Time Co-op – Software Engineer (Remote) | US-TX-RICHARDSON-C17 ~ 1717 Cityline Dr ~ CITYLINE C17 |  | 2026-12-11 | 1 | dreamwork-2027 |
 | [RTX (Raytheon)](https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-VA-STERLING-291--22640-Davis-Dr--DAVIS/Software-Engineering-Intern--E2D-IN-1-_01888020) | Software Engineering Intern (E2D-IN-1) | US-VA-STERLING-291 ~ 22640 Davis Dr ~ DAVIS |  | 2026-12-11 | 1 | dreamwork-2027 |
@@ -2492,7 +2493,6 @@
 | [General Dynamics Mission Systems, Inc.](https://go.vansh.nyc/W0) | Software Test Engineering Intern, Space and Embedded Crypto | Scottsdale, AZ | Summer | 2026-10-26 | 47 | vanshb03-2026, vanshb03-2027 |
 | [General Dynamics Mission Systems](https://careers-gdms.icims.com/jobs/75729/software-test-engineer-intern/job) | Software Test Engineer Intern | Pittsburgh, PA, US |  | 2026-10-26 | 47 | dreamwork-2027 |
 | [Genuine Parts Company](https://go.vansh.nyc/1R4) | Microsoft SQL Server DBA Intern | Birmingham, AL | Summer | 2026-10-26 | 47 | vanshb03-2026, vanshb03-2027 |
-| [Wells Fargo](https://go.vansh.nyc/1Q1) | Technology Intern, Data Engineering | Iselin, NJ, Charlotte, NC, Irving, TX | Summer | 2026-10-26 | 47 | vanshb03-2026, vanshb03-2027 |
 | [Booz Allen Hamilton](https://go.vansh.nyc/1mV) | Systems Engineer Intern | Dayton, OH | Summer | 2026-10-26 | 47 | vanshb03-2026, vanshb03-2027 |
 | [ADT](https://go.vansh.nyc/UH) | Cybersecurity & Risk Intern | Boca Raton, FL | Summer | 2026-10-26 | 47 | vanshb03-2026, vanshb03-2027 |
 | [General Dynamics Mission Systems](https://go.vansh.nyc/T5) | Software Test Engineer Intern | Pittsburgh, PA | Summer | 2026-10-26 | 47 | vanshb03-2026, vanshb03-2027 |
