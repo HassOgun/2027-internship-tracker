@@ -1,5 +1,85 @@
 [
   {
+    "company_name": "Paccar",
+    "title": "Vehicle Software and Diagnostics Engineer Intern",
+    "url": "https://go.vansh.nyc/1Z3",
+    "locations": [
+      "Mount Vernon, WA"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1796860800,
+    "date_updated": 1797147916,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Port Authority NY NJ",
+    "title": "Data Analysis & Performance Reporting Intern",
+    "url": "https://go.vansh.nyc/1Z2",
+    "locations": [
+      "Jersey City, NJ"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1797031672,
+    "date_updated": 1797147666,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Tarrant Regional Water District",
+    "title": "Cyber Security Student Assistant Intern",
+    "url": "https://go.vansh.nyc/1Z0",
+    "locations": [
+      "Fort Worth, TX"
+    ],
+    "terms": [
+      "Spring"
+    ],
+    "category": "Other",
+    "date_posted": 1797033600,
+    "date_updated": 1797147592,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "CarMax",
+    "title": "Technology Intern, Auto Finance Credit",
+    "url": "https://go.vansh.nyc/1Z1",
+    "locations": [
+      "Richmond, VA"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1797120000,
+    "date_updated": 1797147592,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
     "company_name": "Rodriguez Services",
     "title": "Full-Stack Software Engineer Intern",
     "url": "https://go.vansh.nyc/1NM",
@@ -14662,6 +14742,25 @@
     ]
   },
   {
+    "company_name": "TikTok",
+    "title": "Research Scientist Intern - LLM Applications",
+    "url": "https://lifeattiktok.com/search/7629187524074342709",
+    "locations": [
+      "San Jose, CA"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1781503910,
+    "date_updated": 1796810660,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
     "company_name": "Innovative Defense Technologies",
     "title": "AI Software Engineer Intern - JobID-0364",
     "url": "https://idtus.pinpointhq.com/jobs/630426",
@@ -14677,6 +14776,25 @@
     "_sources": [
       "dreamwork-2027",
       "applyguy-2027"
+    ]
+  },
+  {
+    "company_name": "TikTok",
+    "title": "Research Scientist Intern-E-commerce Recommendation - LLM Applications",
+    "url": "https://lifeattiktok.com/search/7629188397976586501",
+    "locations": [
+      "Seattle, WA"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1781503914,
+    "date_updated": 1796809682,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
     ]
   },
   {
@@ -25234,25 +25352,6 @@
     ],
     "terms": [
       "Summer 2027"
-    ],
-    "category": "Software Engineering",
-    "date_posted": 1796601600,
-    "date_updated": 1796601600,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "applyguy-2027"
-    ]
-  },
-  {
-    "company_name": "Microsoft",
-    "title": "Software Engineer: Intern Opportunities for University Students, CoreAI, Redmond, WA",
-    "url": "https://apply.careers.microsoft.com/careers/job/1970393557114913",
-    "locations": [
-      "United States, Washington, Redmond"
-    ],
-    "terms": [
-      "Not specified"
     ],
     "category": "Software Engineering",
     "date_posted": 1796601600,
@@ -70123,7 +70222,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1795132800,
     "date_updated": 1795276085,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -82473,25 +82572,6 @@
     ]
   },
   {
-    "company_name": "Microsoft",
-    "title": "Research Intern - AI Software Systems",
-    "url": "https://apply.careers.microsoft.com/careers/job/1970393557075527",
-    "locations": [
-      "United States, Washington, Redmond"
-    ],
-    "terms": [
-      "Not specified"
-    ],
-    "category": "Software Engineering",
-    "date_posted": 1794960000,
-    "date_updated": 1794960000,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "applyguy-2027"
-    ]
-  },
-  {
     "company_name": "Samsung Semiconductor",
     "title": "Intern, SSD Firmware Engineer",
     "url": "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8208662003",
@@ -85537,25 +85617,6 @@
     ],
     "terms": [
       "Summer 2027"
-    ],
-    "category": "Software Engineering",
-    "date_posted": 1794873600,
-    "date_updated": 1794873600,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "applyguy-2027"
-    ]
-  },
-  {
-    "company_name": "Microsoft",
-    "title": "Research Intern - Firmware Security",
-    "url": "https://apply.careers.microsoft.com/careers/job/1970393557075140",
-    "locations": [
-      "United States, Washington, Redmond"
-    ],
-    "terms": [
-      "Not specified"
     ],
     "category": "Software Engineering",
     "date_posted": 1794873600,
@@ -94409,25 +94470,6 @@
     "url": "https://careers-epeconsulting.icims.com/jobs/2448/software-power-systems-engineering-intern/job",
     "locations": [
       "Austin, TX"
-    ],
-    "terms": [
-      "Not specified"
-    ],
-    "category": "Software Engineering",
-    "date_posted": 1794528000,
-    "date_updated": 1794528000,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "applyguy-2027"
-    ]
-  },
-  {
-    "company_name": "Microsoft",
-    "title": "Research Intern - MSR Software-Hardware Co-design",
-    "url": "https://apply.careers.microsoft.com/careers/job/1970393557073455",
-    "locations": [
-      "United States, Washington, Redmond"
     ],
     "terms": [
       "Not specified"
@@ -119224,7 +119266,7 @@
     "category": "Software",
     "date_posted": 1793921173,
     "date_updated": 1793921227,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -235017,7 +235059,7 @@
     "category": "Software",
     "date_posted": 1790029561,
     "date_updated": 1790040061,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"

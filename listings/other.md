@@ -1,9 +1,10 @@
-# Other (3851)
+# Other (3855)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [CarMax](https://go.vansh.nyc/1Z1) | Technology Intern, Auto Finance Credit | Richmond, VA | Summer | 2026-12-13 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Schneider Electric](https://go.vansh.nyc/1YU) | Security Analyst Intern | Victoria, Canada | Winter | 2026-12-12 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Oracle](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/353768) | Intern Conversion - Platform Software Engineer | United States |  | 2026-12-12 | 1 | dreamwork-2027 |
 | [Gdit](https://gdit.wd5.myworkdayjobs.com/External_Career_Site/job/USA-VA-Falls-Church/Summer-2026-Artificial-Intelligence-Machine-Learning-Associate-Internship_RQ232949-2) | Summer 2026 Artificial Intelligence/Machine Learning Associate Internship | USA VA Falls Church |  | 2026-12-12 | 1 | dreamwork-2027 |
@@ -14,6 +15,7 @@
 | [HP Inc.](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Palo-Alto-California-United-States-of-America/Intern---Personal-Systems-Trends---CMF_3171770-1) | Intern - Personal Systems Trends & CMF | Palo Alto, California, United States of America |  | 2026-12-12 | 1 | dreamwork-2027 |
 | [Roche](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Fall-Intern---Pharma-Technical-Development---Engineering-and-Computer-Science-Focus_202612-131522) | 2027 Fall Intern - Pharma Technical Development - Engineering and Computer Science Focus | South San Francisco |  | 2026-12-12 | 1 | dreamwork-2027 |
 | [Pinterest](https://www.pinterestcareers.com/jobs/?gh_jid=8443069) | Product Manager Intern 2027 (USA) | San Francisco, CA, US |  | 2026-12-12 | 1 | dreamwork-2027 |
+| [Tarrant Regional Water District](https://go.vansh.nyc/1Z0) | Cyber Security Student Assistant Intern | Fort Worth, TX | Spring | 2026-12-12 | 1 | vanshb03-2026, vanshb03-2027 |
 | [DocuSign](https://go.vansh.nyc/1YX) | Product Manager Intern, Abuse Protection | San Francisco, CA | Summer | 2026-12-12 | 1 | vanshb03-2026, vanshb03-2027 |
 | [DocuSign](https://go.vansh.nyc/1YY) | Product Manager Intern, Innovation | San Francisco, CA | Summer | 2026-12-12 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Terranova](https://go.vansh.nyc/1YW) | Embedded Systems Engineer Intern | Berkeley, CA | Summer | 2026-12-12 | 1 | vanshb03-2026, vanshb03-2027 |
@@ -21,6 +23,7 @@
 | [Genuine Parts Company](https://go.vansh.nyc/1YS) | Technology Intern, Cybersecurity | United States | Summer | 2026-12-12 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Leidos](https://leidos.wd5.myworkdayjobs.com/external/job/Huntsville-AL/Software-Engineering-Intern_R-00198842) | Software Engineering Intern | Huntsville, AL | Summer | 2026-12-12 | 1 | vanshb03-2026, vanshb03-2027, applyguy-2027 |
 | [Tiffany & Co.](https://go.vansh.nyc/1YM) | Digital Product Analytics Intern | New York, NY | Summer | 2026-12-12 | 1 | vanshb03-2026, vanshb03-2027 |
+| [Port Authority NY NJ](https://go.vansh.nyc/1Z2) | Data Analysis & Performance Reporting Intern | Jersey City, NJ | Summer | 2026-12-11 | 2 | vanshb03-2026, vanshb03-2027 |
 | [Worldvision](https://worldvision.wd1.myworkdayjobs.com/WorldVisionInternational/job/Home-Working-United-States/Impact-Data-Analytics-Intern_JR54540) | Impact Data Analytics Intern | Home Working, United States |  | 2026-12-11 | 2 | dreamwork-2027 |
 | [Johns Hopkins Applied Physics Laboratory](https://go.vansh.nyc/1Yr) | Software Development Intern, Multi-Mission Planning Development | Laurel, MD | Summer | 2026-12-11 | 2 | vanshb03-2026, vanshb03-2027 |
 | [Micron](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---DRAM-Test-Structure-Design-and-Layout-Engineering_JR110341) | Intern - DRAM Test Structure Design and Layout Engineering | Boise, ID - Main Site |  | 2026-12-11 | 2 | dreamwork-2027 |
@@ -238,6 +241,7 @@
 | [Argonne National Laboratory](https://argonne.wd1.myworkdayjobs.com/edu_pub/job/lemont-il-usa/photography-and-video-production-intern_423840) | Photography and Video Production Intern | Lemont, IL USA |  | 2026-12-10 | 3 | dreamwork-2027 |
 | [DFX5](https://go.vansh.nyc/1Wx) | AI Engineer Intern | Toronto, Canada | Summer | 2026-12-10 | 3 | vanshb03-2026, vanshb03-2027 |
 | [DFX5](https://go.vansh.nyc/1Wu) | AWS Developer Intern | Toronto, Canada | Summer | 2026-12-10 | 3 | vanshb03-2026, vanshb03-2027 |
+| [Paccar](https://go.vansh.nyc/1Z3) | Vehicle Software and Diagnostics Engineer Intern | Mount Vernon, WA | Summer | 2026-12-10 | 3 | vanshb03-2026, vanshb03-2027 |
 | [Adobe](https://go.vansh.nyc/1XW) | Design Engineer Intern | San Francisco, CA, San Jose, CA | Summer | 2026-12-10 | 3 | vanshb03-2026, vanshb03-2027 |
 | [General Dynamics Information Technology](https://go.vansh.nyc/1XM) | Data Analytics Associate Intern | Chantilly, VA | Summer | 2026-12-10 | 3 | vanshb03-2026, vanshb03-2027 |
 | [General Dynamics Information Technology](https://go.vansh.nyc/1Xs) | Artificial Intelligence/Machine Learning Intern, Defense Agencies | Falls Church, VA | Summer | 2026-12-10 | 3 | vanshb03-2026, vanshb03-2027 |
