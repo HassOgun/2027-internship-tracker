@@ -48,6 +48,7 @@
 | [Kimley-Horn](https://jobs-kimley-horn.icims.com/jobs/32217/job?in_iframe=1) | Landscape Architecture Intern | Orlando, Florida, United States |  | 2026-12-11 | 2 | dreamwork-2027 |
 | [Dewberry](https://careers-dewberry.icims.com/jobs/19409/job?in_iframe=1) | GIS Analyst Intern | Richmond, Virginia, United States |  | 2026-12-11 | 2 | dreamwork-2027 |
 | [Labcorp](https://labcorp.wd1.myworkdayjobs.com/external/job/burlington-nc/intern---tax--treasury---risk-management-data-science---analytics_2643722) | Intern – Tax, Treasury & Risk Management Data Science & Analytics | USA - NC - Burlington - 531 S Spring Street |  | 2026-12-11 | 2 | dreamwork-2027 |
+| [Port Authority NY NJ](https://go.vansh.nyc/1YZ) | Engineering Technology Solutions Intern | Jersey City, NJ | Summer | 2026-12-11 | 2 | vanshb03-2026, vanshb03-2027 |
 | [GD Information Technology](https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/usa-va-chantilly/summer-2027-artificial-intelligence-machine-learning-associate-internship_rq233852) | Summer 2027 Artificial Intelligence/Machine Learning Associate Internship | USA VA Chantilly - 14700 Lee Rd (VAS100) |  | 2026-12-11 | 2 | dreamwork-2027 |
 | [Arcadis](https://ebcs.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/46598) | Structural BIM Design Intern | White Plains, NY, United States |  | 2026-12-11 | 2 | dreamwork-2027 |
 | [Zebra](https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----Software-Engineer_JR103651) | 2027 Summer Internship (US) - Software Engineer | Lincolnshire, Illinois |  | 2026-12-11 | 2 | dreamwork-2027 |
@@ -905,7 +906,6 @@
 | [Moloco](https://go.vansh.nyc/1NU) | Machine Learning Engineer Intern | Menlo Park, CA, Seattle, WA | Summer | 2026-12-01 | 12 | vanshb03-2026, vanshb03-2027 |
 | [Moloco](https://go.vansh.nyc/1NT) | Software Engineer Intern | Menlo Park, CA, Seattle, WA | Summer | 2026-12-01 | 12 | vanshb03-2026, vanshb03-2027 |
 | [Lucid Motors](https://go.vansh.nyc/1NS) | IT Infrastructure Intern | Newark, CA | Summer | 2026-12-01 | 12 | vanshb03-2026, vanshb03-2027 |
-| [Rodriguez Services](https://go.vansh.nyc/1NM) | Full-Stack Software Engineer Intern | Remote, United States | Summer | 2026-12-01 | 12 | vanshb03-2026, vanshb03-2027 |
 | [Crane Co.](https://go.vansh.nyc/1NJ) | Data Analytics Intern, IT Programs | Lynnwood, WA | Summer | 2026-12-01 | 12 | vanshb03-2026, vanshb03-2027 |
 | [J/PR](https://jpr.applytojob.com/apply/U46vDRapqW/Content-Production-Intern-Spring-2027) | Content Production Intern Spring 2027 | San Diego or Los Angeles, CA; New York, NY; Denver, CO; or Nashville, TN, CA |  | 2026-12-01 | 12 | dreamwork-2027 |
 | [CACI](https://go.vansh.nyc/1NI) | Digital Signal Processing Intern | Sterling, VA | Summer | 2026-12-01 | 12 | vanshb03-2026, vanshb03-2027 |
