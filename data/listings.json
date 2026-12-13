@@ -1,5 +1,326 @@
 [
   {
+    "company_name": "Siemens Digital Industries Software",
+    "title": "Strategic Student Program Software Quality Assurance Intern, Ebs",
+    "url": "https://go.vansh.nyc/1Zl",
+    "locations": [
+      "Huntsville, AL"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1797181662,
+    "date_updated": 1797192564,
+    "active": false,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "United Imaging",
+    "title": "AI Engineer Intern",
+    "url": "https://go.vansh.nyc/1Zg",
+    "locations": [
+      "Bellevue, WA"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1797130163,
+    "date_updated": 1797181775,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Siemens Digital Industries Software",
+    "title": "Strategic Student Program Software Development Intern, Eda Hav",
+    "url": "https://go.vansh.nyc/1Zh",
+    "locations": [
+      "Burlington, MA"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1797181662,
+    "date_updated": 1797181775,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Siemens Digital Industries Software",
+    "title": "Strategic Student Program Software Development Intern, Lcs",
+    "url": "https://go.vansh.nyc/1Zi",
+    "locations": [
+      "Troy, MI"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1797181662,
+    "date_updated": 1797181775,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Siemens Digital Industries Software",
+    "title": "Strategic Student Program Software Development Intern, Lcs",
+    "url": "https://go.vansh.nyc/1Zj",
+    "locations": [
+      "Livonia, MI"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1797181662,
+    "date_updated": 1797181775,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Siemens Digital Industries Software",
+    "title": "Strategic Student Program Software Development Intern, Eda",
+    "url": "https://go.vansh.nyc/1Zk",
+    "locations": [
+      "Burlington, MA"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1797181662,
+    "date_updated": 1797181775,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "PACCAR Technical Center",
+    "title": "Vehicle Software and Diagnostics Engineer Intern",
+    "url": "https://go.vansh.nyc/1Ze",
+    "locations": [
+      "Mount Vernon, WA"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1796935948,
+    "date_updated": 1797178290,
+    "active": false,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Menasha Corporation",
+    "title": "Data Analyst Intern",
+    "url": "https://go.vansh.nyc/1Zd",
+    "locations": [
+      "Neenah, WI"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1796933327,
+    "date_updated": 1797167112,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "CarMax",
+    "title": "Technology Intern, Auto Finance",
+    "url": "https://go.vansh.nyc/1Zc",
+    "locations": [
+      "Atlanta, GA"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1797120000,
+    "date_updated": 1797167109,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Hyundai Motor Company",
+    "title": "ADAS Perception & ML Engineering Intern",
+    "url": "https://go.vansh.nyc/1Z4",
+    "locations": [
+      "Superior Charter Township, MI"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1796923473,
+    "date_updated": 1797152964,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "B. Braun Group",
+    "title": "Software Engineering Intern",
+    "url": "https://go.vansh.nyc/1Z5",
+    "locations": [
+      "Allentown, PA"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1796935304,
+    "date_updated": 1797152964,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Siemens",
+    "title": "Software & Quality Assurance Intern, EBS",
+    "url": "https://go.vansh.nyc/1Z7",
+    "locations": [
+      "Huntsville, AL"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1796959813,
+    "date_updated": 1797152964,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "M3 Insurance Solutions",
+    "title": "Cybersecurity Intern",
+    "url": "https://go.vansh.nyc/1Z8",
+    "locations": [
+      "Wauwatosa, WI",
+      "Madison, WI"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1797004857,
+    "date_updated": 1797152964,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Crocs and HEYDUDE",
+    "title": "Business Intelligence Intern",
+    "url": "https://go.vansh.nyc/1Z9",
+    "locations": [
+      "Broomfield, CO"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1797013342,
+    "date_updated": 1797152964,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Crocs and HEYDUDE",
+    "title": "Cybersecurity Intern",
+    "url": "https://go.vansh.nyc/1Za",
+    "locations": [
+      "Broomfield, CO"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1797013501,
+    "date_updated": 1797152964,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Koch Industries",
+    "title": "Software Engineer Co-op",
+    "url": "https://go.vansh.nyc/1Zb",
+    "locations": [
+      "Wichita, KS"
+    ],
+    "terms": [
+      "Spring"
+    ],
+    "category": "Other",
+    "date_posted": 1797023652,
+    "date_updated": 1797152964,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
     "company_name": "Paccar",
     "title": "Vehicle Software and Diagnostics Engineer Intern",
     "url": "https://go.vansh.nyc/1Z3",
@@ -16265,25 +16586,6 @@
     ]
   },
   {
-    "company_name": "Rakuten",
-    "title": "Intern - Software Engineer, AI User Experience",
-    "url": "https://rakuten.wd1.myworkdayjobs.com/rakutenamericas/job/WA-Bellevue/Intern---Software-Engineer--AI-User-Experience_1033171",
-    "locations": [
-      "Bellevue, WA"
-    ],
-    "terms": [
-      "Not specified"
-    ],
-    "category": "Software Engineering",
-    "date_posted": 1796774400,
-    "date_updated": 1796774400,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "applyguy-2027"
-    ]
-  },
-  {
     "company_name": "RAVE Aerospace LLC",
     "title": "Intern - Software Release Management",
     "url": "https://jobs.workable.com/view/qANBypXRuvceXbc2scBBas/intern---software-release-management-in-brea-at-rave-aerospace-llc",
@@ -18921,7 +19223,7 @@
     "category": "Hardware",
     "date_posted": 1796742677,
     "date_updated": 1796742817,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -22868,7 +23170,7 @@
     "category": "Hardware",
     "date_posted": 1796601600,
     "date_updated": 1796686586,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -23430,7 +23732,7 @@
     "category": "Hardware",
     "date_posted": 1796671630,
     "date_updated": 1796684811,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -25841,7 +26143,9 @@
     "active": true,
     "is_visible": true,
     "_sources": [
-      "simplify-2026"
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
     ]
   },
   {
@@ -27630,7 +27934,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1796428800,
     "date_updated": 1796454554,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -60281,7 +60585,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1794352239,
     "date_updated": 1795649419,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -94475,44 +94779,6 @@
       "Not specified"
     ],
     "category": "Software Engineering",
-    "date_posted": 1794528000,
-    "date_updated": 1794528000,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "applyguy-2027"
-    ]
-  },
-  {
-    "company_name": "Samsung Semiconductor",
-    "title": "Intern, SSD Firmware Development",
-    "url": "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8203058003",
-    "locations": [
-      "San Jose, CA"
-    ],
-    "terms": [
-      "Not specified"
-    ],
-    "category": "Software Engineering",
-    "date_posted": 1794528000,
-    "date_updated": 1794528000,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "applyguy-2027"
-    ]
-  },
-  {
-    "company_name": "tarte cosmetics",
-    "title": "Spring 2027 Product Development Internship",
-    "url": "https://apply.workable.com/j/EE4FD02D52",
-    "locations": [
-      "New York City, NY"
-    ],
-    "terms": [
-      "Spring 2027"
-    ],
-    "category": "Product",
     "date_posted": 1794528000,
     "date_updated": 1794528000,
     "active": true,
@@ -215697,7 +215963,7 @@
     "category": "Software",
     "date_posted": 1790899200,
     "date_updated": 1790980947,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -235310,7 +235576,7 @@
     "category": "Hardware",
     "date_posted": 1789948800,
     "date_updated": 1790039684,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -297461,6 +297727,25 @@
     ]
   },
   {
+    "company_name": "First National Bank",
+    "title": "Capital Markets Intern",
+    "url": "https://fnbcorp.wd501.myworkdayjobs.com/FNBCORP/job/Pittsburgh-PA/Summer-2027-Capital-Markets-Intern_2026-02010",
+    "locations": [
+      "Pittsburgh, PA"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Quant",
+    "date_posted": 1788220800,
+    "date_updated": 1788239119,
+    "active": false,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
     "company_name": "Dairyland Power Cooperative",
     "title": "Energy Data Science Intern",
     "url": "https://dairynet.wd1.myworkdayjobs.com/DPCcareers/job/La-Crosse-Wisconsin/Intern--Energy-Data-Science_JR101053",
@@ -338777,7 +339062,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1783386603,
     "date_updated": 1785603258,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -356325,7 +356610,7 @@
     "category": "Software",
     "date_posted": 1783548630,
     "date_updated": 1783549659,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -416493,6 +416778,25 @@
     ]
   },
   {
+    "company_name": "Revvity",
+    "title": "Full-Stack AI Developer Intern",
+    "url": "https://revvity.wd103.myworkdayjobs.com/External/job/CAD-Remote--ON/Full-Stack-AI-Developer-Intern_JR-044247",
+    "locations": [
+      "Remote in Canada"
+    ],
+    "terms": [
+      "Summer 2026"
+    ],
+    "category": "Software",
+    "date_posted": 1776474481,
+    "date_updated": 1776474541,
+    "active": false,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
     "company_name": "Aramark",
     "title": "ASU Sustainability Data Analysis Student Manager ASU Intern",
     "url": "https://aramarkcareers.com/UnitedStates/job/Tempe-ASU-Sustainability-Data-Analysis-Student-Mgr_-ASU-AZ-85281/1383573200/?ats=successfactors",
@@ -417271,215 +417575,6 @@
     "category": "AI/ML/Data",
     "date_posted": 1776463424,
     "date_updated": 1776463561,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "First National Bank",
-    "title": "Capital Markets Intern",
-    "url": "https://fnbcorp.wd501.myworkdayjobs.com/FNBCORP/job/Pittsburgh-PA/Summer-2026-Capital-Markets-Intern_2025-02073",
-    "locations": [
-      "Pittsburgh, PA"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Quant",
-    "date_posted": 1776434881,
-    "date_updated": 1776436068,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Baker Hughes",
-    "title": "Emerging Talent-Testing Apprentice Intern",
-    "url": "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/GB-NEWCASTLE-UPON-TYNE-WHITE-STREET-NEWCASTLE-INNOVATION-CENTRE/Emerging-Talent--Testing-Apprentice-2026--Newcastle-_R163460",
-    "locations": [
-      "Newcastle upon Tyne, UK"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Hardware",
-    "date_posted": 1776434866,
-    "date_updated": 1776436016,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "iRhythm Technologies",
-    "title": "Electrical Test Engineering Co-op",
-    "url": "https://irhythmtech.wd5.myworkdayjobs.com/irhythm/job/San-Francisco-CA/Electrical-Test-Engineering-Co-op_JR1305",
-    "locations": [
-      "SF"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Hardware",
-    "date_posted": 1776434828,
-    "date_updated": 1776435841,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Intel",
-    "title": "Agentic AI Software Research Intern",
-    "url": "https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-California-Santa-Clara/Agentic-AI-Software-Research-Intern_JR0282977",
-    "locations": [
-      "Santa Clara, CA"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Software",
-    "date_posted": 1776434908,
-    "date_updated": 1776435662,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Pennsylvania State University",
-    "title": "Lab Assistant Intern",
-    "url": "https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Lab-Assistant_REQ_0000077553-1",
-    "locations": [
-      "State College, PA"
-    ],
-    "terms": [
-      "N/A"
-    ],
-    "category": "Software",
-    "date_posted": 1776434865,
-    "date_updated": 1776435304,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Royal Bank of Canada",
-    "title": "Salesforce Developer Co-op",
-    "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/MISSISSAUGA-Ontario-Canada/Salesforce-Developer--Summer-2026-Co-op--4-Months-_R-0000159550",
-    "locations": [
-      "Mississauga, ON, Canada"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Software",
-    "date_posted": 1776434885,
-    "date_updated": 1776435227,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Berkshire Hathaway Energy",
-    "title": "Corporate Applications Intern",
-    "url": "https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10004817",
-    "locations": [
-      "Des Moines, IA"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Software",
-    "date_posted": 1776434754,
-    "date_updated": 1776435114,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Microchip Technology",
-    "title": "Product Development Engineering Intern",
-    "url": "https://wd5.myworkdaysite.com/recruiting/microchiphr/External/job/MA---Lowell/Intern--Product-Development-Engineering-_R1546-26",
-    "locations": [
-      "Lowell, MA"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Hardware",
-    "date_posted": 1776434839,
-    "date_updated": 1776435112,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Menasha Corporation",
-    "title": "Packaging Structural Design Intern",
-    "url": "https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Brampton-Ontario/Packaging-Structural-Design-Intern---12-Month-Contract_R13613-1",
-    "locations": [
-      "Brampton, ON, Canada"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Product",
-    "date_posted": 1776434829,
-    "date_updated": 1776434941,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Revvity",
-    "title": "Full-Stack AI Developer Intern",
-    "url": "https://revvity.wd103.myworkdayjobs.com/External/job/CAD-Remote--ON/Full-Stack-AI-Developer-Intern_JR-043504",
-    "locations": [
-      "Remote in Canada"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Software",
-    "date_posted": 1776417605,
-    "date_updated": 1776417662,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "TikTok",
-    "title": "Product Manager Project Intern - Brand Effectiveness - Monetization Product",
-    "url": "https://lifeattiktok.com/search/7628994830705871157",
-    "locations": [
-      "San Jose, CA"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Product",
-    "date_posted": 1776417013,
-    "date_updated": 1776417121,
     "active": false,
     "is_visible": true,
     "_sources": [
