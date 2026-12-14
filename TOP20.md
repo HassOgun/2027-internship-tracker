@@ -4,7 +4,7 @@ Ranked by MIS role relevance, posting freshness, and location (Greater Houston, 
 
 > Verify application status, graduation-date eligibility, internship term, and remote-work restrictions on the employer site. Unknown posting dates receive no freshness bonus.
 
-**20 matches selected** from 685 relevant active records (before recommendation deduplication).
+**20 matches selected** from 682 relevant active records (before recommendation deduplication).
 
 | # | Company | Role | Category | Location | Location status | Posted | Apply |
 |---|---|---|---|---|---|---|---|
@@ -29,4 +29,4 @@ Ranked by MIS role relevance, posting freshness, and location (Greater Houston, 
 | 19 | Bask Health | Product Management Intern | Product | Remote in USA | US remote | 2026-11-11 | [Apply](https://apply.workable.com/bask-health-1/j/AAE5145A49/apply) |
 | 20 | Method | Product Management Intern | Product | Remote in USA, Santa Clara, CA, Charlotte, NC, NYC, Remote in Canada | US remote | 2026-11-20 | [Apply](https://job-boards.greenhouse.io/method/jobs/8207585003) |
 
-*Generated 2026-12-14 00:20 UTC.*
+*Generated 2026-12-14 04:10 UTC.*
