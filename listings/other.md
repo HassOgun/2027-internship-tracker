@@ -1,10 +1,13 @@
-# Other (3862)
+# Other (3864)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
 | [Medical Associates](https://go.vansh.nyc/1Zu) | IT AI Development Intern | Dubuque, IA | Summer | 2026-12-14 | 0 | vanshb03-2026, vanshb03-2027 |
+| [Rockwell Automation](https://go.vansh.nyc/1Zx) | Robotics Research Co-op, Physical AI | Waterloo, Canada | Summer | 2026-12-14 | 0 | vanshb03-2026, vanshb03-2027 |
+| [Invenergy](https://go.vansh.nyc/1Zy) | Data Engineer Intern, Operations Engineering | Chicago, IL | Summer | 2026-12-14 | 0 | vanshb03-2026, vanshb03-2027 |
+| [Bloomberg Industry Group](https://go.vansh.nyc/1Zw) | Engineering Intern, News Automation | Arlington, VA | Summer | 2026-12-14 | 0 | vanshb03-2026, vanshb03-2027 |
 | [General Motors](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/GM-Automation---Sunnyvale---GM-Automation---Sunnyvale/XMLNAME-2027-Summer-Intern---Software-Engineer--AV-AI-Platform_JR-202621696) | 2027 Summer Intern – Software Engineer, AV/AI Platform | GM Automation - Sunnyvale - GM Automation - Sunnyvale; Milford Proving Ground - Bldg 104A; Warren, Michigan, United States of America |  | 2026-12-13 | 1 | dreamwork-2027 |
 | [Siemens Digital Industries Software](https://go.vansh.nyc/1Zh) | Strategic Student Program Software Development Intern, Eda Hav | Burlington, MA | Summer | 2026-12-13 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Siemens Digital Industries Software](https://go.vansh.nyc/1Zi) | Strategic Student Program Software Development Intern, Lcs | Troy, MI | Summer | 2026-12-13 | 1 | vanshb03-2026, vanshb03-2027 |
@@ -1068,7 +1071,6 @@
 | [Trimble](https://trimble.wd1.myworkdayjobs.com/trimblecareers/job/US---OR-Lake-Oswego/Software-Engineering-Intern_R58214) | Software Engineering Intern | Lake Oswego, OR | Summer | 2026-11-30 | 14 | vanshb03-2026, vanshb03-2027, applyguy-2027 |
 | [Schneider Electric](https://go.vansh.nyc/1OI) | Digital Security Intern | Boston, MA | Summer | 2026-11-30 | 14 | vanshb03-2026, vanshb03-2027 |
 | [Zebra Technologies](https://go.vansh.nyc/1Ni) | Product Management Intern, Gen AI | Holtsville, NY | Summer | 2026-11-30 | 14 | vanshb03-2026, vanshb03-2027 |
-| [Idaho National Laboratory](https://go.vansh.nyc/1Nf) | Digital Twin Development Intern | Idaho Falls, ID | Summer | 2026-11-30 | 14 | vanshb03-2026, vanshb03-2027 |
 | [Bank of Montreal](https://go.vansh.nyc/1N1) | Global Markets Technical Analyst Intern | New York, NY | Summer | 2026-11-30 | 14 | vanshb03-2026, vanshb03-2027 |
 | [Bank of Montreal](https://go.vansh.nyc/1N4) | Data Science Analyst Co-op, Audit AI & Analytics | Toronto, Canada | Summer | 2026-11-30 | 14 | vanshb03-2026, vanshb03-2027 |
 | [Member Solutions](https://go.vansh.nyc/1MV) | Software Engineer Intern | Remote, United States | Summer | 2026-11-30 | 14 | vanshb03-2026, vanshb03-2027 |
