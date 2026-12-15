@@ -20,6 +20,7 @@
 | [Toll Brothers](https://go.vansh.nyc/20g) | Applied AI Engineering Intern | Fort Washington, PA | Summer | 2026-12-14 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Toll Brothers](https://go.vansh.nyc/20h) | Software Engineering Intern | Fort Washington, PA | Summer | 2026-12-14 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Salesforce](https://go.vansh.nyc/209) | AI Builder Intern | New York, NY | Summer | 2026-12-14 | 1 | vanshb03-2026, vanshb03-2027 |
+| [Ericsson](https://go.vansh.nyc/21e) | Verification Intern | Austin, TX | Summer | 2026-12-14 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Panasonic North America](https://go.vansh.nyc/20D) | Data Analytics Internal Audit Intern | Newark, NJ | Summer | 2026-12-14 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Lockheed Martin](https://go.vansh.nyc/208) | Classified Cyber Security Intern | Grand Prairie, TX | Summer | 2026-12-14 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Capital One](https://go.vansh.nyc/201) | Backend Software Engineer Intern, Customer Acquisitions App Experience | Toronto, Canada | Summer | 2026-12-14 | 1 | vanshb03-2026, vanshb03-2027 |
@@ -104,7 +105,6 @@
 | [Indianapolis Colts](https://jobs.dayforcehcm.com/indianapoliscolts/candidateportal/jobs/2244) | Photographic Services Intern (2027-2028 Season) | Indiana Farm Bureau Football Center, 7001 W 56th St, Indianapolis, Indiana, United States of America |  | 2026-12-12 | 3 | dreamwork-2027 |
 | [Formlabs](https://boards.greenhouse.io/formlabs/jobs/8474744) | Industrial Design Intern (Summer 2027) | Somerville, MA |  | 2026-12-12 | 3 | dreamwork-2027 |
 | [Port Authority of NY & NJ](https://jobs.jobvite.com/panynj/job/oNWdBfwh) | Summer Intern, Data Analysis & Performance Reporting | Jersey City, New Jersey |  | 2026-12-12 | 3 | dreamwork-2027 |
-| [Johns Hopkins Applied Physics Laboratory](https://go.vansh.nyc/21d) | Software Development Intern, Multi-Mission Planning Development | United States | Summer | 2026-12-12 | 3 | vanshb03-2026, vanshb03-2027 |
 | [Johns Hopkins Applied Physics Laboratory](https://studentcareers-jhuapl.icims.com/jobs/59843/job?in_iframe=1) | 2027 Internship - Software Development - Multi-Mission Planning Development | JHU/APL Main Facility |  | 2026-12-12 | 3 | dreamwork-2027 |
 | [The Frick Collection](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4729131) | Graphic Design Internship (Undergraduate level) | New York, NY |  | 2026-12-12 | 3 | dreamwork-2027 |
 | [CohnReznick](https://cohnreznick.tal.net/vx/candidate/so/pm/1/pl/2/opp/10384-marketing-graphic-design-summer-2027-internship-holmdel-parsippany-or-new-york-city) | Marketing Graphic Design Summer 2027 Internship – Holmdel, Parsippany, or New York City | Holmdel, New York, Parsippany |  | 2026-12-12 | 3 | dreamwork-2027 |

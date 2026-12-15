@@ -1,5 +1,25 @@
 [
   {
+    "company_name": "Ericsson",
+    "title": "Verification Intern",
+    "url": "https://go.vansh.nyc/21e",
+    "locations": [
+      "Austin, TX"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1797285122,
+    "date_updated": 1797332883,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
     "company_name": "Canyon AeroConnect",
     "title": "Electronics Service Technician Intern - Electronics",
     "url": "https://canyonaeroconnect.bamboohr.com/careers/175/",
@@ -35,26 +55,6 @@
     "is_visible": true,
     "_sources": [
       "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Johns Hopkins Applied Physics Laboratory",
-    "title": "Software Development Intern, Multi-Mission Planning Development",
-    "url": "https://go.vansh.nyc/21d",
-    "locations": [
-      "United States"
-    ],
-    "terms": [
-      "Summer"
-    ],
-    "category": "Other",
-    "date_posted": 1797067901,
-    "date_updated": 1797325725,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
     ]
   },
   {
@@ -1909,7 +1909,7 @@
     "category": "Quant",
     "date_posted": 1797206400,
     "date_updated": 1797292292,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -24114,7 +24114,7 @@
     "category": "Software",
     "date_posted": 1796688000,
     "date_updated": 1796773371,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -31778,6 +31778,25 @@
     ],
     "terms": [
       "Summer 2027"
+    ],
+    "category": "Software Engineering",
+    "date_posted": 1796601600,
+    "date_updated": 1796601600,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "applyguy-2027"
+    ]
+  },
+  {
+    "company_name": "Microsoft",
+    "title": "Software Engineer: Intern Opportunities for University Students, CoreAI, Redmond, WA",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557114913",
+    "locations": [
+      "United States, Washington, Redmond"
+    ],
+    "terms": [
+      "Not specified"
     ],
     "category": "Software Engineering",
     "date_posted": 1796601600,
@@ -72157,7 +72176,7 @@
     "category": "Hardware",
     "date_posted": 1795467575,
     "date_updated": 1795477861,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -87517,7 +87536,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1795016564,
     "date_updated": 1795016709,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -88280,6 +88299,25 @@
     ],
     "terms": [
       "Winter 2027"
+    ],
+    "category": "Software Engineering",
+    "date_posted": 1794960000,
+    "date_updated": 1794960000,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "applyguy-2027"
+    ]
+  },
+  {
+    "company_name": "Microsoft",
+    "title": "Research Intern - AI Software Systems",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557075527",
+    "locations": [
+      "United States, Washington, Redmond"
+    ],
+    "terms": [
+      "Not specified"
     ],
     "category": "Software Engineering",
     "date_posted": 1794960000,
@@ -91251,6 +91289,25 @@
     ],
     "terms": [
       "Summer 2027"
+    ],
+    "category": "Software Engineering",
+    "date_posted": 1794873600,
+    "date_updated": 1794873600,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "applyguy-2027"
+    ]
+  },
+  {
+    "company_name": "Microsoft",
+    "title": "Research Intern - Firmware Security",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557075140",
+    "locations": [
+      "United States, Washington, Redmond"
+    ],
+    "terms": [
+      "Not specified"
     ],
     "category": "Software Engineering",
     "date_posted": 1794873600,
@@ -106970,7 +107027,7 @@
   {
     "company_name": "Unisys",
     "title": "Software Engineer Intern",
-    "url": "https://unisys.wd5.myworkdayjobs.com/en-US/External/job/Eagan-MN-United-States-of-America/Software-Engineer-Intern_REQ575421",
+    "url": "https://unisys.wd5.myworkdayjobs.com/external/job/Eagan-MN-United-States-of-America/Software-Engineer-Intern_REQ575422",
     "locations": [
       "Eagan, MN"
     ],
@@ -106985,7 +107042,8 @@
     "_sources": [
       "simplify-2026",
       "vanshb03-2026",
-      "vanshb03-2027"
+      "vanshb03-2027",
+      "applyguy-2027"
     ]
   },
   {
@@ -239942,7 +240000,7 @@
     "category": "Software",
     "date_posted": 1790029561,
     "date_updated": 1790040061,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -248663,7 +248721,7 @@
     "category": "Software",
     "date_posted": 1789603200,
     "date_updated": 1789625809,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -261280,7 +261338,7 @@
     "category": "Hardware",
     "date_posted": 1789084800,
     "date_updated": 1789172527,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -292154,7 +292212,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1788401121,
     "date_updated": 1788410704,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -293244,7 +293302,7 @@
     "category": "Software",
     "date_posted": 1788220800,
     "date_updated": 1788405846,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
