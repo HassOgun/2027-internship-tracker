@@ -1,5 +1,25 @@
 [
   {
+    "company_name": "Innovative Defense Technologies",
+    "title": "IT Security Engineer Intern",
+    "url": "https://go.vansh.nyc/21i",
+    "locations": [
+      "San Diego, CA"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1797216005,
+    "date_updated": 1797345496,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
     "company_name": "Ericsson",
     "title": "Verification Intern",
     "url": "https://go.vansh.nyc/21e",
@@ -16481,7 +16501,7 @@
     "category": "Software",
     "date_posted": 1796860800,
     "date_updated": 1796918254,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026",
@@ -48278,7 +48298,7 @@
     "category": "Software",
     "date_posted": 1796146983,
     "date_updated": 1796168526,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -58061,7 +58081,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1795478400,
     "date_updated": 1795831236,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -95188,25 +95208,6 @@
     ]
   },
   {
-    "company_name": "Fanatics Collectibles",
-    "title": "Summer 2027 Internship - Product Management Intern",
-    "url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507819009",
-    "locations": [
-      "Seattle, WA"
-    ],
-    "terms": [
-      "Summer 2027"
-    ],
-    "category": "Product",
-    "date_posted": 1794700800,
-    "date_updated": 1794700800,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "applyguy-2027"
-    ]
-  },
-  {
     "company_name": "Eight Sleep",
     "title": "Firmware Intern",
     "url": "https://jobs.ashbyhq.com/eightsleep/8da94996-2820-4964-b2b8-0ed151dd4f1b/application?embed=true",
@@ -115669,7 +115670,7 @@
     "category": "Software",
     "date_posted": 1794182400,
     "date_updated": 1794266463,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -148965,7 +148966,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1790864284,
     "date_updated": 1793341727,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -191735,7 +191736,7 @@
     "category": "Software",
     "date_posted": 1792281600,
     "date_updated": 1792286838,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -219319,7 +219320,7 @@
     "category": "Product",
     "date_posted": 1788963391,
     "date_updated": 1791116108,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"

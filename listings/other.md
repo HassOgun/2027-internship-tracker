@@ -1,4 +1,4 @@
-# Other (3830)
+# Other (3831)
 
 [← back to index](../README.md)
 
@@ -43,6 +43,7 @@
 | [Medical Associates](https://go.vansh.nyc/1Zu) | IT AI Development Intern | Dubuque, IA | Summer | 2026-12-14 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Sixflags](https://careers-sixflags.icims.com/jobs/40551/security-internships/job) | Security Internships | Sandusky, OH, US |  | 2026-12-14 | 1 | dreamwork-2027 |
 | [General Motors](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/GM-Automation---Sunnyvale---GM-Automation---Sunnyvale/XMLNAME-2027-Summer-Intern---Software-Engineer--AV-AI-Platform_JR-202621696) | 2027 Summer Intern – Software Engineer, AV/AI Platform | GM Automation - Sunnyvale - GM Automation - Sunnyvale; Milford Proving Ground - Bldg 104A; Warren, Michigan, United States of America |  | 2026-12-14 | 1 | dreamwork-2027 |
+| [Innovative Defense Technologies](https://go.vansh.nyc/21i) | IT Security Engineer Intern | San Diego, CA | Summer | 2026-12-14 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Ralliant](https://go.vansh.nyc/200) | Firmware Engineering Co-op | Solon, OH | Fall | 2026-12-14 | 1 | vanshb03-2026, vanshb03-2027 |
 | [University of South Florida](https://go.vansh.nyc/216) | Cybersecurity Analyst Student Assistant Intern | Tampa, FL | Summer | 2026-12-14 | 1 | vanshb03-2026, vanshb03-2027 |
 | [KLA](https://go.vansh.nyc/20Q) | Software Engineer Intern, Tooling Analytics & Automation | Ann Arbor, MI, Phoenix, AZ | Summer | 2026-12-14 | 1 | vanshb03-2026, vanshb03-2027 |
