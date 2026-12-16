@@ -1,18 +1,78 @@
 [
   {
-    "company_name": "Catholic Charities Of The Archdiocese",
-    "title": "Development Analytics Intern, Fund Development",
-    "url": "https://go.vansh.nyc/22k",
+    "company_name": "Smartsheet Job Ads",
+    "title": "Revenue Operations Analytics Intern",
+    "url": "https://go.vansh.nyc/22w",
     "locations": [
-      "Houston, TX"
+      "Bellevue, WA"
     ],
     "terms": [
       "Summer"
     ],
     "category": "Other",
-    "date_posted": 1797317811,
-    "date_updated": 1797401368,
+    "date_posted": 1797286323,
+    "date_updated": 1797412142,
     "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Rivian",
+    "title": "Software Engineering Co-op, Product Lifecycle Management",
+    "url": "https://go.vansh.nyc/RE",
+    "locations": [
+      "Palo Alto, CA"
+    ],
+    "terms": [
+      "Spring"
+    ],
+    "category": "Other",
+    "date_posted": 1792339604,
+    "date_updated": 1797410028,
+    "active": false,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "PPL",
+    "title": "Information Technology Intern",
+    "url": "https://go.vansh.nyc/1Qj",
+    "locations": [
+      "Allentown, PA"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1793979060,
+    "date_updated": 1797410028,
+    "active": false,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "DocuSign",
+    "title": "Product Manager Intern, Innovation",
+    "url": "https://go.vansh.nyc/1YY",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1797033600,
+    "date_updated": 1797410028,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "vanshb03-2026",
@@ -31,8 +91,8 @@
     ],
     "category": "Other",
     "date_posted": 1797330434,
-    "date_updated": 1797401368,
-    "active": true,
+    "date_updated": 1797410028,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "vanshb03-2026",
@@ -51,6 +111,66 @@
     ],
     "category": "Other",
     "date_posted": 1797330434,
+    "date_updated": 1797410028,
+    "active": false,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Sephora",
+    "title": "AI Analyst Intern, Merchandising",
+    "url": "https://go.vansh.nyc/22u",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1797268725,
+    "date_updated": 1797408682,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Corcept Therapeutics",
+    "title": "Biostatistics Intern",
+    "url": "https://go.vansh.nyc/22v",
+    "locations": [
+      "Redwood City, CA"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1797355286,
+    "date_updated": 1797408682,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Catholic Charities Of The Archdiocese",
+    "title": "Development Analytics Intern, Fund Development",
+    "url": "https://go.vansh.nyc/22k",
+    "locations": [
+      "Houston, TX"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1797317811,
     "date_updated": 1797401368,
     "active": true,
     "is_visible": true,
@@ -1207,7 +1327,7 @@
   {
     "company_name": "NVIDIA",
     "title": "Industrial Automation and Simulation Intern, Omniverse Product Management - Summer 2027",
-    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Industrial-Automation-and-Simulation-Intern--Omniverse-Product-Management---Summer-2027_JR2030977",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Industrial-Automation-and-Simulation-Intern--Omniverse-Product-Management---Summer-2027_JR2030977",
     "locations": [
       "Santa Clara, CA"
     ],
@@ -10633,25 +10753,6 @@
     ]
   },
   {
-    "company_name": "Intel",
-    "title": "Software Engineer Undergraduate Intern",
-    "url": "https://intel.wd1.myworkdayjobs.com/external/job/US-Oregon-Hillsboro/Software-Engineer-Undergraduate-Intern_JR0290009",
-    "locations": [
-      "Hillsboro, OR"
-    ],
-    "terms": [
-      "Not specified"
-    ],
-    "category": "Software Engineering",
-    "date_posted": 1797206400,
-    "date_updated": 1797206400,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "applyguy-2027"
-    ]
-  },
-  {
     "company_name": "Keyfactor, Inc. Campus Recruiting",
     "title": "Software Development Intern, Analytics & AI",
     "url": "https://job-boards.greenhouse.io/keyfactorinccampusrecruiting/jobs/6290647004",
@@ -11408,26 +11509,6 @@
     "company_name": "DocuSign",
     "title": "Product Manager Intern, Abuse Protection",
     "url": "https://go.vansh.nyc/1YX",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "terms": [
-      "Summer"
-    ],
-    "category": "Other",
-    "date_posted": 1797033600,
-    "date_updated": 1797124213,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
-    "company_name": "DocuSign",
-    "title": "Product Manager Intern, Innovation",
-    "url": "https://go.vansh.nyc/1YY",
     "locations": [
       "San Francisco, CA"
     ],
@@ -13611,25 +13692,6 @@
     ],
     "terms": [
       "Not specified"
-    ],
-    "category": "Software Engineering",
-    "date_posted": 1797033600,
-    "date_updated": 1797033600,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "applyguy-2027"
-    ]
-  },
-  {
-    "company_name": "zebra",
-    "title": "2027 Summer Internship (US) - Software Engineer",
-    "url": "https://zebra.wd501.myworkdayjobs.com/zebra_careers/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----Software-Engineer_JR103651",
-    "locations": [
-      "Lincolnshire, IL"
-    ],
-    "terms": [
-      "Summer 2027"
     ],
     "category": "Software Engineering",
     "date_posted": 1797033600,
@@ -25781,7 +25843,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1796774400,
     "date_updated": 1796832032,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -45576,26 +45638,6 @@
     ]
   },
   {
-    "company_name": "PPL",
-    "title": "Information Technology Intern",
-    "url": "https://go.vansh.nyc/1Qj",
-    "locations": [
-      "Allentown, PA"
-    ],
-    "terms": [
-      "Summer"
-    ],
-    "category": "Other",
-    "date_posted": 1793979060,
-    "date_updated": 1796285137,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
     "company_name": "Lennox",
     "title": "AI & Analytics Intern",
     "url": "https://go.vansh.nyc/1Qf",
@@ -45886,7 +45928,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1796169600,
     "date_updated": 1796283050,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -94419,6 +94461,25 @@
     ],
     "terms": [
       "Not specified"
+    ],
+    "category": "Software Engineering",
+    "date_posted": 1794873600,
+    "date_updated": 1794873600,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "applyguy-2027"
+    ]
+  },
+  {
+    "company_name": "Statestreet",
+    "title": "Software Engineering Intern - Full-time Internship (Jan - June 2027)",
+    "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801241",
+    "locations": [
+      "Quincy, MA"
+    ],
+    "terms": [
+      "2027"
     ],
     "category": "Software Engineering",
     "date_posted": 1794873600,
@@ -168704,26 +168765,6 @@
     ],
     "terms": [
       "Summer"
-    ],
-    "category": "Other",
-    "date_posted": 1792339604,
-    "date_updated": 1793031368,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
-    "company_name": "Rivian",
-    "title": "Software Engineering Co-op, Product Lifecycle Management",
-    "url": "https://go.vansh.nyc/RE",
-    "locations": [
-      "Palo Alto, CA"
-    ],
-    "terms": [
-      "Spring"
     ],
     "category": "Other",
     "date_posted": 1792339604,

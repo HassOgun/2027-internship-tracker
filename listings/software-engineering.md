@@ -1,4 +1,4 @@
-# Software Engineering (1525)
+# Software Engineering (1524)
 
 [← back to index](../README.md)
 
@@ -105,7 +105,6 @@
 | [Baxter](https://baxter.wd1.myworkdayjobs.com/baxter/job/Raleigh-North-Carolina/Intern---Software-Systems-Engineer_JR-214592-1) | Intern - Software Systems Engineer | Raleigh, NC | Not specified | 2026-12-14 | 2 | applyguy-2027 |
 | [Baxter](https://baxter.wd1.myworkdayjobs.com/baxter/job/Raleigh-North-Carolina/Intern--R-D-Software_JR-214588-1) | Intern, R&D Software | Raleigh, NC | Not specified | 2026-12-14 | 2 | applyguy-2027 |
 | [Freddiemac](https://freddiemac.wd5.myworkdayjobs.com/external/job/McLean-VA/Software-Engineering-and-Data-Intern---Summer-2027_JR17892) | Software Engineering and Data Intern - Summer 2027 | McLean, VA | Summer 2027 | 2026-12-14 | 2 | applyguy-2027 |
-| [Intel](https://intel.wd1.myworkdayjobs.com/external/job/US-Oregon-Hillsboro/Software-Engineer-Undergraduate-Intern_JR0290009) | Software Engineer Undergraduate Intern | Hillsboro, OR | Not specified | 2026-12-14 | 2 | applyguy-2027 |
 | [Keyfactor, Inc. Campus Recruiting](https://job-boards.greenhouse.io/keyfactorinccampusrecruiting/jobs/6290647004) | Software Development Intern, Analytics & AI | Remote, U.S. | Not specified | 2026-12-14 | 2 | applyguy-2027 |
 | [Kla](https://kla.wd1.myworkdayjobs.com/search/job/Ann-Arbor-MI/Software-Engineering-Intern---Tooling-Analytics---Automation_2643517-1) | Software Engineering Intern – Tooling Analytics & Automation | Ann Arbor, MI | Not specified | 2026-12-14 | 2 | applyguy-2027 |
 | [My 7 Elevenhr](https://my7elevenhr.wd12.myworkdayjobs.com/careers/job/SSC-Irving-TX/Software-Engineer-Intern_R26_6510) | Software Engineer Intern | SSC Irving, TX | Not specified | 2026-12-14 | 2 | applyguy-2027 |
@@ -129,7 +128,6 @@
 | [Shure Incorporated](https://careersus-shure.icims.com/jobs/5018/embedded-software-intern/job) | Embedded Software Intern | Niles, IL | Not specified | 2026-12-12 | 4 | applyguy-2027 |
 | [Terranova](https://jobs.ashbyhq.com/terranova/8d28627e-0828-4acc-833d-cf53c4cce31f) | Embedded Systems Intern – Summer 2027 | Berkeley, CA | Summer 2027 | 2026-12-12 | 4 | applyguy-2027 |
 | [Waters Corporation](https://uscareers-waters.icims.com/jobs/30388/it-intern---software-development-platform-engineer/job) | IT Intern - Software Development Platform Engineer | Milford, MA | Not specified | 2026-12-12 | 4 | applyguy-2027 |
-| [zebra](https://zebra.wd501.myworkdayjobs.com/zebra_careers/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----Software-Engineer_JR103651) | 2027 Summer Internship (US) - Software Engineer | Lincolnshire, IL | Summer 2027 | 2026-12-12 | 4 | applyguy-2027 |
 | [APEX Analytix](https://ats.rippling.com/apexanalytix-careers/jobs/e3635442-1882-49d9-b0d3-b8343a7c062a) | Application Developer Intern | Greensboro, NC | Summer 2027 | 2026-12-11 | 5 | simplify-2026 |
 | [Smartsheet](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8477285) | Software Engineer Intern - AI Experience Team | Bellevue, WA | Summer 2027 | 2026-12-11 | 5 | simplify-2026 |
 | [Amazon](https://amazon.jobs/en/jobs/10626784/software-development-engineer-apprentice-42-month-fixed-term-contract) | Software Development Engineer Apprentice | Cambridge, UK | Fall 2027 | 2026-12-11 | 5 | simplify-2026 |
@@ -629,6 +627,7 @@
 | [Microsoft](https://apply.careers.microsoft.com/careers/job/1970393557075140) | Research Intern - Firmware Security | United States, Washington, Redmond | Not specified | 2026-11-17 | 29 | applyguy-2027 |
 | [Motorolasolutions](https://motorolasolutions.wd5.myworkdayjobs.com/careers/job/Chicago-IL/Software-System-Technologist-Intern--Summer-2027-Internship-_R70839) | Software System Technologist Intern (Summer 2027 Internship) | Chicago, IL | Summer 2027 | 2026-11-17 | 29 | applyguy-2027 |
 | [Pae](https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-TX-Houston/DoD-SkillBridge-Internship---Cybersecurity-Software-and-Systems-Engineer_R0175558-1) | DoD SkillBridge Internship - Cybersecurity Software and Systems Engineer | Houston, TX | Not specified | 2026-11-17 | 29 | applyguy-2027 |
+| [Statestreet](https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801241) | Software Engineering Intern - Full-time Internship (Jan - June 2027) | Quincy, MA | 2027 | 2026-11-17 | 29 | applyguy-2027 |
 | [Statestreet](https://statestreet.wd1.myworkdayjobs.com/Global/job/Princeton-New-Jersey/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801235) | Software Engineering Intern - Full-time Internship (Jan - June 2027) | Princeton, NJ | 2027 | 2026-11-17 | 29 | applyguy-2027 |
 | [GM Financial](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261292) | Software Engineer Intern | Irving, TX | Summer 2026 | 2026-11-16 | 30 | simplify-2026 |
 | [Forterra](https://ats.rippling.com/forterra/jobs/988bc637-2b57-4e15-b594-b2bb4b545395) | Software Engineer Intern | Winter Park, FL, Durham, NC, East Palo Alto, CA, Clarksburg, MD, Arlington County, Arlington, VA | N/A | 2026-11-16 | 30 | simplify-2026 |
