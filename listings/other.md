@@ -1,9 +1,10 @@
-# Other (3841)
+# Other (3846)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [Lucid Motors](https://go.vansh.nyc/22a) | IT Applications Engineering Intern | Newark, CA | Summer | 2026-12-16 | 0 | vanshb03-2026, vanshb03-2027 |
 | [CoBot](https://go.vansh.nyc/229) | AI Research Engineer Intern | Santa Clara, CA | Summer | 2026-12-16 | 0 | vanshb03-2026, vanshb03-2027 |
 | [CoBot](https://go.vansh.nyc/226) | SWE Intern, Agentic Robotics - Rising Senior Undergraduate | Santa Clara, CA | Summer | 2026-12-16 | 0 | vanshb03-2026, vanshb03-2027 |
 | [CoBot](https://go.vansh.nyc/227) | SWE Intern, Autonomy - Rising Senior | Santa Clara, CA | Summer | 2026-12-16 | 0 | vanshb03-2026, vanshb03-2027 |
@@ -30,6 +31,10 @@
 | [Leidos](https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Business-Systems-AI-Intern_R-00199000) | Business Systems AI Intern | 6314 Remote/Teleworker US |  | 2026-12-15 | 1 | dreamwork-2027 |
 | [Baxter](https://baxter.wd1.myworkdayjobs.com/baxter/job/Deerfield-Illinois/Intern---Commercial-Analytics_JR-214598-1) | Intern - Commercial Analytics | Deerfield, Illinois |  | 2026-12-15 | 1 | dreamwork-2027 |
 | [Baxter](https://baxter.wd1.myworkdayjobs.com/baxter/job/Batesville-Indiana/UI-UX-Industrial-Design-Co-op_JR-213561-2) | UI/UX Industrial Design Co-op | Batesville, Indiana |  | 2026-12-15 | 1 | dreamwork-2027 |
+| [Mouser](https://go.vansh.nyc/22c) | Software Development Engineer Intern | Mansfield, TX | Summer | 2026-12-15 | 1 | vanshb03-2026, vanshb03-2027 |
+| [Mouser](https://go.vansh.nyc/22d) | Systems Engineer Intern | Mansfield, TX | Summer | 2026-12-15 | 1 | vanshb03-2026, vanshb03-2027 |
+| [Mouser](https://go.vansh.nyc/22e) | Artificial Intelligence Development Intern | Mansfield, TX | Summer | 2026-12-15 | 1 | vanshb03-2026, vanshb03-2027 |
+| [NVIDIA](https://go.vansh.nyc/22b) | Industrial Automation and Simulation Intern, Omniverse Product Management | Canada, Santa Clara, CA, United States | Summer | 2026-12-15 | 1 | vanshb03-2026, vanshb03-2027 |
 | [M&T Bank](https://go.vansh.nyc/21V) | Mortgage Servicing Analytics Intern | Amherst, NY | Summer | 2026-12-15 | 1 | vanshb03-2026, vanshb03-2027 |
 | [CACI](https://go.vansh.nyc/21W) | Software Development Engineer Intern | Remote, United States | Summer | 2026-12-15 | 1 | vanshb03-2026, vanshb03-2027 |
 | [University of Arkansas](https://go.vansh.nyc/21X) | Cloud Data Integration and Infrastructure Analytics Intern | Fayetteville, AR | Summer | 2026-12-15 | 1 | vanshb03-2026, vanshb03-2027 |
@@ -62,7 +67,7 @@
 | [Warp Sciences](https://go.vansh.nyc/1ZP) | Member of Technical Staff Intern, Post-Training | South San Francisco, CA | Summer | 2026-12-14 | 2 | vanshb03-2026, vanshb03-2027 |
 | [Mistral AI](https://go.vansh.nyc/1ZT) | Applied Scientist Intern | San Francisco, CA, Palo Alto, CA, New York, NY | Summer | 2026-12-14 | 2 | vanshb03-2026, vanshb03-2027 |
 | [Panasonic Holdings](https://go.vansh.nyc/212) | Legal Technology & AI Intern | United States | Winter | 2026-12-14 | 2 | vanshb03-2026, vanshb03-2027 |
-| [sephora.com](https://go.vansh.nyc/21k) | eCommerce Engineering Intern | San Francisco, CA | Summer | 2026-12-14 | 2 | vanshb03-2026, vanshb03-2027 |
+| [Sephora](https://go.vansh.nyc/21k) | eCommerce Engineering Intern | San Francisco, CA | Summer | 2026-12-14 | 2 | vanshb03-2026, vanshb03-2027 |
 | [Rodriguez Services](https://rodriguezservicesllc.applytojob.com/apply/dHvXnc3QbA/R-2026111440-2027-FullStack-Software-Engineer-Internship) | R- 2026111440 2027 Full-Stack Software Engineer Internship | Remote |  | 2026-12-14 | 2 | dreamwork-2027 |
 | [BioMarin](https://go.vansh.nyc/1ZL) | AI Data Scientist Intern | Remote, United States | Summer | 2026-12-14 | 2 | vanshb03-2026, vanshb03-2027 |
 | [Scotiabank](https://go.vansh.nyc/1ZC) | Data Analytics Co-op, Wealth Management | Toronto, Canada | Summer | 2026-12-14 | 2 | vanshb03-2026, vanshb03-2027 |

@@ -1,5 +1,262 @@
 [
   {
+    "company_name": "Mouser",
+    "title": "Software Development Engineer Intern",
+    "url": "https://go.vansh.nyc/22c",
+    "locations": [
+      "Mansfield, TX"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1797292800,
+    "date_updated": 1797390594,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Mouser",
+    "title": "Systems Engineer Intern",
+    "url": "https://go.vansh.nyc/22d",
+    "locations": [
+      "Mansfield, TX"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1797292800,
+    "date_updated": 1797390594,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Mouser",
+    "title": "Artificial Intelligence Development Intern",
+    "url": "https://go.vansh.nyc/22e",
+    "locations": [
+      "Mansfield, TX"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1797292800,
+    "date_updated": 1797390594,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "NVIDIA",
+    "title": "Industrial Automation and Simulation Intern, Omniverse Product Management",
+    "url": "https://go.vansh.nyc/22b",
+    "locations": [
+      "Canada",
+      "Santa Clara, CA",
+      "United States"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1797292800,
+    "date_updated": 1797390381,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Ambiq",
+    "title": "Validation Intern",
+    "url": "https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469618009",
+    "locations": [
+      "Austin, TX"
+    ],
+    "terms": [
+      "N/A"
+    ],
+    "category": "Hardware",
+    "date_posted": 1797383625,
+    "date_updated": 1797389136,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Thomson Reuters",
+    "title": "Research Engineer Intern",
+    "url": "https://thomsonreuters.wd5.myworkdayjobs.com/en-US/External_Career_Site/job/United-Kingdom-London/Research-Engineering-Intern_JREQ206472",
+    "locations": [
+      "London, UK",
+      "Zug, Switzerland"
+    ],
+    "terms": [
+      "Spring 2027"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1797379200,
+    "date_updated": 1797388943,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "ASML",
+    "title": "Diagnostics and Data Intelligence Intern - Diagnostics and Data Intelligence",
+    "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Austin-TX-USA/Internship---Diagnostics-and-Data-Intelligence_J-00361195",
+    "locations": [
+      "Austin, TX"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1797292800,
+    "date_updated": 1797387687,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "NVIDIA",
+    "title": "Industrial Automation and Simulation Intern - Omniverse Product Management",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Industrial-Automation-and-Simulation-Intern--Omniverse-Product-Management---Summer-2027_JR2030977",
+    "locations": [
+      "Canada",
+      "Santa Clara, CA",
+      "United States"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Product",
+    "date_posted": 1797292800,
+    "date_updated": 1797387485,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Collaborative Robotics",
+    "title": "Software Engineer Intern - Rising Senior Undergraduate - Agentic Robotics",
+    "url": "https://jobs.ashbyhq.com/cobot/413b33ca-8093-484e-9fc7-a434ed1e2686/application?embed=true",
+    "locations": [
+      "Santa Clara, CA"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Software",
+    "date_posted": 1797379200,
+    "date_updated": 1797387336,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Collaborative Robotics",
+    "title": "Software Engineer Intern - Agentic Robotics",
+    "url": "https://jobs.ashbyhq.com/cobot/dccda7eb-ecb0-4b68-ad18-cc974c6904a5/application?embed=true",
+    "locations": [
+      "Santa Clara, CA"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Software",
+    "date_posted": 1797379200,
+    "date_updated": 1797387335,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Collaborative Robotics",
+    "title": "Software Engineer Intern - Autonomy",
+    "url": "https://jobs.ashbyhq.com/cobot/bd756ea5-7cd6-4c43-b9ea-2fc3bce3cca0/application?embed=true",
+    "locations": [
+      "Santa Clara, CA"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Hardware",
+    "date_posted": 1797379200,
+    "date_updated": 1797387332,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Collaborative Robotics",
+    "title": "AI Research Engineer Intern",
+    "url": "https://jobs.ashbyhq.com/cobot/4ebb8088-8efe-4944-b8fd-08747ef7db27/application?embed=true",
+    "locations": [
+      "Seattle, WA"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1797379200,
+    "date_updated": 1797387320,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Lucid Motors",
+    "title": "IT Applications Engineering Intern",
+    "url": "https://go.vansh.nyc/22a",
+    "locations": [
+      "Newark, CA"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1797383409,
+    "date_updated": 1797386829,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
     "company_name": "CoBot",
     "title": "SWE Intern, Agentic Robotics - Rising Senior Undergraduate",
     "url": "https://go.vansh.nyc/226",
@@ -417,6 +674,25 @@
     "is_visible": true,
     "_sources": [
       "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Amazon",
+    "title": "2027 MBA Business Developer Summer Intern, Corporate Business Development (CorpBD)",
+    "url": "https://www.amazon.jobs/en/jobs/10630537/2027-mba-business-developer-summer-intern-corporate-business-development-corpbd",
+    "locations": [
+      "US, WA, Seattle"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Software Engineering",
+    "date_posted": 1797379200,
+    "date_updated": 1797379200,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "applyguy-2027"
     ]
   },
   {
@@ -2259,7 +2535,7 @@
     ]
   },
   {
-    "company_name": "sephora.com",
+    "company_name": "Sephora",
     "title": "eCommerce Engineering Intern",
     "url": "https://go.vansh.nyc/21k",
     "locations": [
@@ -4420,6 +4696,25 @@
     ]
   },
   {
+    "company_name": "Instacart",
+    "title": "Machine Learning Engineer, PhD Intern",
+    "url": "https://instacart.careers/job/?gh_jid=8487902",
+    "locations": [
+      "Remote, U.S."
+    ],
+    "terms": [
+      "Not specified"
+    ],
+    "category": "Software Engineering",
+    "date_posted": 1797292800,
+    "date_updated": 1797292800,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "applyguy-2027"
+    ]
+  },
+  {
     "company_name": "Motorolasolutions",
     "title": "Public Safety Product Operations Intern - Summer 2027 Internship",
     "url": "https://motorolasolutions.wd5.myworkdayjobs.com/careers/job/Chicago-IL/Public-Safety-Product-Operations-Intern---Summer-2027-Internship_R70225",
@@ -4449,6 +4744,25 @@
       "Summer 2027"
     ],
     "category": "Software Engineering",
+    "date_posted": 1797292800,
+    "date_updated": 1797292800,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "applyguy-2027"
+    ]
+  },
+  {
+    "company_name": "Oscar Health",
+    "title": "Technical Product Manager Intern",
+    "url": "https://oscarhealth.com/careers/jobs?gh_jid=8484122",
+    "locations": [
+      "New York City, NY"
+    ],
+    "terms": [
+      "Not specified"
+    ],
+    "category": "Product",
     "date_posted": 1797292800,
     "date_updated": 1797292800,
     "active": true,
@@ -16742,6 +17056,25 @@
     ],
     "terms": [
       "Not specified"
+    ],
+    "category": "Software Engineering",
+    "date_posted": 1796947200,
+    "date_updated": 1796947200,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "applyguy-2027"
+    ]
+  },
+  {
+    "company_name": "Vizo Financial Corporate Credit Union",
+    "title": "PAID Software Development Intern - Summer 2027 - REMOTE - MUST RESIDE IN PA",
+    "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4722080",
+    "locations": [
+      "Remote, U.S."
+    ],
+    "terms": [
+      "Summer 2027"
     ],
     "category": "Software Engineering",
     "date_posted": 1796947200,
@@ -63421,7 +63754,7 @@
     "category": "Software",
     "date_posted": 1795564800,
     "date_updated": 1795827156,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -64221,7 +64554,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1794787200,
     "date_updated": 1795826466,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026",
@@ -81104,7 +81437,7 @@
     "category": "Software",
     "date_posted": 1795190706,
     "date_updated": 1795217315,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -136491,7 +136824,7 @@
     "category": "Software",
     "date_posted": 1793664000,
     "date_updated": 1793708822,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -138283,7 +138616,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1793654525,
     "date_updated": 1793663306,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -142615,7 +142948,7 @@
     "category": "Product",
     "date_posted": 1793625268,
     "date_updated": 1793632533,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -143418,7 +143751,7 @@
     "category": "Software",
     "date_posted": 1793545518,
     "date_updated": 1793545561,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -147901,7 +148234,7 @@
     ]
   },
   {
-    "company_name": "sephora.com",
+    "company_name": "Sephora",
     "title": "AI & Distribution Analytics Intern",
     "url": "https://go.vansh.nyc/11P",
     "locations": [
@@ -149696,7 +150029,7 @@
     "category": "Product",
     "date_posted": 1793318400,
     "date_updated": 1793398325,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -157585,7 +157918,7 @@
     "category": "Software",
     "date_posted": 1793198514,
     "date_updated": 1793225749,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -179573,7 +179906,7 @@
     "category": "Hardware",
     "date_posted": 1789049790,
     "date_updated": 1792759156,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -189352,7 +189685,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1792534119,
     "date_updated": 1792534327,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -232709,7 +233042,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1790385320,
     "date_updated": 1790385597,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -242073,7 +242406,7 @@
     "category": "Software",
     "date_posted": 1790029561,
     "date_updated": 1790040061,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -378699,7 +379032,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1780985291,
     "date_updated": 1780985509,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -415916,7 +416249,7 @@
   {
     "company_name": "Copart",
     "title": "Technology Product Analyst Intern",
-    "url": "https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Technology-Product-Analyst-Intern_JR113116",
+    "url": "https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Technology-Product-Analyst-Intern_JR113316",
     "locations": [
       "Dallas, TX"
     ],
