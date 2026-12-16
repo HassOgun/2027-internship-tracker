@@ -1,9 +1,11 @@
-# Product Management (313)
+# Product Management (315)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [Gevernova](https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Schenectady/Product-Management-Leadership-Program---Summer-Internship_R5061936-3) | Product Management Leadership Program - Summer Internship | Schenectady, NY | Summer | 2026-12-16 | 0 | applyguy-2027 |
+| [NVIDIA](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Industrial-Automation-and-Simulation-Intern--Omniverse-Product-Management---Summer-2027_JR2030977) | Industrial Automation and Simulation Intern, Omniverse Product Management - Summer 2027 | Santa Clara, CA | Summer 2027 | 2026-12-16 | 0 | applyguy-2027 |
 | [Oscar Health](https://oscarhealth.com/careers/jobs?gh_jid=8484122) | Technical Product Manager Intern | NYC | N/A | 2026-12-15 | 1 | simplify-2026 |
 | [Akamai Technologies](https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4888) | Product Management Intern | Remote in USA | Summer 2027 | 2026-12-15 | 1 | simplify-2026 |
 | [Carnival Corporation](https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/14404) | Ecommerce Product Intern | Fort Lauderdale, FL | Summer 2027 | 2026-12-15 | 1 | simplify-2026 |
@@ -11,7 +13,6 @@
 | [QTS](https://qtsdatacenters.wd5.myworkdayjobs.com/qts/job/US-GA-Duluth/Summer-2027-Internship--Associate-Product-Owner_R2026-2713) | Associate Product Owner Intern | Duluth, GA | Summer 2027 | 2026-12-15 | 1 | simplify-2026 |
 | [Samsung](https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6625-Excellence-Way-Plano-TX-USA/Product-Management-Intern_R122859) | Product Management Intern | Plano, TX | N/A | 2026-12-15 | 1 | simplify-2026 |
 | [GE Vernova](https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Schenectady/Product-Management-Leadership-Program---Summer-Internship_R5061936-3) | Product Management Leadership Program Intern | Schenectady, NY | Summer 2027 | 2026-12-15 | 1 | simplify-2026 |
-| [Gevernova](https://gevernova.wd5.myworkdayjobs.com/only_confidential_executive_recruiting/job/Schenectady/Product-Management-Leadership-Program---Summer-Internship_R5061936-2) | Product Management Leadership Program - Summer Internship | Schenectady, NY | Summer | 2026-12-15 | 1 | applyguy-2027 |
 | [Motorolasolutions](https://motorolasolutions.wd5.myworkdayjobs.com/careers/job/Chicago-IL/Public-Safety-Product-Operations-Intern---Summer-2027-Internship_R70225) | Public Safety Product Operations Intern - Summer 2027 Internship | Chicago, IL | Summer 2027 | 2026-12-15 | 1 | applyguy-2027 |
 | [Oscar Health](https://oscarhealth.com/careers/jobs?gh_jid=8484122) | Technical Product Manager Intern | New York City, NY | Not specified | 2026-12-15 | 1 | applyguy-2027 |
 | [Pultegroup](https://pultegroup.wd1.myworkdayjobs.com/pgi/job/Coppell-TX/Product-Strategy-Intern-Summer-2027--PGP-Title-_JR9900) | Product Strategy Intern Summer 2027 (PGP Title) | Coppell, TX | Summer 2027 | 2026-12-15 | 1 | applyguy-2027 |
@@ -62,6 +63,7 @@
 | [Smartsheet](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8457673) | Product Management Intern - AI Experiences Team | Bellevue, WA | Summer 2027 | 2026-12-07 | 9 | simplify-2026 |
 | [NVIDIA](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Nemotron---Summer-2027_JR2030440) | Product Management MBA Intern | Canada, Santa Clara, CA, United States | Summer 2027 | 2026-12-07 | 9 | simplify-2026 |
 | [Aireon](https://careers-aireon.icims.com/jobs/5358/product-management-internship-%e2%80%93-summer-2027%e2%80%af/job) | Product Management Internship &ndash; Summer 2027 | McLean, VA | Summer 2027 | 2026-12-07 | 9 | applyguy-2027 |
+| [FieldPulse](https://ats.rippling.com/fieldpulse/jobs/687b0e5c-fa21-41e4-bc28-a61d801329f3) | AI Product Manager Internship | Dallas, TX | Not specified | 2026-12-07 | 9 | applyguy-2027 |
 | [Iridium Communications Inc.](https://careers-iridium.icims.com/jobs/5358/product-management-internship-%e2%80%93-summer-2027%e2%80%af/job) | Product Management Internship &ndash; Summer 2027 | McLean, VA | Summer 2027 | 2026-12-07 | 9 | applyguy-2027 |
 | [Smartsheet Job Ads](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8457673) | Product Management Internship - AI Experiences Team | Bellevue, WA | Not specified | 2026-12-07 | 9 | applyguy-2027 |
 | [Iheartmedia](https://iheartmedia.wd5.myworkdayjobs.com/external_ihm/job/New-York-NY-55th-St/Digital-Product-Management-Intern_Req39758-3) | Digital Product Management Intern | New York City, NY | Not specified | 2026-12-05 | 11 | applyguy-2027 |
