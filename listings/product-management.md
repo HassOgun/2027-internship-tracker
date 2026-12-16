@@ -1,9 +1,10 @@
-# Product Management (314)
+# Product Management (311)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [Caterpillar](https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Peterborough-United-Kingdom/Product-Management---12-Month-Placement-Scheme_R0000388673) | Product Management Intern | Peterborough, UK | Summer 2027 | 2026-12-16 | 0 | simplify-2026 |
 | [Gevernova](https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Schenectady/Product-Management-Leadership-Program---Summer-Internship_R5061936-3) | Product Management Leadership Program - Summer Internship | Schenectady, NY | Summer | 2026-12-16 | 0 | applyguy-2027 |
 | [NVIDIA](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Industrial-Automation-and-Simulation-Intern--Omniverse-Product-Management---Summer-2027_JR2030977) | Industrial Automation and Simulation Intern, Omniverse Product Management - Summer 2027 | Santa Clara, CA | Summer 2027 | 2026-12-16 | 0 | applyguy-2027 |
 | [Oscar Health](https://oscarhealth.com/careers/jobs?gh_jid=8484122) | Technical Product Manager Intern | NYC | N/A | 2026-12-15 | 1 | simplify-2026 |
@@ -79,7 +80,6 @@
 | [Archgroup](https://archgroup.wd1.myworkdayjobs.com/careers/job/Greensboro-NC-United-States-of-America/Digital-Product-Management-Intern_R26_1134) | Digital Product Management Intern | Greensboro, NC | Not specified | 2026-12-03 | 13 | applyguy-2027 |
 | [Panduit](https://panduit.wd1.myworkdayjobs.com/interncoop/job/USA-IL-Tinley-Park-WHQ/Product-Management-Intern_R-30438) | Product Management Intern | Tinley Park WHQ, IL | Not specified | 2026-12-03 | 13 | applyguy-2027 |
 | [Staples](https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/78289) | Print & Marketing Services Intern | Framingham, MA | Summer 2027 | 2026-12-02 | 14 | simplify-2026 |
-| [Roche](https://roche.wd3.myworkdayjobs.com/roche-ext/job/Santa-Clara/XMLNAME-2027-Summer-Intern---Product-Definition----Roche-Diagnostic-Solution--RDS---Computational-Science-and-Informatics--CSI----Pathology-Lab-Solution_202611-130687) | Product Definition Intern - Multiple Teams | Santa Clara, CA | Summer 2027 | 2026-12-02 | 14 | simplify-2026 |
 | [Philips](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/San-Diego-California-United-States/Intern---MBA-Marketing---San-Diego--CA---Summer-2027_593270) | MBA Marketing Intern | San Diego, CA | Summer 2027 | 2026-12-02 | 14 | simplify-2026 |
 | [Arch Capital Group](https://archgroup.wd1.myworkdayjobs.com/careers/job/Greensboro-NC-United-States-of-America/Digital-Product-Management-Intern_R26_1134) | Digital Product Management Intern | Greensboro, NC | Summer 2027 | 2026-12-02 | 14 | simplify-2026 |
 | [Veradigm](https://veradigm.wd12.myworkdayjobs.com/vr/job/Raleigh-NC/Product-Management-Intern---Payerpath_JR11252) | Product Management Intern - Payerpath | Raleigh, NC | Not specified | 2026-12-02 | 14 | applyguy-2027 |
@@ -132,8 +132,6 @@
 | [Sec](https://sec.wd3.myworkdayjobs.com/samsung_careers/job/6555-Excellence-Way-Plano-TX-USA/Product-Management-Tools-and-Automation-Intern_R122022) | Product Management Tools and Automation Intern | 6555 Excellence Way, TX | Not specified | 2026-11-20 | 26 | applyguy-2027 |
 | [Hewlett Packard Enterprise](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Westford-Massachusetts-United-States-of-America/Product-Line-Manager-Intern---Photonics---Optical-Networking_1214207) | Product Line Manager Intern - Photonics & Optical Networking | Westford, MA | N/A | 2026-11-19 | 27 | simplify-2026 |
 | [Megger](https://megger.wd3.myworkdayjobs.com/meggercareers/job/Dallas-United-States/Product-Manager-Intern_JR100870) | Product Manager Intern | Dallas, TX | N/A | 2026-11-19 | 27 | simplify-2026, applyguy-2027 |
-| [Fanatics](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4510585009) | Product Intern | London, UK | Summer 2027 | 2026-11-18 | 28 | simplify-2026 |
-| [CVS Health](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/RI---Woonsocket/Store-Brands-Corporate-Internship---Summer-2027_R1106847) | Store Brands Corporate Internship | Woonsocket, RI | Summer 2027 | 2026-11-18 | 28 | simplify-2026 |
 | [HUB International](https://hubinternational.wd1.myworkdayjobs.com/hubinternational/job/Chicago-IL/AI-Product-Analyst-Intern_R0039542) | AI Product Analyst Intern | Chicago, IL | Summer 2026 | 2026-11-18 | 28 | simplify-2026 |
 | [Uber](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/304983) | Product Management Intern | SF | Summer 2027 | 2026-11-17 | 29 | simplify-2026 |
 | [APEX Analytix](https://ats.rippling.com/apexanalytix-careers/jobs/101ae05c-1f3c-4d80-9f71-216aa078c164) | Product Management Intern - DevOps | Greensboro, NC | Summer 2027 | 2026-11-17 | 29 | simplify-2026 |
@@ -144,7 +142,6 @@
 | [Bound](https://ats.rippling.com/bound/jobs/40a62113-cdcc-4fad-a3e6-008597702316) | Product Management Intern | Ames, IA | Summer 2027 | 2026-11-16 | 30 | simplify-2026 |
 | [Addepar](https://job-boards.greenhouse.io/addepar1/jobs/8910324002) | Technical Product Management Intern - ADX | NYC | Summer 2027 | 2026-11-16 | 30 | simplify-2026 |
 | [Samsung](https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/645-Clyde-Avenue-Mountain-View-CA-USA/Technical-Product-Management-Intern---D2C-Shopping-Experiences--Mobile---Consumer-Electronics-_R122020) | Technical Product Management Intern - D2C Shopping Experiences - Mobile & Consumer Electronics | Mountain View, CA | N/A | 2026-11-16 | 30 | simplify-2026 |
-| [Addepar](https://job-boards.greenhouse.io/addepar1/jobs/8910324002) | Technical Product Management Intern (ADX) - Summer 2027 | New York City, NY | Summer 2027 | 2026-11-16 | 30 | applyguy-2027 |
 | [Fanatics](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507819009) | Product Management Intern | Seattle, WA | Summer 2027 | 2026-11-15 | 31 | simplify-2026 |
 | [Fanatics](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507757009) | Product Intern - Physical Trading Cards | Coppell, TX | Summer 2027 | 2026-11-15 | 31 | simplify-2026 |
 | [Philips](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Bedford-Massachusetts-United-States/Intern---Upstream-Product-Management--MBA---PhD----Bedford--MA---Summer-2027_593145) | Upstream Product Management Intern | Bedford, MA | Summer 2027 | 2026-11-15 | 31 | simplify-2026 |
