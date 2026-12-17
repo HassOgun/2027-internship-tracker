@@ -1,22 +1,1481 @@
 [
   {
-    "company_name": "Mackenzie Investments",
-    "title": "AI Program Intern",
-    "url": "https://go.vansh.nyc/23o",
+    "company_name": "Steelhead Technologies",
+    "title": "Software Engineer Co-op",
+    "url": "https://ats.rippling.com/steelhead-technologies-inc/jobs/00cf1198-1670-4fb0-a5b9-aa2a744e4fe0",
     "locations": [
-      "Canada"
+      "Calumet, MI"
+    ],
+    "terms": [
+      "N/A"
+    ],
+    "category": "Software",
+    "date_posted": 1797506589,
+    "date_updated": 1797506741,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "TikTok",
+    "title": "Backend Software Engineer Intern, Social Friending",
+    "url": "https://go.vansh.nyc/6i",
+    "locations": [
+      "San Jose, CA"
     ],
     "terms": [
       "Summer"
     ],
     "category": "Other",
-    "date_posted": 1797379200,
-    "date_updated": 1797469567,
+    "date_posted": 1785853295,
+    "date_updated": 1797505822,
+    "active": false,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Paccar",
+    "title": "Product & Market Intelligence Intern",
+    "url": "https://jobs.paccar.com/job/Renton-Summer-Internship-Product-&-Market-Intelligence-WA-98055/1464397233/?ats=successfactors",
+    "locations": [
+      "Renton, WA"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1796772479,
+    "date_updated": 1797505050,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Q-Block Computing",
+    "title": "Embedded Systems Developer Intern",
+    "url": "https://q-block-computing.breezy.hr/p/6d13d3d6cc7e/apply",
+    "locations": [
+      "Ottawa, ON, Canada"
+    ],
+    "terms": [
+      "N/A"
+    ],
+    "category": "Hardware",
+    "date_posted": 1797504967,
+    "date_updated": 1797505029,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "GreenLancer",
+    "title": "Software Engineer Intern - Summer 2027 Internship",
+    "url": "https://ats.rippling.com/greenlancer/jobs/2881d279-dd39-48d8-a046-e970829c6bdc",
+    "locations": [
+      "Detroit, MI"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Software",
+    "date_posted": 1797502910,
+    "date_updated": 1797503078,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "WSP",
+    "title": "Intelligent Grid Solutions Intern",
+    "url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-27043",
+    "locations": [
+      "Houston, TX"
+    ],
+    "terms": [
+      "N/A"
+    ],
+    "category": "Software",
+    "date_posted": 1797302524,
+    "date_updated": 1797501241,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Exponential Security Labs",
+    "title": "Research Intern - AI Security",
+    "url": "https://jobs.ashbyhq.com/exponential/8e3653a1-c168-4926-ac21-9f2c6e2d7074/application?embed=true",
+    "locations": [
+      "London, UK",
+      "T\u00fcbingen, Germany",
+      "Z\u00fcrich, Switzerland"
+    ],
+    "terms": [
+      "N/A"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1791158400,
+    "date_updated": 1797499801,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "WSP",
+    "title": "Safety Intern",
+    "url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-27084",
+    "locations": [
+      "Denver, CO"
+    ],
+    "terms": [
+      "N/A"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1797302523,
+    "date_updated": 1797498722,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Clario",
+    "title": "Software Engineer Intern",
+    "url": "https://go.vansh.nyc/23x",
+    "locations": [
+      "Menlo Park, CA"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1797494820,
+    "date_updated": 1797494939,
     "active": true,
     "is_visible": true,
     "_sources": [
       "vanshb03-2026",
       "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "HP Inc.",
+    "title": "Personal Systems Engineering Intern",
+    "url": "https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Spring-Texas-United-States-of-America/Personal-Systems-Engineering-Internship_3171404",
+    "locations": [
+      "Spring, TX"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Software",
+    "date_posted": 1795392000,
+    "date_updated": 1797494204,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "NetApp",
+    "title": "Software Engineer Intern - Systems",
+    "url": "https://jobs.netapp.com/job/San-Jose-Intern-Software-Engineer-(Systems)-CA-95128/1450619500/?ats=successfactors",
+    "locations": [
+      "Morrisville, NC",
+      "San Jose, CA"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Software",
+    "date_posted": 1794610968,
+    "date_updated": 1797494204,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "NetApp",
+    "title": "Product Manager Intern",
+    "url": "https://jobs.netapp.com/job/San-Jose-Intern-Product-Manager-CA-95128/1450623700/?ats=successfactors",
+    "locations": [
+      "Morrisville, NC",
+      "San Jose, CA"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Product",
+    "date_posted": 1794610970,
+    "date_updated": 1797494204,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "NetApp",
+    "title": "Data Analyst Intern",
+    "url": "https://jobs.netapp.com/job/Morrisville-Intern-Data-Analyst-NC-27560/1450622400/?ats=successfactors",
+    "locations": [
+      "Morrisville, NC"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1794610968,
+    "date_updated": 1797494204,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "HP Inc.",
+    "title": "Personal Systems Engineer Intern",
+    "url": "https://hp.wd5.myworkdayjobs.com/externalcareersite/job/Spring-Texas-United-States-of-America/Personal-Systems-Engineering-Internship_3171404-1",
+    "locations": [
+      "Spring, TX"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Software",
+    "date_posted": 1795392000,
+    "date_updated": 1797494204,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Bank of Montreal",
+    "title": "Cloud Business & Strategy Analytics Analyst Co-op Intern",
+    "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Cloud-Business---Strategy-Analytics-Analyst--Summer-2027--Co-op-Internship----4-Months_R260031621",
+    "locations": [
+      "Toronto, ON, Canada"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1795996800,
+    "date_updated": 1797494204,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Bank of Montreal",
+    "title": "Data Scientist Intern Co-op",
+    "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Data-Scientist-Intern--Summer-2027--Co-op-Internship----4-months_R260032703",
+    "locations": [
+      "Toronto, ON, Canada"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1795996800,
+    "date_updated": 1797494204,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Bank of Montreal",
+    "title": "Junior Software Developer Co-op Intern",
+    "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Junior-Software-Developer--Summer-2027--Co-op-Internship----8-Months_R260031565",
+    "locations": [
+      "Toronto, ON, Canada"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Software",
+    "date_posted": 1795996800,
+    "date_updated": 1797494200,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Bank of Montreal",
+    "title": "Junior Mainframe Developer Co-op Intern",
+    "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Junior-Mainframe-Developer--Summer-2027--Co-op-Internship----4-Months_R260031620",
+    "locations": [
+      "Toronto, ON, Canada"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Software",
+    "date_posted": 1795996800,
+    "date_updated": 1797494200,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Western Digital",
+    "title": "Software Engineering Intern",
+    "url": "https://jobs.smartrecruiters.com/WesternDigital/744000160975819",
+    "locations": [
+      "Fremont, CA",
+      "Rochester, MN",
+      "San Jose, CA",
+      "Irvine, CA",
+      "Colorado Springs, CO",
+      "Longmont, CO"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Software",
+    "date_posted": 1794347580,
+    "date_updated": 1797494195,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Qualcomm",
+    "title": "Product Management Intern",
+    "url": "https://qualcomm.eightfold.ai/careers/job/446720741706",
+    "locations": [
+      "Seattle, WA",
+      "Louisville, KY",
+      "Austin, TX",
+      "Irvine, CA",
+      "Raleigh, NC",
+      "Santa Clara, CA",
+      "Bridgewater, NJ",
+      "Boxborough, MA",
+      "NYC",
+      "Chandler, AZ",
+      "Boulder, CO",
+      "San Diego, CA"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Product",
+    "date_posted": 1789770268,
+    "date_updated": 1797494194,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "SharkNinja",
+    "title": "Applied AI \u2013 Analytics & Data Science Intern",
+    "url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4713808006",
+    "locations": [
+      "Miami, FL",
+      "Needham, MA"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1789683397,
+    "date_updated": 1797494190,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Rivian",
+    "title": "Electrical Hardware Intern - Design & Test",
+    "url": "https://careers.rivian.com/jobs/34307?icims=1&lang=en-us",
+    "locations": [
+      "Palo Alto, CA",
+      "Irvine, CA",
+      "Carson, CA"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Hardware",
+    "date_posted": 1791584746,
+    "date_updated": 1797494190,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Rivian and Volkswagen Group Technologies",
+    "title": "Electromechanical Design Engineer Intern",
+    "url": "https://jobs.ashbyhq.com/rivianvw.tech/d7645387-e536-453b-9b15-61f071a8135b/application?embed=true",
+    "locations": [
+      "Vancouver, BC, Canada"
+    ],
+    "terms": [
+      "Summer 2027",
+      "Fall 2027"
+    ],
+    "category": "Hardware",
+    "date_posted": 1792718954,
+    "date_updated": 1797494190,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Rivian and Volkswagen Group Technologies",
+    "title": "Software Engineer Intern - Vehicle Controls",
+    "url": "https://jobs.ashbyhq.com/rivianvw.tech/a4e49f0a-7e3c-40b1-95a1-28fd907526d0/application?embed=true",
+    "locations": [
+      "Vancouver, BC, Canada"
+    ],
+    "terms": [
+      "Summer 2027",
+      "Fall 2027"
+    ],
+    "category": "Hardware",
+    "date_posted": 1792718955,
+    "date_updated": 1797494188,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Bank of Montreal",
+    "title": "Software Developer Co-op Intern",
+    "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----8-Months_R260031597",
+    "locations": [
+      "Toronto, ON, Canada"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Software",
+    "date_posted": 1795996800,
+    "date_updated": 1797494187,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Qualcomm",
+    "title": "Machine Learning and Artificial Intelligence Engineering Intern",
+    "url": "https://qualcomm.eightfold.ai/careers/job/446720740525",
+    "locations": [
+      "San Diego, CA"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1789770267,
+    "date_updated": 1797494185,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Rivian",
+    "title": "Software Engineer Intern - AI Platform, Autonomy",
+    "url": "https://careers.rivian.com/jobs/37339?icims=1&lang=en-us",
+    "locations": [
+      "Palo Alto, CA"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Software",
+    "date_posted": 1795196400,
+    "date_updated": 1797494180,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Qualcomm",
+    "title": "Government Technologies Engineering Intern - Qgov",
+    "url": "https://qualcomm.eightfold.ai/careers/job/446720740540",
+    "locations": [
+      "Boulder, CO",
+      "San Diego, CA"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Hardware",
+    "date_posted": 1789770263,
+    "date_updated": 1797494179,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Rivian and Volkswagen Group Technologies",
+    "title": "Software Engineer Intern - Embedded Platforms",
+    "url": "https://jobs.ashbyhq.com/rivianvw.tech/c6ae5fc4-ac16-450c-ac07-3efd6f0411a1/application?embed=true",
+    "locations": [
+      "Vancouver, BC, Canada"
+    ],
+    "terms": [
+      "N/A"
+    ],
+    "category": "Hardware",
+    "date_posted": 1792718954,
+    "date_updated": 1797494178,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "NetApp",
+    "title": "Software Engineer Intern - Cloud",
+    "url": "https://jobs.netapp.com/job/San-Jose-Intern-Software-Engineer-(Cloud)-CA-95128/1450618600/?ats=successfactors",
+    "locations": [
+      "Morrisville, NC",
+      "San Jose, CA"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Software",
+    "date_posted": 1794610965,
+    "date_updated": 1797494175,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Inmar Intelligence",
+    "title": "Software Engineering Intern",
+    "url": "https://inmar.wd1.myworkdayjobs.com/inmarcareers/job/Headquarters-Winston-Salem-NC/Software-Engineering-Internships--Summer-2027_JY2627638",
+    "locations": [
+      "Winston-Salem, NC"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Software",
+    "date_posted": 1789430400,
+    "date_updated": 1797494174,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Qualcomm",
+    "title": "Embedded Engineering Intern - Interim Engineering Intern - SW",
+    "url": "https://qualcomm.eightfold.ai/careers/job/446720737089",
+    "locations": [
+      "San Diego, CA"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Hardware",
+    "date_posted": 1789770319,
+    "date_updated": 1797494173,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Beta Technologies",
+    "title": "Software \u2013 Controls & Autonomy Intern",
+    "url": "https://job-boards.greenhouse.io/summer2027/jobs/4399941009",
+    "locations": [
+      "South Burlington, VT"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Hardware",
+    "date_posted": 1790810475,
+    "date_updated": 1797494169,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Qualcomm",
+    "title": "Automotive Engineer Intern",
+    "url": "https://qualcomm.eightfold.ai/careers/job/446720740553",
+    "locations": [
+      "San Diego, CA"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Hardware",
+    "date_posted": 1789770269,
+    "date_updated": 1797494159,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Qualcomm",
+    "title": "Software Engineer Intern",
+    "url": "https://qualcomm.eightfold.ai/careers/job/446720740529",
+    "locations": [
+      "San Diego, CA"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Software",
+    "date_posted": 1789770268,
+    "date_updated": 1797494156,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "HP Inc.",
+    "title": "Software and Engineering Intern - Imaging and Print",
+    "url": "https://hp.wd5.myworkdayjobs.com/externalcareersite/job/Corvallis-Oregon-United-States-of-America/Software-and-Engineering-Intern-Roles---Imaging-and-Print_3168142-1",
+    "locations": [
+      "Corvallis, OR"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Software",
+    "date_posted": 1787875200,
+    "date_updated": 1797494155,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "HP Inc.",
+    "title": "Enterprise Operations Software Intern",
+    "url": "https://hp.wd5.myworkdayjobs.com/externalcareersite/job/Spring-Texas-United-States-of-America/Enterprise-Operations-Software-Internship_3167271-2",
+    "locations": [
+      "Spring, TX"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Software",
+    "date_posted": 1786406400,
+    "date_updated": 1797494132,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "HP Inc.",
+    "title": "Software Intern",
+    "url": "https://hp.wd5.myworkdayjobs.com/externalcareersite/job/Spring-Texas-United-States-of-America/Software-Internship-Roles---HP-Solutions--HPS-_3167906-1",
+    "locations": [
+      "Austin, TX",
+      "Spring, TX",
+      "Fort Collins, CO"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Software",
+    "date_posted": 1787270400,
+    "date_updated": 1797494113,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Rivian and Volkswagen Group Technologies",
+    "title": "Data Engineering Intern - AI & Analytics",
+    "url": "https://jobs.ashbyhq.com/rivianvw.tech/324b1009-ee8c-4d29-a347-b92db6795083/application?embed=true",
+    "locations": [
+      "Toronto, ON, Canada"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1796256000,
+    "date_updated": 1797494041,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Rivian and Volkswagen Group Technologies",
+    "title": "Electromechanical Design Engineering Intern - Summer 2027",
+    "url": "https://jobs.ashbyhq.com/rivianvw.tech/e05c3bd0-caf9-45c0-98e4-c8944eaf5ac7/application?embed=true",
+    "locations": [
+      "Palo Alto, CA",
+      "Irvine, CA"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Hardware",
+    "date_posted": 1792718954,
+    "date_updated": 1797494041,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "NCR Atleos",
+    "title": "Technology Intern",
+    "url": "https://ncratleos.wd1.myworkdayjobs.com/ext_intern/job/ATLANTA-GA-USA/Technology-Intern_R1154684",
+    "locations": [
+      "Frisco, TX",
+      "Atlanta, GA"
+    ],
+    "terms": [
+      "N/A"
+    ],
+    "category": "Software",
+    "date_posted": 1789344000,
+    "date_updated": 1797494041,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Rivian and Volkswagen Group Technologies",
+    "title": "Software Engineering Intern - Applications, Infotainment & Mobile",
+    "url": "https://jobs.ashbyhq.com/rivianvw.tech/b142f138-e300-4e84-8aa5-50ed506d288b/application?embed=true",
+    "locations": [
+      "Toronto, ON, Canada",
+      "Vancouver, BC, Canada"
+    ],
+    "terms": [
+      "Summer 2027",
+      "Fall 2027"
+    ],
+    "category": "Software",
+    "date_posted": 1792718954,
+    "date_updated": 1797494041,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "NVIDIA",
+    "title": "Developer Relations Intern, Physical AI",
+    "url": "https://go.vansh.nyc/23v",
+    "locations": [
+      "Santa Clara, CA"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1797292800,
+    "date_updated": 1797491348,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Mouser",
+    "title": "Software Development Engineer Intern",
+    "url": "https://go.vansh.nyc/22c",
+    "locations": [
+      "Mansfield, TX"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1797292800,
+    "date_updated": 1797487773,
+    "active": false,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Mouser",
+    "title": "Systems Engineer Intern",
+    "url": "https://go.vansh.nyc/22d",
+    "locations": [
+      "Mansfield, TX"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1797292800,
+    "date_updated": 1797487773,
+    "active": false,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Mouser",
+    "title": "Artificial Intelligence Development Intern",
+    "url": "https://go.vansh.nyc/22e",
+    "locations": [
+      "Mansfield, TX"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1797292800,
+    "date_updated": 1797487773,
+    "active": false,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "TikTok",
+    "title": "Data Science Intern, TikTok LIVE",
+    "url": "https://go.vansh.nyc/17O",
+    "locations": [
+      "San Jose, CA"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1793525855,
+    "date_updated": 1797480629,
+    "active": false,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Innovative Defense Technologies",
+    "title": "Tactical Software Engineer Intern",
+    "url": "https://go.vansh.nyc/1UX",
+    "locations": [
+      "Mt Laurel, NJ"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1796739748,
+    "date_updated": 1797480629,
+    "active": false,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Innovative Defense Technologies",
+    "title": "AI Software Engineer Intern",
+    "url": "https://go.vansh.nyc/1UY",
+    "locations": [
+      "Mt Laurel, NJ",
+      "Arlington, VA"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1796740187,
+    "date_updated": 1797480629,
+    "active": false,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Innovative Defense Technologies",
+    "title": "IT Security Engineer Intern",
+    "url": "https://go.vansh.nyc/21i",
+    "locations": [
+      "San Diego, CA"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1797216005,
+    "date_updated": 1797480629,
+    "active": false,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "PTC",
+    "title": "Onshape Security Engineering Intern",
+    "url": "https://go.vansh.nyc/23t",
+    "locations": [
+      "Boston, MA"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1797465600,
+    "date_updated": 1797480333,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Smartsheet",
+    "title": "Software Engineer Intern, Create, Onboarding & Learning Team",
+    "url": "https://go.vansh.nyc/23s",
+    "locations": [
+      "Bellevue, WA"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1797462934,
+    "date_updated": 1797476760,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Equitable Holdings",
+    "title": "Marketing Insights & Analytics Intern",
+    "url": "https://equitable.taleo.net/careersection/eqh_1/jobdetail.ftl?job=260000JZ",
+    "locations": [
+      "NYC"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1797476533,
+    "date_updated": 1797476667,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "NVIDIA",
+    "title": "Technical Marketing Engineer Intern",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Marketing-Engineering-Intern--OpenShell-for-Robotics-on-Jetson---Summer-2027_JR2031938",
+    "locations": [
+      "United States"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1797379200,
+    "date_updated": 1797476653,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Amperesand",
+    "title": "Reliability Engineering Intern",
+    "url": "https://job-boards.greenhouse.io/amperesand/jobs/4557421009",
+    "locations": [
+      "Reno, NV"
+    ],
+    "terms": [
+      "Spring 2027"
+    ],
+    "category": "Hardware",
+    "date_posted": 1797466045,
+    "date_updated": 1797476644,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Bank of Montreal",
+    "title": "Global Markets Analyst Intern - Quantitative",
+    "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/BMO-Capital-Markets-Summer-2027-Global-Markets-Analyst---Quantitative-Developer--Toronto_R260002168",
+    "locations": [
+      "Toronto, ON, Canada"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Quant",
+    "date_posted": 1797476550,
+    "date_updated": 1797476594,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "NVIDIA",
+    "title": "PhD Research Intern - Agentic Cybersecurity",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--Agentic-Cybersecurity---Summer-2027_JR2031797",
+    "locations": [
+      "Canada",
+      "Santa Clara, CA",
+      "United States"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1797379200,
+    "date_updated": 1797476583,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Intel",
+    "title": "AI/LLM Engineering PhD Intern",
+    "url": "https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Oregon-Hillsboro/AI-LLM-Engineering-PhD-Intern_JR0290233",
+    "locations": [
+      "Hillsboro, OR"
+    ],
+    "terms": [
+      "N/A"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1797379200,
+    "date_updated": 1797476433,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Apple",
+    "title": "AI/ML Resident - Machine Intelligence Neural Design",
+    "url": "https://jobs.apple.com/en-us/details/200700015",
+    "locations": [
+      "Cupertino, CA"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1797475880,
+    "date_updated": 1797476082,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Apple",
+    "title": "AI/ML Resident - Human Centered Machine Learning",
+    "url": "https://jobs.apple.com/en-us/details/200700397",
+    "locations": [
+      "Pittsburgh, PA"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1797475878,
+    "date_updated": 1797476079,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Apple",
+    "title": "AI/ML Resident - Multimodal Intelligence",
+    "url": "https://jobs.apple.com/en-us/details/200700448",
+    "locations": [
+      "Cupertino, CA"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1797475878,
+    "date_updated": 1797476075,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Apple",
+    "title": "AIML Resident - Applied Sensing & Health",
+    "url": "https://jobs.apple.com/en-us/details/200700419",
+    "locations": [
+      "Cupertino, CA"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1797475878,
+    "date_updated": 1797476042,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Apple",
+    "title": "AIML Resident - Proactive AI",
+    "url": "https://jobs.apple.com/en-us/details/200700423",
+    "locations": [
+      "Cupertino, CA"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1797475876,
+    "date_updated": 1797476042,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Apple",
+    "title": "AIML Resident - Audio Algorithms",
+    "url": "https://jobs.apple.com/en-us/details/200700404",
+    "locations": [
+      "Cambridge, MA"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1797475878,
+    "date_updated": 1797476042,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Apple",
+    "title": "AIML Resident - Cellular Software AIML",
+    "url": "https://jobs.apple.com/en-us/details/200700440",
+    "locations": [
+      "Sunnyvale, CA"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1797475880,
+    "date_updated": 1797476042,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Handshake",
+    "title": "Software Engineer Intern",
+    "url": "https://jobs.ashbyhq.com/handshake/6741d7db-47e5-4ccf-835c-0abb2d03d774/application?embed=true",
+    "locations": [
+      "SF"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Software",
+    "date_posted": 1797465600,
+    "date_updated": 1797475504,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Amazon",
+    "title": "Data Scientist Intern",
+    "url": "https://amazon.jobs/en/jobs/10631567/data-scientist",
+    "locations": [
+      "Seattle, WA"
+    ],
+    "terms": [
+      "N/A"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1797474308,
+    "date_updated": 1797475362,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Applied Materials",
+    "title": "AI/Machine Learning Engineering Intern",
+    "url": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-AI-Machine-Learning-Engineering-Intern--Master-s-PhD--Santa-Clara--CA-_R2635961",
+    "locations": [
+      "Santa Clara, CA"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1797379200,
+    "date_updated": 1797475344,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Smartsheet",
+    "title": "Software Engineer Intern - Create, Onboarding & Learning Team",
+    "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8497149",
+    "locations": [
+      "Bellevue, WA"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Software",
+    "date_posted": 1797462934,
+    "date_updated": 1797474261,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Johnson & Johnson",
+    "title": "Postdoctoral Scientist Post Doc Intern - Real-World Evidence",
+    "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Cambridge-Massachusetts-United-States-of-America/Post-Doc--Real-World-Evidence_R-114867-1",
+    "locations": [
+      "Cambridge, MA",
+      "Spring House, PA",
+      "Raritan, NJ"
+    ],
+    "terms": [
+      "N/A"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1797379200,
+    "date_updated": 1797474091,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Royal Bank of Canada",
+    "title": "Capital Markets Intern - Quantitative Technology Services, Software Developer",
+    "url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/90-WESTERN-PKYBEDFORD/XMLNAME-2027-Summer-Student-Opportunities-Capital-Markets--QTS---Software-Developer--4-months--Halifax_R-0000195037",
+    "locations": [
+      "Bedford, NS, Canada"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Software",
+    "date_posted": 1797379200,
+    "date_updated": 1797473893,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Tesla",
+    "title": "Machine Learning Software Engineer Intern - Information Security",
+    "url": "https://www.tesla.com/careers/search/job/293242",
+    "locations": [
+      "Bellevue, WA"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1797473240,
+    "date_updated": 1797473386,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Tesla",
+    "title": "Software Engineer Intern - Service Engineering Toolbox Team",
+    "url": "https://www.tesla.com/careers/search/job/293239",
+    "locations": [
+      "Palo Alto, CA"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Software",
+    "date_posted": 1797473241,
+    "date_updated": 1797473383,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Royal Bank of Canada",
+    "title": "Capital Markets Co-op - QTS, Software Developer",
+    "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/90-WESTERN-PKYBEDFORD/XMLNAME-2027-Summer-Student-Opportunities-Capital-Markets--QTS---Software-Developer--4-months--Halifax_R-0000195037-1",
+    "locations": [
+      "Bedford, NS, Canada"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Software",
+    "date_posted": 1797379200,
+    "date_updated": 1797473369,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Handshake",
+    "title": "Software Engineer Intern",
+    "url": "https://jobs.ashbyhq.com/handshake/6741d7db-47e5-4ccf-835c-0abb2d03d774",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1797469625,
+    "date_updated": 1797473225,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027",
+      "applyguy-2027"
     ]
   },
   {
@@ -2907,7 +4366,7 @@
     ]
   },
   {
-    "company_name": "Smartsheet Job Ads",
+    "company_name": "Smartsheet",
     "title": "Revenue Operations Analytics Intern",
     "url": "https://go.vansh.nyc/22w",
     "locations": [
@@ -3217,66 +4676,6 @@
     "category": "Other",
     "date_posted": 1797384309,
     "date_updated": 1797397503,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
-    "company_name": "Mouser",
-    "title": "Software Development Engineer Intern",
-    "url": "https://go.vansh.nyc/22c",
-    "locations": [
-      "Mansfield, TX"
-    ],
-    "terms": [
-      "Summer"
-    ],
-    "category": "Other",
-    "date_posted": 1797292800,
-    "date_updated": 1797390594,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
-    "company_name": "Mouser",
-    "title": "Systems Engineer Intern",
-    "url": "https://go.vansh.nyc/22d",
-    "locations": [
-      "Mansfield, TX"
-    ],
-    "terms": [
-      "Summer"
-    ],
-    "category": "Other",
-    "date_posted": 1797292800,
-    "date_updated": 1797390594,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
-    "company_name": "Mouser",
-    "title": "Artificial Intelligence Development Intern",
-    "url": "https://go.vansh.nyc/22e",
-    "locations": [
-      "Mansfield, TX"
-    ],
-    "terms": [
-      "Summer"
-    ],
-    "category": "Other",
-    "date_posted": 1797292800,
-    "date_updated": 1797390594,
     "active": true,
     "is_visible": true,
     "_sources": [
@@ -6875,26 +8274,6 @@
     "is_visible": true,
     "_sources": [
       "dreamwork-2027"
-    ]
-  },
-  {
-    "company_name": "Innovative Defense Technologies",
-    "title": "IT Security Engineer Intern",
-    "url": "https://go.vansh.nyc/21i",
-    "locations": [
-      "San Diego, CA"
-    ],
-    "terms": [
-      "Summer"
-    ],
-    "category": "Other",
-    "date_posted": 1797216005,
-    "date_updated": 1797345496,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
     ]
   },
   {
@@ -17667,7 +19046,7 @@
     "category": "Software",
     "date_posted": 1796934291,
     "date_updated": 1797032164,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -18414,7 +19793,7 @@
     ]
   },
   {
-    "company_name": "Smartsheet Job Ads",
+    "company_name": "Smartsheet",
     "title": "Software Engineering Intern, AI Experience Team",
     "url": "https://go.vansh.nyc/1Ym",
     "locations": [
@@ -21568,7 +22947,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1796860800,
     "date_updated": 1796947427,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -23568,7 +24947,7 @@
     ]
   },
   {
-    "company_name": "Smartsheet Job Ads",
+    "company_name": "Smartsheet",
     "title": "Software Engineering Intern, Resource Management Team",
     "url": "https://go.vansh.nyc/1X9",
     "locations": [
@@ -28220,7 +29599,7 @@
     ]
   },
   {
-    "company_name": "Smartsheet Job Ads",
+    "company_name": "Smartsheet",
     "title": "Software Engineering Intern, Agent Engineering",
     "url": "https://go.vansh.nyc/1Wc",
     "locations": [
@@ -28394,7 +29773,7 @@
     ]
   },
   {
-    "company_name": "Smartsheet Job Ads",
+    "company_name": "Smartsheet",
     "title": "Software Engineer Intern, Find Team",
     "url": "https://go.vansh.nyc/1UE",
     "locations": [
@@ -32602,7 +33981,7 @@
     ]
   },
   {
-    "company_name": "Smartsheet Job Ads",
+    "company_name": "Smartsheet",
     "title": "Software Engineering Intern, Knowledge Graph",
     "url": "https://go.vansh.nyc/1V5",
     "locations": [
@@ -33048,47 +34427,6 @@
     ]
   },
   {
-    "company_name": "Innovative Defense Technologies",
-    "title": "Tactical Software Engineer Intern",
-    "url": "https://go.vansh.nyc/1UX",
-    "locations": [
-      "Mt Laurel, NJ"
-    ],
-    "terms": [
-      "Summer"
-    ],
-    "category": "Other",
-    "date_posted": 1796739748,
-    "date_updated": 1796746006,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
-    "company_name": "Innovative Defense Technologies",
-    "title": "AI Software Engineer Intern",
-    "url": "https://go.vansh.nyc/1UY",
-    "locations": [
-      "Mt Laurel, NJ",
-      "Arlington, VA"
-    ],
-    "terms": [
-      "Summer"
-    ],
-    "category": "Other",
-    "date_posted": 1796740187,
-    "date_updated": 1796746006,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
     "company_name": "Intel",
     "title": "Data Science and Analytics Graduate Intern",
     "url": "https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Oregon-Hillsboro/Data-Science-and-Analytics-Graduate-Intern-New-2027_JR0287857",
@@ -33258,7 +34596,7 @@
     "category": "Software",
     "date_posted": 1796739748,
     "date_updated": 1796744162,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -34369,7 +35707,7 @@
     ]
   },
   {
-    "company_name": "Smartsheet Job Ads",
+    "company_name": "Smartsheet",
     "title": "Software Engineering Intern, Vsactual",
     "url": "https://go.vansh.nyc/1UF",
     "locations": [
@@ -34712,7 +36050,7 @@
     "category": "Software",
     "date_posted": 1796688344,
     "date_updated": 1796688403,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -36733,7 +38071,7 @@
     ]
   },
   {
-    "company_name": "Smartsheet Job Ads",
+    "company_name": "Smartsheet",
     "title": "Software Engineering Intern, Table Team",
     "url": "https://go.vansh.nyc/1Ue",
     "locations": [
@@ -38519,25 +39857,6 @@
       "Summer 2027"
     ],
     "category": "Product",
-    "date_posted": 1796601600,
-    "date_updated": 1796601600,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "applyguy-2027"
-    ]
-  },
-  {
-    "company_name": "Microsoft",
-    "title": "Software Engineer: Intern Opportunities for University Students, CoreAI, Redmond, WA",
-    "url": "https://apply.careers.microsoft.com/careers/job/1970393557114913",
-    "locations": [
-      "United States, Washington, Redmond"
-    ],
-    "terms": [
-      "Not specified"
-    ],
-    "category": "Software Engineering",
     "date_posted": 1796601600,
     "date_updated": 1796601600,
     "active": true,
@@ -44827,7 +46146,7 @@
     "category": "Software",
     "date_posted": 1796342230,
     "date_updated": 1796342431,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026",
@@ -45922,7 +47241,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1796256000,
     "date_updated": 1796339574,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -50003,25 +51322,6 @@
     ]
   },
   {
-    "company_name": "Podium Automation",
-    "title": "Software Engineer Intern (Summer 2027)",
-    "url": "https://jobs.ashbyhq.com/podium-automation/6dc6b245-29ff-4ba5-97b9-c7c535426aa8",
-    "locations": [
-      "New York City, NY"
-    ],
-    "terms": [
-      "Summer 2027"
-    ],
-    "category": "Software Engineering",
-    "date_posted": 1796256000,
-    "date_updated": 1796256000,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "applyguy-2027"
-    ]
-  },
-  {
     "company_name": "rivian-vw-tech",
     "title": "Software Engineering Intern - Connected Systems (May/June - December 2027)",
     "url": "https://jobs.ashbyhq.com/rivianvw.tech/220a440e-5298-4450-a00d-a4fb6391c1d6",
@@ -53736,26 +55036,6 @@
     "company_name": "TikTok",
     "title": "Machine Learning Engineer Intern, Brand Ads",
     "url": "https://go.vansh.nyc/17N",
-    "locations": [
-      "San Jose, CA"
-    ],
-    "terms": [
-      "Summer"
-    ],
-    "category": "Other",
-    "date_posted": 1793525855,
-    "date_updated": 1796169494,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
-    "company_name": "TikTok",
-    "title": "Data Science Intern, TikTok LIVE",
-    "url": "https://go.vansh.nyc/17O",
     "locations": [
       "San Jose, CA"
     ],
@@ -66080,7 +67360,7 @@
     "category": "Hardware",
     "date_posted": 1794873600,
     "date_updated": 1795828674,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -72083,7 +73363,7 @@
     "category": "Hardware",
     "date_posted": 1795628752,
     "date_updated": 1795650122,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -72163,7 +73443,7 @@
     "category": "Hardware",
     "date_posted": 1795628400,
     "date_updated": 1795650122,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -72183,7 +73463,7 @@
     "category": "Hardware",
     "date_posted": 1795628067,
     "date_updated": 1795650122,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -78255,7 +79535,7 @@
     "category": "Hardware",
     "date_posted": 1795467575,
     "date_updated": 1795477861,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -94149,25 +95429,6 @@
     ]
   },
   {
-    "company_name": "Microsoft",
-    "title": "Research Intern - AI Software Systems",
-    "url": "https://apply.careers.microsoft.com/careers/job/1970393557075527",
-    "locations": [
-      "United States, Washington, Redmond"
-    ],
-    "terms": [
-      "Not specified"
-    ],
-    "category": "Software Engineering",
-    "date_posted": 1794960000,
-    "date_updated": 1794960000,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "applyguy-2027"
-    ]
-  },
-  {
     "company_name": "Samsung Semiconductor",
     "title": "Intern, SSD Firmware Engineer",
     "url": "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8208662003",
@@ -97090,25 +98351,6 @@
     ],
     "terms": [
       "Summer 2027"
-    ],
-    "category": "Software Engineering",
-    "date_posted": 1794873600,
-    "date_updated": 1794873600,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "applyguy-2027"
-    ]
-  },
-  {
-    "company_name": "Microsoft",
-    "title": "Research Intern - Firmware Security",
-    "url": "https://apply.careers.microsoft.com/careers/job/1970393557075140",
-    "locations": [
-      "United States, Washington, Redmond"
-    ],
-    "terms": [
-      "Not specified"
     ],
     "category": "Software Engineering",
     "date_posted": 1794873600,
@@ -112463,7 +113705,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1794355200,
     "date_updated": 1794412483,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -115660,7 +116902,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1794268800,
     "date_updated": 1794352100,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -130082,7 +131324,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1793836800,
     "date_updated": 1793921518,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -139694,7 +140936,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1793664000,
     "date_updated": 1793718507,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -183757,6 +184999,25 @@
     ]
   },
   {
+    "company_name": "ByteDance",
+    "title": "Research Scientist Intern - LLM Training System as a Service",
+    "url": "https://jobs.bytedance.com/en/position/7629483617265289525/detail",
+    "locations": [
+      "San Jose, CA"
+    ],
+    "terms": [
+      "Winter 2027"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1780438056,
+    "date_updated": 1792743599,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
     "company_name": "Vertiv",
     "title": "Test Engineer Intern",
     "url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279024",
@@ -189476,7 +190737,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1792620672,
     "date_updated": 1792620852,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026",
@@ -192509,7 +193770,7 @@
     "category": "Software",
     "date_posted": 1792534037,
     "date_updated": 1792534448,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -203525,7 +204786,7 @@
     "category": "Hardware",
     "date_posted": 1792017153,
     "date_updated": 1792017234,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -209060,7 +210321,7 @@
     "category": "Software",
     "date_posted": 1791763200,
     "date_updated": 1791843481,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -209254,7 +210515,7 @@
     "category": "Software",
     "date_posted": 1791763200,
     "date_updated": 1791843437,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -209273,7 +210534,7 @@
     "category": "Software",
     "date_posted": 1791763200,
     "date_updated": 1791843436,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -209292,7 +210553,7 @@
     "category": "Software",
     "date_posted": 1791763200,
     "date_updated": 1791843436,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -253969,7 +255230,7 @@
     "category": "Software",
     "date_posted": 1789603200,
     "date_updated": 1789625809,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -269062,7 +270323,7 @@
     "category": "Software",
     "date_posted": 1789164508,
     "date_updated": 1789164542,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -271131,7 +272392,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1789079645,
     "date_updated": 1789079761,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -305306,25 +306567,6 @@
     ]
   },
   {
-    "company_name": "Shield AI",
-    "title": "Electrical Engineer Co-op",
-    "url": "https://jobs.lever.co/shieldai/87d982f2-8b2b-4c73-9a19-71e461c7b724/apply",
-    "locations": [
-      "Dallas, TX"
-    ],
-    "terms": [
-      "Winter 2027"
-    ],
-    "category": "Hardware",
-    "date_posted": 1776762498,
-    "date_updated": 1788261310,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
     "company_name": "TC Energy",
     "title": "Engineering Intern",
     "url": "https://tcenergy.wd3.myworkdayjobs.com/CAREER_SITE_TC/job/Calgary-Alberta/Intern---Engineering_JR-10728",
@@ -314755,7 +315997,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1787841204,
     "date_updated": 1787841397,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -319738,7 +320980,7 @@
     "category": "Software",
     "date_posted": 1787603997,
     "date_updated": 1787604144,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -325859,7 +327101,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1787186853,
     "date_updated": 1787187451,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -339605,7 +340847,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1786141683,
     "date_updated": 1786142341,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -343316,26 +344558,6 @@
     "category": "Other",
     "date_posted": 1785853307,
     "date_updated": 1785853307,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
-    "company_name": "TikTok",
-    "title": "Backend Software Engineer Intern, Social Friending",
-    "url": "https://go.vansh.nyc/6i",
-    "locations": [
-      "San Jose, CA"
-    ],
-    "terms": [
-      "Summer"
-    ],
-    "category": "Other",
-    "date_posted": 1785853295,
-    "date_updated": 1785853295,
     "active": true,
     "is_visible": true,
     "_sources": [
@@ -366847,7 +368069,7 @@
     "category": "Quant",
     "date_posted": 1783462180,
     "date_updated": 1783462963,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -370728,7 +371950,7 @@
     "category": "Quant",
     "date_posted": 1782896918,
     "date_updated": 1782897121,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -370852,7 +372074,7 @@
     "category": "Quant",
     "date_posted": 1782886118,
     "date_updated": 1782886247,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -370891,7 +372113,7 @@
     "category": "Quant",
     "date_posted": 1782886112,
     "date_updated": 1782886225,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -370911,7 +372133,7 @@
     "category": "Quant",
     "date_posted": 1782886123,
     "date_updated": 1782886212,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -423152,125 +424374,6 @@
     "category": "Hardware",
     "date_posted": 1776780410,
     "date_updated": 1776780541,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "TikTok",
-    "title": "Product Operations Project Intern - Advertising - Creative",
-    "url": "https://lifeattiktok.com/search/7630838458010241333",
-    "locations": [
-      "London, UK"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Product",
-    "date_posted": 1776762694,
-    "date_updated": 1776762722,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "DiDi Global",
-    "title": "Software Engineer \u2013 Intern - Simulation",
-    "url": "https://job-boards.greenhouse.io/didi/jobs/7835330",
-    "locations": [
-      "San Jose, CA"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Hardware",
-    "date_posted": 1776762122,
-    "date_updated": 1776762254,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "NVIDIA",
-    "title": "Software Engineering Intern - Robot Learning Platform",
-    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineering-Intern--Robot-Learning-Platform---Fall-2026_JR2015575",
-    "locations": [
-      "California",
-      "Santa Clara, CA",
-      "United States"
-    ],
-    "terms": [
-      "Fall 2026"
-    ],
-    "category": "Software",
-    "date_posted": 1776751661,
-    "date_updated": 1776752027,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Johnson & Johnson",
-    "title": "Post Doc Scientist Data Science AI/ML Intern",
-    "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Zug-Switzerland/Post-Doc-Scientist-Data-Science-AI-ML_R-071095-1",
-    "locations": [
-      "Cambridge, MA",
-      "New Hope, PA",
-      "Ambler, PA"
-    ],
-    "terms": [
-      "N/A"
-    ],
-    "category": "AI/ML/Data",
-    "date_posted": 1776751690,
-    "date_updated": 1776751971,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Zoox",
-    "title": "PhD Research Intern - Multi-Modal Foundation Encoder for Perception",
-    "url": "https://jobs.lever.co/zoox/44721ec7-87ce-4b24-95a1-b949c6d9b17c/apply",
-    "locations": [
-      "San Mateo, CA"
-    ],
-    "terms": [
-      "Summer 2026",
-      "Fall 2026"
-    ],
-    "category": "AI/ML/Data",
-    "date_posted": 1776751615,
-    "date_updated": 1776751741,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "S&P Global",
-    "title": "ETF Analyst Intern - Business & Product Analysis",
-    "url": "https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/New-York-NY/ETF-Analyst-Intern---Business---Product-Analysis_321942-1",
-    "locations": [
-      "NYC"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Product",
-    "date_posted": 1776751607,
-    "date_updated": 1776751741,
     "active": false,
     "is_visible": true,
     "_sources": [
