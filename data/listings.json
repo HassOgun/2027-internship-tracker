@@ -1,5 +1,125 @@
 [
   {
+    "company_name": "Navy Federal",
+    "title": "Associate Zero Trust Information Security Analyst Intern",
+    "url": "https://go.vansh.nyc/1uq",
+    "locations": [
+      "Vienna, VA"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1788912000,
+    "date_updated": 1797520204,
+    "active": false,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Lutron",
+    "title": "Software Engineering Intern",
+    "url": "https://go.vansh.nyc/1Df",
+    "locations": [
+      "Coopersburg, PA"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1795124808,
+    "date_updated": 1797520204,
+    "active": false,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Mouser",
+    "title": "ERP Software Engineer Intern",
+    "url": "https://go.vansh.nyc/22A",
+    "locations": [
+      "Mansfield, TX"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1797379200,
+    "date_updated": 1797520204,
+    "active": false,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "The New York Times",
+    "title": "Cybersecurity Intern",
+    "url": "https://go.vansh.nyc/23y",
+    "locations": [
+      "New York, NY"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1797518255,
+    "date_updated": 1797519995,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Lutron",
+    "title": "Data Science and Machine Learning Intern",
+    "url": "https://go.vansh.nyc/1Dn",
+    "locations": [
+      "Boston, MA"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1795124808,
+    "date_updated": 1797518391,
+    "active": false,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Mouser",
+    "title": "Software Engineer Intern",
+    "url": "https://go.vansh.nyc/1Xm",
+    "locations": [
+      "Mansfield, TX"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1796860800,
+    "date_updated": 1797518391,
+    "active": false,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
     "company_name": "Steelhead Technologies",
     "title": "Software Engineer Co-op",
     "url": "https://ats.rippling.com/steelhead-technologies-inc/jobs/00cf1198-1670-4fb0-a5b9-aa2a744e4fe0",
@@ -3920,26 +4040,6 @@
     "is_visible": true,
     "_sources": [
       "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Mouser",
-    "title": "ERP Software Engineer Intern",
-    "url": "https://go.vansh.nyc/22A",
-    "locations": [
-      "Mansfield, TX"
-    ],
-    "terms": [
-      "Summer"
-    ],
-    "category": "Other",
-    "date_posted": 1797379200,
-    "date_updated": 1797435550,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
     ]
   },
   {
@@ -22800,26 +22900,6 @@
     ]
   },
   {
-    "company_name": "Mouser",
-    "title": "Software Engineer Intern",
-    "url": "https://go.vansh.nyc/1Xm",
-    "locations": [
-      "Mansfield, TX"
-    ],
-    "terms": [
-      "Summer"
-    ],
-    "category": "Other",
-    "date_posted": 1796860800,
-    "date_updated": 1796947788,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
     "company_name": "Ralliant",
     "title": "Silicon Photonics Engineer Intern",
     "url": "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11317",
@@ -32009,7 +32089,7 @@
     "category": "Software",
     "date_posted": 1796688000,
     "date_updated": 1796774822,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -32644,7 +32724,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1796688000,
     "date_updated": 1796774063,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026",
@@ -39857,6 +39937,25 @@
       "Summer 2027"
     ],
     "category": "Product",
+    "date_posted": 1796601600,
+    "date_updated": 1796601600,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "applyguy-2027"
+    ]
+  },
+  {
+    "company_name": "Microsoft",
+    "title": "Software Engineer: Intern Opportunities for University Students, CoreAI, Redmond, WA",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557114913",
+    "locations": [
+      "United States, Washington, Redmond"
+    ],
+    "terms": [
+      "Not specified"
+    ],
+    "category": "Software Engineering",
     "date_posted": 1796601600,
     "date_updated": 1796601600,
     "active": true,
@@ -67900,7 +67999,7 @@
     "category": "Software",
     "date_posted": 1795737600,
     "date_updated": 1795828026,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -68364,7 +68463,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1795478400,
     "date_updated": 1795827226,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -68847,7 +68946,7 @@
     "category": "Software",
     "date_posted": 1794873600,
     "date_updated": 1795826607,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -69007,7 +69106,7 @@
     "category": "Software",
     "date_posted": 1794873600,
     "date_updated": 1795826603,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026",
@@ -73463,7 +73562,7 @@
     "category": "Hardware",
     "date_posted": 1795628067,
     "date_updated": 1795650122,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -91670,26 +91769,6 @@
   {
     "company_name": "Lutron",
     "title": "Software Engineering Intern",
-    "url": "https://go.vansh.nyc/1Df",
-    "locations": [
-      "Coopersburg, PA"
-    ],
-    "terms": [
-      "Summer"
-    ],
-    "category": "Other",
-    "date_posted": 1795124808,
-    "date_updated": 1795124967,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
-    "company_name": "Lutron",
-    "title": "Software Engineering Intern",
     "url": "https://go.vansh.nyc/1Dg",
     "locations": [
       "Philadelphia, PA"
@@ -91813,26 +91892,6 @@
     "url": "https://go.vansh.nyc/1Dm",
     "locations": [
       "Coopersburg, PA"
-    ],
-    "terms": [
-      "Summer"
-    ],
-    "category": "Other",
-    "date_posted": 1795124808,
-    "date_updated": 1795124967,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
-    "company_name": "Lutron",
-    "title": "Data Science and Machine Learning Intern",
-    "url": "https://go.vansh.nyc/1Dn",
-    "locations": [
-      "Boston, MA"
     ],
     "terms": [
       "Summer"
@@ -95429,6 +95488,25 @@
     ]
   },
   {
+    "company_name": "Microsoft",
+    "title": "Research Intern - AI Software Systems",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557075527",
+    "locations": [
+      "United States, Washington, Redmond"
+    ],
+    "terms": [
+      "Not specified"
+    ],
+    "category": "Software Engineering",
+    "date_posted": 1794960000,
+    "date_updated": 1794960000,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "applyguy-2027"
+    ]
+  },
+  {
     "company_name": "Samsung Semiconductor",
     "title": "Intern, SSD Firmware Engineer",
     "url": "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8208662003",
@@ -98351,6 +98429,25 @@
     ],
     "terms": [
       "Summer 2027"
+    ],
+    "category": "Software Engineering",
+    "date_posted": 1794873600,
+    "date_updated": 1794873600,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "applyguy-2027"
+    ]
+  },
+  {
+    "company_name": "Microsoft",
+    "title": "Research Intern - Firmware Security",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557075140",
+    "locations": [
+      "United States, Washington, Redmond"
+    ],
+    "terms": [
+      "Not specified"
     ],
     "category": "Software Engineering",
     "date_posted": 1794873600,
@@ -114710,26 +114807,6 @@
     "date_posted": 1794332182,
     "date_updated": 1794377446,
     "active": false,
-    "is_visible": true,
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
-    "company_name": "Navy Federal",
-    "title": "Associate Zero Trust Information Security Analyst Intern",
-    "url": "https://go.vansh.nyc/1uq",
-    "locations": [
-      "Vienna, VA"
-    ],
-    "terms": [
-      "Summer"
-    ],
-    "category": "Other",
-    "date_posted": 1788912000,
-    "date_updated": 1794377311,
-    "active": true,
     "is_visible": true,
     "_sources": [
       "vanshb03-2026",
@@ -234557,7 +234634,7 @@
     "category": "Hardware",
     "date_posted": 1790720832,
     "date_updated": 1790722130,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -237139,7 +237216,7 @@
     "category": "Hardware",
     "date_posted": 1790385271,
     "date_updated": 1790385848,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -424260,120 +424337,6 @@
     "category": "AI/ML/Data",
     "date_posted": 1776808907,
     "date_updated": 1776808981,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "ABB",
-    "title": "Software Intern",
-    "url": "https://abb.wd3.myworkdayjobs.com/external_career_page/job/Dorval-Quebec-Canada/Software-Intern---Summer-2026_JR00031678-1",
-    "locations": [
-      "Pointe-Claire, QC, Canada"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Hardware",
-    "date_posted": 1776781259,
-    "date_updated": 1776781435,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Royal Bank of Canada",
-    "title": "Global Risk Analytics Intern",
-    "url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2026-Fall---GRM--Global-Risk-Analytics-Intern--4-Months-_R-0000168758-1",
-    "locations": [
-      "Toronto, ON, Canada"
-    ],
-    "terms": [
-      "Fall 2026"
-    ],
-    "category": "AI/ML/Data",
-    "date_posted": 1776780760,
-    "date_updated": 1776781148,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Royal Bank of Canada",
-    "title": "Global Risk Analytics Intern - Grm - 4 Months",
-    "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2026-Fall---GRM--Global-Risk-Analytics-Intern--4-Months-_R-0000168758-2",
-    "locations": [
-      "Toronto, ON, Canada"
-    ],
-    "terms": [
-      "Fall 2026"
-    ],
-    "category": "AI/ML/Data",
-    "date_posted": 1776780505,
-    "date_updated": 1776781121,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "LHV Bank",
-    "title": "Data & AI Intern",
-    "url": "https://job-boards.eu.greenhouse.io/lhvuk/jobs/4846737101",
-    "locations": [
-      "London, UK"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "AI/ML/Data",
-    "date_posted": 1776780930,
-    "date_updated": 1776781081,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Lumentum",
-    "title": "Process Software Automation Co-op/Intern",
-    "url": "https://lumentum.wd5.myworkdayjobs.com/LITE/job/Canada---Ottawa-Bill-Leathem/Process-Software-Automation-Co-op-Intern_2026516",
-    "locations": [
-      "Ottawa, ON, Canada"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Software",
-    "date_posted": 1776780681,
-    "date_updated": 1776780721,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Viavi Solutions",
-    "title": "Software Development Intern",
-    "url": "https://viavisolutions.wd1.myworkdayjobs.com/careers/job/Germantown-MD-USA/Software-Development-Intern_260004594-1",
-    "locations": [
-      "Germantown, MD"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Hardware",
-    "date_posted": 1776780410,
-    "date_updated": 1776780541,
     "active": false,
     "is_visible": true,
     "_sources": [

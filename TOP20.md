@@ -29,4 +29,4 @@ Ranked by MIS role relevance, posting freshness, and location (Greater Houston, 
 | 19 | Bask Health | Product Operations Intern | Operations / Transformation | Remote in USA | US remote | 2026-11-11 | [Apply](https://apply.workable.com/bask-health-1/j/69C7B282BF/apply) |
 | 20 | Businessolver | Product Manager Intern - Accounting Majors | Product | Remote in USA | US remote | 2026-12-09 | [Apply](https://businessolver.com/careers/openings?gh_jid=8360510) |
 
-*Generated 2026-12-17 11:57 UTC.*
+*Generated 2026-12-17 15:30 UTC.*
