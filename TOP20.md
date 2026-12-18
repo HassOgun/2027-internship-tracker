@@ -29,4 +29,4 @@ Ranked by MIS role relevance, posting freshness, and location (Greater Houston, 
 | 19 | Ancestry | Product Manager Co-op - DNA to Family History - Bridges | Product | Remote in USA | US remote | 2026-11-25 | [Apply](https://ancestry.wd501.myworkdayjobs.com/Careers/job/Remote/Product-Manager-Co-op---DNA-to-Family-History--Bridges-_R003505) |
 | 20 | Bask Health | Product Management Intern | Product | Remote in USA | US remote | 2026-11-11 | [Apply](https://apply.workable.com/bask-health-1/j/AAE5145A49/apply) |
 
-*Generated 2026-12-18 00:09 UTC.*
+*Generated 2026-12-18 11:39 UTC.*
