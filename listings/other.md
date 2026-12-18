@@ -1,4 +1,4 @@
-# Other (3918)
+# Other (3923)
 
 [← back to index](../README.md)
 
@@ -8,6 +8,7 @@
 | [Prosper Global](https://go.vansh.nyc/249) | Geospatial Analytics & Mapping Intern | Remote, United States | Winter | 2026-12-18 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Pika](https://go.vansh.nyc/24l) | Growth Analytics Intern, Applied AI | Palo Alto, CA | Winter | 2026-12-18 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Extant Aerospace](https://go.vansh.nyc/248) | Cybersecurity Intern | Melbourne, FL | Summer | 2026-12-18 | 0 | vanshb03-2026, vanshb03-2027 |
+| [GM Financial](https://go.vansh.nyc/24H) | Data Engineer Intern | Fort Worth, TX | Summer | 2026-12-18 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Corsair](https://go.vansh.nyc/24p) | Jr. Front-End Developer Intern | Milpitas, CA | Summer | 2026-12-18 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Corsair](https://go.vansh.nyc/24r) | Systems Analytics Intern | Miami, FL | Summer | 2026-12-18 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Corsair](https://go.vansh.nyc/24s) | Site Reliability Engineering Intern | Milpitas, CA | Summer | 2026-12-18 | 0 | vanshb03-2026, vanshb03-2027 |
@@ -18,12 +19,14 @@
 | [Prophet](https://go.vansh.nyc/244) | Software Engineer Intern, AI Foundry & Digital Growth | New York, NY | Summer | 2026-12-17 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Schonfeld](https://go.vansh.nyc/23W) | Software Engineering Intern | Greenwich, CT | Summer | 2026-12-17 | 1 | vanshb03-2026, vanshb03-2027 |
 | [TechInsights](https://go.vansh.nyc/23T) | Junior Data Analyst Co-op | Ottawa, Canada | Winter | 2026-12-17 | 1 | vanshb03-2026, vanshb03-2027 |
+| [Mercedes-Benz in the UK](https://go.vansh.nyc/24J) | Software Developer Intern | San Jose, CA | Summer | 2026-12-17 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Planet](https://go.vansh.nyc/23O) | Geometric Software Engineer Intern | San Francisco, CA | Summer | 2026-12-17 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Monolithic Power Systems, Inc.](https://go.vansh.nyc/23N) | iOS / iPadOS Engineering Intern | San Jose, CA | Summer | 2026-12-17 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Planet](https://go.vansh.nyc/23M) | Radiometry Software Engineering Intern, Calibration & Validation | San Francisco, CA | Summer | 2026-12-17 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Moderna](https://modernatx.wd1.myworkdayjobs.com/M_tx/job/Cambridge-Massachusetts/XMLNAME-2027-Co-Op--mRNA-Design-Engineering_R20129) | 2027 Co-Op, mRNA Design Engineering | Cambridge, Massachusetts; Clinical Development |  | 2026-12-17 | 1 | dreamwork-2027 |
 | [Roche](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Co-Op---AI-Evaluation-and-Test-Engineering--Operational-Intelligence-_202612-132329) | 2027 Summer Intern / Co-Op - AI Evaluation and Test Engineering (Operational Intelligence) | South San Francisco |  | 2026-12-17 | 1 | dreamwork-2027 |
 | [Clarius Mobile Health](https://go.vansh.nyc/23A) | Software Development Co-op | Vancouver, Canada | Winter | 2026-12-17 | 1 | vanshb03-2026, vanshb03-2027 |
+| [Paccar](https://go.vansh.nyc/24K) | Data Analyst Intern | United States | Summer | 2026-12-17 | 1 | vanshb03-2026, vanshb03-2027 |
 | [The New York Times](https://go.vansh.nyc/23y) | Cybersecurity Intern | New York, NY | Summer | 2026-12-17 | 1 | vanshb03-2026, vanshb03-2027 |
 | [State Street](https://statestreet.wd1.myworkdayjobs.com/global/job/Boston-Massachusetts/State-Street-Product-Team---Data-Intelligence---Summer-Internship-2027_R-802496) | State Street Product Team - Data Intelligence - Summer Internship 2027 | Boston, Massachusetts |  | 2026-12-17 | 1 | dreamwork-2027 |
 | [State Street](https://statestreet.wd1.myworkdayjobs.com/global/job/Quincy-Massachusetts/Software-Engineer--Intergration-Services----Full-time-Internship--Jan---June-2027-_R-801234) | Software Engineer (Intergration Services) - Full-time Internship (Jan - June 2027) | Quincy, Massachusetts |  | 2026-12-17 | 1 | dreamwork-2027 |
@@ -34,6 +37,7 @@
 | [Handshake](https://jobs.ashbyhq.com/handshake/6741d7db-47e5-4ccf-835c-0abb2d03d774) | Software Engineer Intern | San Francisco, CA | Summer | 2026-12-17 | 1 | vanshb03-2026, vanshb03-2027, dreamwork-2027, applyguy-2027 |
 | [Vertiv](https://go.vansh.nyc/23z) | AI Intern | Huntsville, AL | Winter | 2026-12-17 | 1 | vanshb03-2026, vanshb03-2027 |
 | [University of Phoenix](https://go.vansh.nyc/23p) | Data Engineer Intern | Remote, United States | Summer | 2026-12-17 | 1 | vanshb03-2026, vanshb03-2027 |
+| [Kontoor Brands](https://go.vansh.nyc/24B) | Data Science Intern, Demand Planning | Greensboro, NC | Summer | 2026-12-17 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Humana](https://go.vansh.nyc/24c) | Supply Chain & Business Intelligence Intern | United States | Summer | 2026-12-17 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Intel](https://go.vansh.nyc/23S) | High Speed SerDes Logic Design Intern | Toronto, Canada | Summer | 2026-12-17 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Clear Lakes Dental Franchise](https://go.vansh.nyc/23B) | Software Engineer Intern | Little Canada, MN | Summer | 2026-12-17 | 1 | vanshb03-2026, vanshb03-2027 |
@@ -91,6 +95,7 @@
 | [Nvidia](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/us-ca-santa-clara/industrial-automation-and-simulation-intern--omniverse-product-management---summer-2027_jr2030977) | Industrial Automation and Simulation Intern, Omniverse Product Management - Summer 2027 | US, CA, Santa Clara |  | 2026-12-16 | 2 | dreamwork-2027 |
 | [Meyers+Associates](https://apply.workable.com/meyersarchitects/j/04D8416782) | Architecture Intern - Summer 2027 | Columbus, Ohio, United States |  | 2026-12-16 | 2 | dreamwork-2027 |
 | [Corcepttherapeutics](https://boards.greenhouse.io/corcepttherapeutics/jobs/6292397004) | Biometrics Intern | Redwood City, California, United States |  | 2026-12-16 | 2 | dreamwork-2027 |
+| [Lanteris Space](https://go.vansh.nyc/24G) | V&V Infrastructure Intern | San Jose, CA | Summer | 2026-12-16 | 2 | vanshb03-2026, vanshb03-2027 |
 | [Nightwing](https://go.vansh.nyc/22H) | Software Developer Co-op | Huntsville, AL | Summer | 2026-12-16 | 2 | vanshb03-2026, vanshb03-2027 |
 | [Airbus](https://ag.wd3.myworkdayjobs.com/Airbus/job/Grand-Prairie-TX/Short-term-Internship---Support---Services-Data-Analyst_JR10465376) | Short-term Internship - Support & Services Data Analyst | Grand Prairie, TX |  | 2026-12-16 | 2 | dreamwork-2027 |
 | [Corcepttherapeutics](https://boards.greenhouse.io/corcepttherapeutics/jobs/6288667004) | Biostatistics Intern | Redwood City, California, United States |  | 2026-12-16 | 2 | dreamwork-2027 |

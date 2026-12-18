@@ -1,5 +1,143 @@
 [
   {
+    "company_name": "Paccar",
+    "title": "Data Analyst Intern",
+    "url": "https://go.vansh.nyc/24K",
+    "locations": [
+      "United States"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1797519831,
+    "date_updated": 1797606687,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Mercedes-Benz in the UK",
+    "title": "Software Developer Intern",
+    "url": "https://go.vansh.nyc/24J",
+    "locations": [
+      "San Jose, CA"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1797534255,
+    "date_updated": 1797603087,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Lanteris Space",
+    "title": "V&V Infrastructure Intern",
+    "url": "https://go.vansh.nyc/24G",
+    "locations": [
+      "San Jose, CA"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1797441669,
+    "date_updated": 1797601287,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "GM Financial",
+    "title": "Data Engineer Intern",
+    "url": "https://go.vansh.nyc/24H",
+    "locations": [
+      "Fort Worth, TX"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1797552000,
+    "date_updated": 1797601287,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Ohiohealth",
+    "title": "Customer Insights Intern",
+    "url": "https://ohiohealth.wd5.myworkdayjobs.com/ohiohealthjobs/job/HYBRID---BLOM-ADMINISTRATIVE-CAMPUS/Customer-Insights-Intern_JR159438",
+    "locations": [
+      "Ohio"
+    ],
+    "terms": [
+      "N/A"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1797379200,
+    "date_updated": 1797600253,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Kontoor Brands",
+    "title": "Data Science Intern, Demand Planning",
+    "url": "https://go.vansh.nyc/24B",
+    "locations": [
+      "Greensboro, NC"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1797465600,
+    "date_updated": 1797599189,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Northrop Grumman",
+    "title": "Hardware Electronics Engineer Intern",
+    "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-New-York-Buffalo/XMLNAME-2027-H-W-Electronics-Engineering-Intern---Buffalo-NY_R10264833",
+    "locations": [
+      "Buffalo, NY"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Hardware",
+    "date_posted": 1797552000,
+    "date_updated": 1797598647,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
     "company_name": "Arup",
     "title": "Geospatial Digital Consulting Intern",
     "url": "https://go.vansh.nyc/24z",
@@ -35,7 +173,9 @@
     "active": true,
     "is_visible": true,
     "_sources": [
-      "simplify-2026"
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
     ]
   },
   {
@@ -54,7 +194,9 @@
     "active": true,
     "is_visible": true,
     "_sources": [
-      "simplify-2026"
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
     ]
   },
   {
@@ -1645,7 +1787,9 @@
     "active": true,
     "is_visible": true,
     "_sources": [
-      "simplify-2026"
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
     ]
   },
   {
@@ -2054,7 +2198,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1797465600,
     "date_updated": 1797536001,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -2725,7 +2869,9 @@
     "active": true,
     "is_visible": true,
     "_sources": [
-      "simplify-2026"
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
     ]
   },
   {
@@ -4995,25 +5141,6 @@
     "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/3288963",
     "locations": [
       "Little Canada, MN"
-    ],
-    "terms": [
-      "Not specified"
-    ],
-    "category": "Software Engineering",
-    "date_posted": 1797465600,
-    "date_updated": 1797465600,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "applyguy-2027"
-    ]
-  },
-  {
-    "company_name": "Myhrabc",
-    "title": "IT Software Development Intern",
-    "url": "https://myhrabc.wd5.myworkdayjobs.com/global/job/Conshohocken-PA/IT-Software-Development-Intern_R2614039",
-    "locations": [
-      "Conshohocken, PA"
     ],
     "terms": [
       "Not specified"
@@ -10441,6 +10568,25 @@
     "url": "https://gianteagle.wd503.myworkdayjobs.com/geexternalcareers/job/6552---Westfield---Market-District/Front-End-Lead-Trainee_399051",
     "locations": [
       "Front End Lead Trainee"
+    ],
+    "terms": [
+      "Not specified"
+    ],
+    "category": "Software Engineering",
+    "date_posted": 1797379200,
+    "date_updated": 1797379200,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "applyguy-2027"
+    ]
+  },
+  {
+    "company_name": "Myhrabc",
+    "title": "IT Software Development Intern",
+    "url": "https://myhrabc.wd5.myworkdayjobs.com/global/job/Conshohocken-PA/IT-Software-Development-Intern_R2614039",
+    "locations": [
+      "Conshohocken, PA"
     ],
     "terms": [
       "Not specified"
@@ -23091,7 +23237,7 @@
     "category": "Product",
     "date_posted": 1796947200,
     "date_updated": 1797033986,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -23130,7 +23276,7 @@
     "category": "Software",
     "date_posted": 1796947200,
     "date_updated": 1797033790,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -23962,7 +24108,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1796947200,
     "date_updated": 1797032164,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -28507,7 +28653,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1796860800,
     "date_updated": 1796946881,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -45519,7 +45665,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1796342400,
     "date_updated": 1796481751,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -61798,7 +61944,7 @@
     "category": "Hardware",
     "date_posted": 1796083200,
     "date_updated": 1796140508,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -61973,7 +62119,7 @@
     "category": "Quant",
     "date_posted": 1796083200,
     "date_updated": 1796138682,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -64958,7 +65104,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1795996800,
     "date_updated": 1796081447,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -68574,7 +68720,7 @@
     "category": "Hardware",
     "date_posted": 1795046400,
     "date_updated": 1795839768,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -68728,7 +68874,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1795046400,
     "date_updated": 1795832292,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -71146,7 +71292,7 @@
     "category": "Software",
     "date_posted": 1795478400,
     "date_updated": 1795828357,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -86155,7 +86301,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1795132800,
     "date_updated": 1795359962,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -89185,7 +89331,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1795217290,
     "date_updated": 1795217445,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -104961,7 +105107,7 @@
     "category": "Software",
     "date_posted": 1794528000,
     "date_updated": 1794729275,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -117104,7 +117250,7 @@
     "category": "Software",
     "date_posted": 1794355200,
     "date_updated": 1794410167,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026",
@@ -125017,7 +125163,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1794182400,
     "date_updated": 1794267215,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -136216,7 +136362,7 @@
     "category": "Hardware",
     "date_posted": 1793577600,
     "date_updated": 1793878225,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -147113,7 +147259,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1793577600,
     "date_updated": 1793661302,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -185076,7 +185222,7 @@
     "category": "Software",
     "date_posted": 1792713600,
     "date_updated": 1792775932,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -190023,7 +190169,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1792627200,
     "date_updated": 1792708279,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -192987,7 +193133,7 @@
     "category": "Software",
     "date_posted": 1792540800,
     "date_updated": 1792622757,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026",
@@ -207084,7 +207230,7 @@
     "category": "Product",
     "date_posted": 1791936000,
     "date_updated": 1792021147,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -226062,7 +226208,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1791158400,
     "date_updated": 1791240147,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -228515,7 +228661,7 @@
     "category": "Hardware",
     "date_posted": 1789510139,
     "date_updated": 1791117541,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -229316,7 +229462,7 @@
     "category": "Quant",
     "date_posted": 1790116376,
     "date_updated": 1791066972,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -249687,7 +249833,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1789948800,
     "date_updated": 1790039677,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -258934,6 +259080,25 @@
     ]
   },
   {
+    "company_name": "RTX",
+    "title": "Software Engineer Intern",
+    "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-AZ-TUCSON-805--1151-E-Hermans-Rd--BLDG-805/Software-Engineer-Intern_01874282",
+    "locations": [
+      "Tucson, AZ"
+    ],
+    "terms": [
+      "Winter 2026"
+    ],
+    "category": "Software",
+    "date_posted": 1789516800,
+    "date_updated": 1789598873,
+    "active": false,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
     "company_name": "Barr",
     "title": "Data Science Intern",
     "url": "https://barr.wd1.myworkdayjobs.com/barrcareers/job/Minneapolis-MN/Internship---Data-Science--Remote-_R-102342",
@@ -267992,7 +268157,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1789415137,
     "date_updated": 1789415422,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -277643,7 +277808,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1788912000,
     "date_updated": 1789004051,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -283912,6 +284077,8 @@
     "is_visible": true,
     "_sources": [
       "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027",
       "applyguy-2027"
     ]
   },
@@ -290404,7 +290571,7 @@
     "category": "Software",
     "date_posted": 1788480000,
     "date_updated": 1788560204,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -425870,44 +426037,6 @@
     "category": "Software",
     "date_posted": 1776895586,
     "date_updated": 1776896117,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Leidos",
-    "title": "Internal Audit Data Analytics & Automation Intern",
-    "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Reston-VA/Internal-Audit-Data-Analytics---Automation-Intern_R-00181457",
-    "locations": [
-      "Reston, VA"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "AI/ML/Data",
-    "date_posted": 1776867126,
-    "date_updated": 1776867416,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "RTX",
-    "title": "Software Engineer Intern",
-    "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-AZ-TUCSON-807--1151-E-Hermans-Rd--BLDG-807/XMLNAME-2026-Raytheon-Summer-Intern--Software-Engineer--Onsite-_01840066",
-    "locations": [
-      "Tucson, AZ"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Software",
-    "date_posted": 1776866891,
-    "date_updated": 1776867270,
     "active": false,
     "is_visible": true,
     "_sources": [
