@@ -941,6 +941,25 @@
     ]
   },
   {
+    "company_name": "Setpoint Medical Corporation",
+    "title": "Software/Firmware Engineering Internship/Co-Op",
+    "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4746318",
+    "locations": [
+      "Valencia, CA"
+    ],
+    "terms": [
+      "Co-op"
+    ],
+    "category": "Software Engineering",
+    "date_posted": 1797638400,
+    "date_updated": 1797638400,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "applyguy-2027"
+    ]
+  },
+  {
     "company_name": "Amazon",
     "title": "Junior Software Development Engineer Intern - Jr. Developer Program",
     "url": "https://amazon.jobs/en/jobs/10628296/jr-software-development-engineer-new-york-ny-jr-developer-program",
@@ -100518,25 +100537,6 @@
     "url": "https://lucidmotors.com/careers/search/5290911007?gh_jid=5290911007",
     "locations": [
       "Newark, CA"
-    ],
-    "terms": [
-      "Summer 2027"
-    ],
-    "category": "Software Engineering",
-    "date_posted": 1795046400,
-    "date_updated": 1795046400,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "applyguy-2027"
-    ]
-  },
-  {
-    "company_name": "Pivotal",
-    "title": "Internship, GNC Engineering (Summer 2027)",
-    "url": "https://jobs.lever.co/pivotal/2c5e6abf-3244-4e46-9c18-fab3fc1c050d",
-    "locations": [
-      "Palo Alto, CA"
     ],
     "terms": [
       "Summer 2027"
@@ -252756,7 +252756,7 @@
     "category": "Software",
     "date_posted": 1790029561,
     "date_updated": 1790040061,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
