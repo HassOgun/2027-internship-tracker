@@ -1,4 +1,4 @@
-# Product Management (314)
+# Product Management (313)
 
 [← back to index](../README.md)
 
@@ -20,7 +20,6 @@
 | [Vanguard](https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Malvern-PA/College-to-Corporate-IT-Internship---Technical-Product-Manager_181969) | College to Corporate IT Internship - Technical Product Manager | Malvern, PA | Not specified | 2026-12-18 | 1 | applyguy-2027 |
 | [3M](https://3m.wd1.myworkdayjobs.com/en-US/Search/job/US-Minnesota-Maplewood/Internship---2027-MBA-Product-Management-Intern---Transportation---Electronics-Business-Group--TEBG-_R01175747) | MBA Product Management Intern - Transportation & Electronics Business Group, TEBG | Maplewood, MN | Summer 2027 | 2026-12-17 | 2 | simplify-2026 |
 | [State Street](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Product-Team---Data-Intelligence---Summer-Internship-2027_R-802496) | Product Intern - Data Intelligence | Boston, MA | Summer 2027 | 2026-12-17 | 2 | simplify-2026 |
-| [WEG Electric Corp](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4741273) | Product Management Intern | Duluth, GA | Not specified | 2026-12-17 | 2 | applyguy-2027 |
 | [Ulteig](https://recruiting2.ultipro.com/ULT1008ULTE/JobBoard/71bc1da6-c7b0-4b37-9f7b-076d7d68c57b/OpportunityDetail?opportunityId=5aa5cd49-3acd-4fe4-9cf5-97ff4c0ea4b9) | Product Management Intern | San Diego, CA, United States | N/A | 2026-12-16 | 3 | simplify-2026 |
 | [Trimble](https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Software-Product-Manager--Summer-2027-_R58286) | Software Product Manager Intern | Westminster, CO | Summer 2027 | 2026-12-16 | 3 | simplify-2026 |
 | [Genentech](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Data-and-Digital-Catalysts_202612-132043) | Data and Digital Catalysts Intern | South SF | Summer 2027 | 2026-12-16 | 3 | simplify-2026 |
