@@ -1,16 +1,19 @@
-# Product Management (312)
+# Product Management (314)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [Rubrik](https://www.rubrik.com/company/careers/departments/job.8394140?gh_jid=8394140) | Product Management Intern - Identity Resilience | Palo Alto, CA | Summer 2027 | 2026-12-18 | 1 | simplify-2026 |
 | [Eulerity](https://job-boards.greenhouse.io/eulerity/jobs/4737530006) | AI-First Product Manager Intern | NYC | Winter 2027 | 2026-12-18 | 1 | simplify-2026 |
 | [Rubrik](https://www.rubrik.com/company/careers/departments/job.8306434?gh_jid=8306434) | Product Management Intern - MBA | Palo Alto, CA | Summer 2027 | 2026-12-18 | 1 | simplify-2026 |
-| [OpusClip](https://jobs.ashbyhq.com/opusclip/26ae2e7c-2a11-453f-a661-96431051a939/application?embed=true) | Product Manager Intern | Mountain View, CA | N/A | 2026-12-18 | 1 | simplify-2026 |
+| [Santander](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/New-York/XMLNAME-2027-Digital-Product-Management---Transformation-Intern_Req1642856) | Digital Product Management & Transformation Intern | Miami, FL, NYC | Summer 2027 | 2026-12-18 | 1 | simplify-2026 |
+| [OpusClip](https://jobs.ashbyhq.com/opusclip/26ae2e7c-2a11-453f-a661-96431051a939) | Product Manager Intern | Mountain View, CA | N/A | 2026-12-18 | 1 | simplify-2026, applyguy-2027 |
 | [Salesforce](https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/California---San-Francisco/Summer-2027-Intern---Product---Program-Management_JR372808) | Product & Program Management Intern | SF, NYC | Summer 2027 | 2026-12-18 | 1 | simplify-2026 |
 | [3 M](https://3m.wd1.myworkdayjobs.com/Search/job/US-Minnesota-Maplewood/Internship---2027-MBA-Product-Management-Intern---Transportation---Electronics-Business-Group--TEBG-_R01175747) | Internship - 2027 MBA Product Management Intern - Transportation & Electronics Business Group (TEBG) | Maplewood, MN | 2027 | 2026-12-18 | 1 | applyguy-2027 |
 | [Aaaie](https://aaaie.wd1.myworkdayjobs.com/csaacareers2/job/Arizona---Home-Teleworkers/Insurance-Product-Analyst-Intern_R7999) | Insurance Product Analyst Intern | Home Teleworkers, AZ | Not specified | 2026-12-18 | 1 | applyguy-2027 |
 | [Eulerity](https://job-boards.greenhouse.io/eulerity/jobs/4737530006) | AI-First Product Manager Intern | New York City, NY | Not specified | 2026-12-18 | 1 | applyguy-2027 |
+| [Rubrik Job Board](https://www.rubrik.com/company/careers/departments/job.8394140?gh_jid=8394140) | Product Management Intern (Identity Resilience), Summer 2027 | Palo Alto, CA | Summer 2027 | 2026-12-18 | 1 | applyguy-2027 |
 | [Rubrik Job Board](https://www.rubrik.com/company/careers/departments/job.8306434?gh_jid=8306434) | Product Management Strategy Intern (MBA), Summer 2027 | Palo Alto, CA | Summer 2027 | 2026-12-18 | 1 | applyguy-2027 |
 | [Rubrik Job Board](https://www.rubrik.com/company/careers/departments/job.8306451?gh_jid=8306451) | Product Management Operations Intern (MBA), Summer 2027 | Palo Alto, CA | Summer 2027 | 2026-12-18 | 1 | applyguy-2027 |
 | [Santander](https://santander.wd3.myworkdayjobs.com/santandercareers/job/New-York/XMLNAME-2027-Digital-Product-Management---Transformation-Intern_Req1642856) | 2027 Digital Product Management & Transformation Summer Intern | New York City, NY | Summer | 2026-12-18 | 1 | applyguy-2027 |
@@ -38,7 +41,6 @@
 | [Royal Bank of Canada](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/Summer-2027-Student---Product-Delivery-and-Growth--Commercial-Banking_R-0000195028-1) | Student Intern - Product Delivery and Growth - Commercial Banking | Toronto, ON, Canada | Summer 2027 | 2026-12-14 | 5 | simplify-2026 |
 | [Royal Bank of Canada](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---CDO--Product-Management-Analyst-Intern--4-Months-_R-0000194773) | Product Management Analyst Intern - Chief Data Office | Toronto, ON, Canada | Summer 2027 | 2026-12-14 | 5 | simplify-2026 |
 | [Royal Bank of Canada](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---CDO--Product-Management-Analyst-Intern--4-Months-_R-0000194773-1) | Product Management Analyst Intern - CDO | Toronto, ON, Canada | Summer 2027 | 2026-12-14 | 5 | simplify-2026 |
-| [Tiffany & Co.](https://eljs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/64168) | Product Marketing Intern | NYC | N/A | 2026-12-12 | 7 | simplify-2026 |
 | [Pinterest](https://www.pinterestcareers.com/jobs/?gh_jid=8443069) | Product Manager Intern | SF | Summer 2027 | 2026-12-12 | 7 | simplify-2026 |
 | [Docusign](https://uscareers-docusign.icims.com/jobs/32212/product-manager-intern---abuse-protection/job?hub=9) | Product Manager Intern - Abuse Protection | San Francisco, CA | Not specified | 2026-12-12 | 7 | applyguy-2027 |
 | [Docusign](https://uscareers-docusign.icims.com/jobs/32541/product-manager-intern---innovation/job?hub=9) | Product Manager Intern - Innovation | San Francisco, CA | Not specified | 2026-12-12 | 7 | applyguy-2027 |
@@ -139,8 +141,9 @@
 | [Aaaie](https://aaaie.wd1.myworkdayjobs.com/csaacareers2/job/Arizona---Home-Teleworkers/PS-D-Innovation-Intern_R8004) | Product Strategy & Development Intern | Home Teleworkers, AZ | Not specified | 2026-11-20 | 29 | applyguy-2027 |
 | [iCapital](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8944694002) | Product Management - Summer 2027 Intern | New York City, NY | Summer 2027 | 2026-11-20 | 29 | applyguy-2027 |
 | [Sec](https://sec.wd3.myworkdayjobs.com/samsung_careers/job/6555-Excellence-Way-Plano-TX-USA/Product-Management-Tools-and-Automation-Intern_R122022) | Product Management Tools and Automation Intern | 6555 Excellence Way, TX | Not specified | 2026-11-20 | 29 | applyguy-2027 |
+| [Zoox](https://jobs.lever.co/zoox/7ff6f68a-52bd-48ab-87d4-029bcc43fa9f/apply) | Process Improvement Intern - Customer Support | Foster City, CA | Summer 2027 | 2026-11-19 | 30 | simplify-2026 |
 | [Hewlett Packard Enterprise](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Westford-Massachusetts-United-States-of-America/Product-Line-Manager-Intern---Photonics---Optical-Networking_1214207) | Product Line Manager Intern - Photonics & Optical Networking | Westford, MA | N/A | 2026-11-19 | 30 | simplify-2026 |
-| [Megger](https://megger.wd3.myworkdayjobs.com/meggercareers/job/Dallas-United-States/Product-Manager-Intern_JR100870) | Product Manager Intern | Dallas, TX | N/A | 2026-11-19 | 30 | simplify-2026, applyguy-2027 |
+| [Megger](https://megger.wd3.myworkdayjobs.com/MeggerCareers/job/Dallas-United-States/Product-Manager-Intern_JR100870) | Product Manager Intern | Dallas, TX | N/A | 2026-11-19 | 30 | simplify-2026 |
 | [HUB International](https://hubinternational.wd1.myworkdayjobs.com/hubinternational/job/Chicago-IL/AI-Product-Analyst-Intern_R0039542) | AI Product Analyst Intern | Chicago, IL | Summer 2026 | 2026-11-18 | 31 | simplify-2026 |
 | [Uber](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/304983) | Product Management Intern | SF | Summer 2027 | 2026-11-17 | 32 | simplify-2026 |
 | [APEX Analytix](https://ats.rippling.com/apexanalytix-careers/jobs/101ae05c-1f3c-4d80-9f71-216aa078c164) | Product Management Intern - DevOps | Greensboro, NC | Summer 2027 | 2026-11-17 | 32 | simplify-2026 |
@@ -231,7 +234,6 @@
 | [Bedrock Robotics](https://jobs.ashbyhq.com/bedrock-robotics/e199e72a-0361-40dc-8fd3-e02e534af85a/application?embed=true) | Product Intern | SF | Summer 2027 | 2026-10-01 | 79 | simplify-2026 |
 | [BNY](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/82782) | Product Management Intern - Program Management | Pittsburgh, PA | Summer 2027 | 2026-10-01 | 79 | simplify-2026 |
 | [BNY](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/82784) | Product Management Intern | Lake Mary, FL | Summer 2027 | 2026-10-01 | 79 | simplify-2026 |
-| [Rubrik](https://www.rubrik.com/company/careers/departments/job.8224424?gh_jid=8224424) | Product Growth Intern - MBA | Palo Alto, CA | Summer 2027 | 2026-10-01 | 79 | simplify-2026 |
 | [CoStar Group](https://costar.wd1.myworkdayjobs.com/Costar_Campus/job/Sunnyvale-US/Associate-Product-Manager---Sunnyvale--CA_R39946) | Associate Product Manager | Sunnyvale, CA | N/A | 2026-10-01 | 79 | simplify-2026 |
 | [Rockwell Automation](https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Mequon-Wisconsin-United-States/Intern--Digital-Client_R26-7261) | Product Management Intern - Digital Client | Mequon, WI | Winter 2026 | 2026-09-30 | 80 | simplify-2026 |
 | [Acuity](https://careers.acuityinc.com/job/Conyers-Intern-Product-Management-Technology-GA-30012/1435075400/?ats=successfactors) | Product Management Technology Intern | Conyers, GA | Summer 2027 | 2026-09-29 | 81 | simplify-2026 |
