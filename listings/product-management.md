@@ -1,4 +1,4 @@
-# Product Management (309)
+# Product Management (308)
 
 [← back to index](../README.md)
 
@@ -135,7 +135,6 @@
 | [CAS](https://recruiting.ultipro.com/AME1095ACHM/JobBoard/c06ddd6c-8fd2-42b0-96f5-4d70bdc7655a/OpportunityDetail?opportunityId=446d0048-3a4f-48d6-afd7-7cc59e589336) | Product Management Intern | Columbus, OH | Summer 2027 | 2026-11-20 | 30 | simplify-2026 |
 | [CSAA Insurance Group](https://aaaie.wd1.myworkdayjobs.com/CSAACareers2/job/Arizona---Home-Teleworkers/PS-D-Innovation-Intern_R8004) | Product Strategy & Development Intern | Arizona | Summer 2027 | 2026-11-20 | 30 | simplify-2026 |
 | [First PREMIER Bank](https://firstpremier.wd503.myworkdayjobs.com/PREMIER_Careers/job/Sioux-Falls-SD/PREMIER-Digital-Innovation---Strategy-Internship_R-551-1) | Digital Innovation & Strategy Intern | Sioux Falls, SD | N/A | 2026-11-20 | 30 | simplify-2026 |
-| [iCapital](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8944694002) | Product Management - Summer 2027 Intern | New York City, NY | Summer 2027 | 2026-11-20 | 30 | applyguy-2027 |
 | [Zoox](https://jobs.lever.co/zoox/7ff6f68a-52bd-48ab-87d4-029bcc43fa9f/apply) | Process Improvement Intern - Customer Support | Foster City, CA | Summer 2027 | 2026-11-19 | 31 | simplify-2026 |
 | [Hewlett Packard Enterprise](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Westford-Massachusetts-United-States-of-America/Product-Line-Manager-Intern---Photonics---Optical-Networking_1214207) | Product Line Manager Intern - Photonics & Optical Networking | Westford, MA | N/A | 2026-11-19 | 31 | simplify-2026 |
 | [Megger](https://megger.wd3.myworkdayjobs.com/MeggerCareers/job/Dallas-United-States/Product-Manager-Intern_JR100870) | Product Manager Intern | Dallas, TX | N/A | 2026-11-19 | 31 | simplify-2026 |
