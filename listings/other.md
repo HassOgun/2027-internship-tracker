@@ -1,4 +1,4 @@
-# Other (3980)
+# Other (3981)
 
 [← back to index](../README.md)
 
@@ -79,6 +79,7 @@
 | [Disney](https://go.vansh.nyc/24Y) | AI Software Engineering Intern | Orlando, FL | Summer | 2026-12-18 | 2 | vanshb03-2026, vanshb03-2027 |
 | [Planet](https://job-boards.greenhouse.io/planetlabs/jobs/8496900) | Intern, Radiometry Software Engineering - Calibration & Validation | San Francisco, CA |  | 2026-12-18 | 2 | dreamwork-2027, applyguy-2027 |
 | [Verkada](https://job-boards.greenhouse.io/verkada/jobs/5326620007) | Product Design Mechanical Engineer (Summer Co-op) | San Mateo, CA United States |  | 2026-12-18 | 2 | dreamwork-2027 |
+| [Unanet](https://go.vansh.nyc/26h) | AI Data Strategy Intern | Remote, United States | Summer | 2026-12-18 | 2 | vanshb03-2026, vanshb03-2027 |
 | [Unanet](https://go.vansh.nyc/26g) | AI Builder Intern | Remote, United States | Summer | 2026-12-18 | 2 | vanshb03-2026, vanshb03-2027 |
 | [M Booth](https://job-boards.greenhouse.io/mbooth/jobs/8987757002) | Summer 2027 Intern, Creative | New York, NY |  | 2026-12-18 | 2 | dreamwork-2027 |
 | [ICS](https://jobs.dayforcehcm.com/legence/studentportal/jobs/36007) | Lighting Design Engineer Internship - Summer 2027 | Long Beach, CA, USA |  | 2026-12-18 | 2 | dreamwork-2027 |
