@@ -4,7 +4,7 @@ Ranked by MIS role relevance, posting freshness, and location (Greater Houston, 
 
 > Verify application status, graduation-date eligibility, internship term, and remote-work restrictions on the employer site. Unknown posting dates receive no freshness bonus.
 
-**20 matches selected** from 719 relevant active records (before recommendation deduplication).
+**20 matches selected** from 715 relevant active records (before recommendation deduplication).
 
 | # | Company | Role | Category | Location | Location status | Posted | Apply |
 |---|---|---|---|---|---|---|---|
@@ -29,4 +29,4 @@ Ranked by MIS role relevance, posting freshness, and location (Greater Houston, 
 | 19 | Businessolver | Product Manager Intern - Accounting Majors | Product | Remote in USA | US remote | 2026-12-09 | [Apply](https://businessolver.com/careers/openings?gh_jid=8360510) |
 | 20 | Ancestry | Product Manager Co-op - DNA to Family History - Bridges | Product | Remote in USA | US remote | 2026-11-25 | [Apply](https://ancestry.wd501.myworkdayjobs.com/Careers/job/Remote/Product-Manager-Co-op---DNA-to-Family-History--Bridges-_R003505) |
 
-*Generated 2026-12-21 13:36 UTC.*
+*Generated 2026-12-21 18:26 UTC.*
