@@ -1,4 +1,4 @@
-# Product Management (308)
+# Product Management (310)
 
 [← back to index](../README.md)
 
@@ -76,6 +76,7 @@
 | [Raveaerospace](https://apply.workable.com/raveaerospace/j/3DB5554B06/) | Intern - Product Management | Brea, CA | Not specified | 2026-12-08 | 13 | applyguy-2027 |
 | [NVIDIA](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Nemotron---Summer-2027_JR2030440) | Product Management MBA Intern | Canada, Santa Clara, CA, United States | Summer 2027 | 2026-12-07 | 14 | simplify-2026 |
 | [Aireon](https://careers-aireon.icims.com/jobs/5358/product-management-internship-%e2%80%93-summer-2027%e2%80%af/job) | Product Management Internship &ndash; Summer 2027 | McLean, VA | Summer 2027 | 2026-12-07 | 14 | applyguy-2027 |
+| [FieldPulse](https://ats.rippling.com/fieldpulse/jobs/687b0e5c-fa21-41e4-bc28-a61d801329f3) | AI Product Manager Internship | Dallas, TX | Not specified | 2026-12-07 | 14 | applyguy-2027 |
 | [Iridium Communications Inc.](https://careers-iridium.icims.com/jobs/5358/product-management-internship-%e2%80%93-summer-2027%e2%80%af/job) | Product Management Internship &ndash; Summer 2027 | McLean, VA | Summer 2027 | 2026-12-07 | 14 | applyguy-2027 |
 | [Iheartmedia](https://iheartmedia.wd5.myworkdayjobs.com/external_ihm/job/New-York-NY-55th-St/Digital-Product-Management-Intern_Req39758-3) | Digital Product Management Intern | New York City, NY | Not specified | 2026-12-05 | 16 | applyguy-2027 |
 | [Tanium](https://job-boards.greenhouse.io/tanium/jobs/8181019) | Product Management Intern | Durham, NC, Walnut Creek, CA, Bellevue, WA, Addison, TX | Summer 2027 | 2026-12-04 | 17 | simplify-2026 |
@@ -114,6 +115,7 @@
 | [NVIDIA](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--GenAI-Data-Strategy---Summer-2027_JR2029639) | Product Management MBA Intern - GenAI Data Strategy | Canada, Santa Clara, CA, United States | Summer 2027 | 2026-11-25 | 26 | simplify-2026 |
 | [Ancestry](https://ancestry.wd501.myworkdayjobs.com/Careers/job/Remote/Product-Manager-Co-op---DNA-to-Family-History--Bridges-_R003505) | Product Manager Co-op - DNA to Family History - Bridges | Remote in USA | N/A | 2026-11-25 | 26 | simplify-2026 |
 | [Nikkiso](https://careers-nikkiso.icims.com/jobs/4528/job?mobile=true&needsRedirect=false) | Product Management Intern | Huntington Beach, CA | N/A | 2026-11-25 | 26 | simplify-2026 |
+| [Inscipher Careers](https://ats.rippling.com/inscipher-careers/jobs/a79113bc-e11e-47a3-9d4e-8847e5ff4c9c) | AI Product Intern | Pleasant Grove, UT | Not specified | 2026-11-25 | 26 | applyguy-2027 |
 | [Nikkiso Clean Energy &amp; Industrial Gases](https://careers-nikkiso.icims.com/jobs/4528/product-management-intern/job) | Product Management Intern | Huntington Beach, CA | Not specified | 2026-11-25 | 26 | applyguy-2027 |
 | [NVIDIA](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--GenAI-Data-Strategy---Summer-2027_JR2029639) | Product Management MBA Intern, GenAI Data Strategy - Summer 2027 | Santa Clara, CA | Summer 2027 | 2026-11-25 | 26 | applyguy-2027 |
 | [QuEra Computing, Inc.](https://job-boards.greenhouse.io/queracomputinginc/jobs/5495037008) | Internship – Technical Product Management | Boston, MA | Not specified | 2026-11-25 | 26 | applyguy-2027 |
