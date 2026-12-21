@@ -1,5 +1,47 @@
 [
   {
+    "company_name": "State Street",
+    "title": "Software Engineer Intern, AI Engineering Technology",
+    "url": "https://go.vansh.nyc/272",
+    "locations": [
+      "Boston, MA",
+      "Quincy, MA"
+    ],
+    "terms": [
+      "Winter"
+    ],
+    "category": "Other",
+    "date_posted": 1797811200,
+    "date_updated": 1797894524,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Element Biosciences",
+    "title": "Software Development Intern",
+    "url": "https://job-boards.greenhouse.io/elementbiosciences/jobs/6293648004",
+    "locations": [
+      "San Diego, CA"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1797811200,
+    "date_updated": 1797892812,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027",
+      "applyguy-2027"
+    ]
+  },
+  {
     "company_name": "Taleo Social Sourcing",
     "title": "Computational Design Intern",
     "url": "https://go.vansh.nyc/26W",
@@ -230,7 +272,9 @@
     "active": true,
     "is_visible": true,
     "_sources": [
-      "simplify-2026"
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
     ]
   },
   {
@@ -1895,6 +1939,25 @@
       "Not specified"
     ],
     "category": "Software Engineering",
+    "date_posted": 1797811200,
+    "date_updated": 1797811200,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "applyguy-2027"
+    ]
+  },
+  {
+    "company_name": "Santander",
+    "title": "2027 Digital Product Management Summer Intern",
+    "url": "https://santander.wd3.myworkdayjobs.com/santandercareers/job/Boston/XMLNAME-2027-Digital-Product-Management-Summer-Intern_Req1643005",
+    "locations": [
+      "Boston, MA"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Product",
     "date_posted": 1797811200,
     "date_updated": 1797811200,
     "active": true,
@@ -4783,7 +4846,7 @@
     "category": "Software",
     "date_posted": 1797552000,
     "date_updated": 1797637898,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -10185,6 +10248,25 @@
     ]
   },
   {
+    "company_name": "New Western Corporate",
+    "title": "Software Development Intern",
+    "url": "https://jobs.lever.co/newwesterncorporate/541870bd-a966-4a49-84cb-b9302f2358b0",
+    "locations": [
+      "Irving, TX"
+    ],
+    "terms": [
+      "Not specified"
+    ],
+    "category": "Software Engineering",
+    "date_posted": 1797552000,
+    "date_updated": 1797552000,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "applyguy-2027"
+    ]
+  },
+  {
     "company_name": "Rubrik Job Board",
     "title": "Product Management Intern (Identity Resilience), Summer 2027",
     "url": "https://www.rubrik.com/company/careers/departments/job.8394140?gh_jid=8394140",
@@ -14833,7 +14915,7 @@
     "category": "Software",
     "date_posted": 1797462934,
     "date_updated": 1797474261,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -17069,7 +17151,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1797445586,
     "date_updated": 1797449436,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -20451,25 +20533,6 @@
     ],
     "terms": [
       "Co-op"
-    ],
-    "category": "Software Engineering",
-    "date_posted": 1797379200,
-    "date_updated": 1797379200,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "applyguy-2027"
-    ]
-  },
-  {
-    "company_name": "Smartsheet Job Ads",
-    "title": "Software Engineering Internship - Create, Onboarding & Learning Team",
-    "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8497149",
-    "locations": [
-      "Bellevue, WA"
-    ],
-    "terms": [
-      "Not specified"
     ],
     "category": "Software Engineering",
     "date_posted": 1797379200,
@@ -36551,25 +36614,6 @@
     ]
   },
   {
-    "company_name": "Smartsheet Job Ads",
-    "title": "Software Engineering Internship - AI Experience Team",
-    "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8477285",
-    "locations": [
-      "Bellevue, WA"
-    ],
-    "terms": [
-      "Not specified"
-    ],
-    "category": "Software Engineering",
-    "date_posted": 1796947200,
-    "date_updated": 1796947200,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "applyguy-2027"
-    ]
-  },
-  {
     "company_name": "Trimble",
     "title": "Software Testing Engineer Intern",
     "url": "https://trimble.wd1.myworkdayjobs.com/trimblecareers/job/US---CO-Westminster/Software-Testing-Engineer-Intern_R58077",
@@ -37445,7 +37489,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1796860800,
     "date_updated": 1796945048,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -39988,7 +40032,7 @@
     "category": "Software",
     "date_posted": 1796841310,
     "date_updated": 1796861196,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -40292,25 +40336,6 @@
     ],
     "terms": [
       "Summer 2027"
-    ],
-    "category": "Software Engineering",
-    "date_posted": 1796860800,
-    "date_updated": 1796860800,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "applyguy-2027"
-    ]
-  },
-  {
-    "company_name": "Smartsheet Job Ads",
-    "title": "Software Engineering Internship, Resource Management Team",
-    "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8473930",
-    "locations": [
-      "Bellevue, WA"
-    ],
-    "terms": [
-      "Not specified"
     ],
     "category": "Software Engineering",
     "date_posted": 1796860800,
@@ -44050,25 +44075,6 @@
       "Not specified"
     ],
     "category": "Product",
-    "date_posted": 1796774400,
-    "date_updated": 1796774400,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "applyguy-2027"
-    ]
-  },
-  {
-    "company_name": "Smartsheet Job Ads",
-    "title": "Software Engineering Internship - Agent Engineering",
-    "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8469895",
-    "locations": [
-      "Bellevue, WA"
-    ],
-    "terms": [
-      "Not specified"
-    ],
-    "category": "Software Engineering",
     "date_posted": 1796774400,
     "date_updated": 1796774400,
     "active": true,
@@ -47838,25 +47844,6 @@
     ]
   },
   {
-    "company_name": "Smartsheet Job Ads",
-    "title": "Software Engineering Internship - Knowledge Graph Team",
-    "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8464329",
-    "locations": [
-      "Bellevue, WA"
-    ],
-    "terms": [
-      "Not specified"
-    ],
-    "category": "Software Engineering",
-    "date_posted": 1796688000,
-    "date_updated": 1796688000,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "applyguy-2027"
-    ]
-  },
-  {
     "company_name": "The American Housing Corporation",
     "title": "Software Engineering Internship (Summer 2027)",
     "url": "https://jobs.ashbyhq.com/american-housing/b74655eb-0ac4-4603-8fbc-557b14247c9b",
@@ -50770,25 +50757,6 @@
       "Summer 2027"
     ],
     "category": "Product",
-    "date_posted": 1796601600,
-    "date_updated": 1796601600,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "applyguy-2027"
-    ]
-  },
-  {
-    "company_name": "Microsoft",
-    "title": "Software Engineer: Intern Opportunities for University Students, CoreAI, Redmond, WA",
-    "url": "https://apply.careers.microsoft.com/careers/job/1970393557114913",
-    "locations": [
-      "United States, Washington, Redmond"
-    ],
-    "terms": [
-      "Not specified"
-    ],
-    "category": "Software Engineering",
     "date_posted": 1796601600,
     "date_updated": 1796601600,
     "active": true,
@@ -54675,7 +54643,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1796425409,
     "date_updated": 1796425565,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026",
@@ -56617,6 +56585,25 @@
     ]
   },
   {
+    "company_name": "Reid Petroleum Corp",
+    "title": "Software Development Paid Internship",
+    "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4712052",
+    "locations": [
+      "Lockport, NY"
+    ],
+    "terms": [
+      "Not specified"
+    ],
+    "category": "Software Engineering",
+    "date_posted": 1796342400,
+    "date_updated": 1796342400,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "applyguy-2027"
+    ]
+  },
+  {
     "company_name": "Rescale",
     "title": "Intern - Software Engineer, AI",
     "url": "https://jobs.ashbyhq.com/rescale/bd05ed91-5452-4e83-8698-f1445aa50912",
@@ -57192,7 +57179,7 @@
     "category": "Software",
     "date_posted": 1796337687,
     "date_updated": 1796340809,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026",
@@ -78617,7 +78604,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1794960000,
     "date_updated": 1795826606,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -95968,7 +95955,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1795216675,
     "date_updated": 1795216685,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -96046,7 +96033,7 @@
     "category": "Hardware",
     "date_posted": 1795216426,
     "date_updated": 1795216560,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -102978,7 +102965,7 @@
     "category": "Hardware",
     "date_posted": 1795035884,
     "date_updated": 1795043342,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -106201,7 +106188,7 @@
     "category": "Software",
     "date_posted": 1793664000,
     "date_updated": 1794908379,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026",
@@ -107778,7 +107765,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1794858220,
     "date_updated": 1794871132,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -131189,7 +131176,7 @@
     "category": "Hardware",
     "date_posted": 1794182400,
     "date_updated": 1794266285,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -179090,7 +179077,7 @@
     "category": "Product",
     "date_posted": 1793051617,
     "date_updated": 1793052729,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -192444,7 +192431,7 @@
     "category": "Hardware",
     "date_posted": 1787886883,
     "date_updated": 1792755506,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -199035,7 +199022,7 @@
     "category": "Hardware",
     "date_posted": 1792620484,
     "date_updated": 1792620542,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -208193,7 +208180,7 @@
     "category": "Software",
     "date_posted": 1792190305,
     "date_updated": 1792190515,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026",
@@ -219662,7 +219649,7 @@
     "category": "Hardware",
     "date_posted": 1791504000,
     "date_updated": 1791585195,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -286811,7 +286798,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1788916838,
     "date_updated": 1788916881,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -316276,7 +316263,7 @@
     "category": "Hardware",
     "date_posted": 1788218949,
     "date_updated": 1788223527,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -367148,7 +367135,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1784596509,
     "date_updated": 1784598123,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"

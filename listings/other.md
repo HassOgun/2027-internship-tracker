@@ -1,4 +1,4 @@
-# Other (3946)
+# Other (3948)
 
 [← back to index](../README.md)
 
@@ -22,6 +22,8 @@
 | [Siemens Digital Industries Software](https://go.vansh.nyc/26x) | Strategic Student Program AI Software Development Intern | Mason, OH | Summer | 2026-12-21 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Siemens Digital Industries Software](https://go.vansh.nyc/26y) | Strategic Student Program Infrastructure Security Software Engineering Intern | Huntsville, AL | Summer | 2026-12-21 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Siemens Digital Industries Software](https://go.vansh.nyc/26z) | Strategic Student Program Software Development Intern | Maryland Heights, MO | Summer | 2026-12-21 | 0 | vanshb03-2026, vanshb03-2027 |
+| [State Street](https://go.vansh.nyc/272) | Software Engineer Intern, AI Engineering Technology | Boston, MA, Quincy, MA | Winter | 2026-12-21 | 0 | vanshb03-2026, vanshb03-2027 |
+| [Element Biosciences](https://job-boards.greenhouse.io/elementbiosciences/jobs/6293648004) | Software Development Intern | San Diego, CA | Summer | 2026-12-21 | 0 | vanshb03-2026, vanshb03-2027, applyguy-2027 |
 | [Insulet Corporation](https://go.vansh.nyc/26T) | Product Analytics Intern | United States | Summer | 2026-12-21 | 0 | vanshb03-2026, vanshb03-2027 |
 | [AbbVie](https://go.vansh.nyc/26u) | Undergraduate Business Technology Solutions Intern, Data & Software Engineering | North Chicago, IL | Summer | 2026-12-20 | 1 | vanshb03-2026, vanshb03-2027 |
 | [AbbVie](https://jobs.smartrecruiters.com/AbbVie/3743990017553036-2027-business-technology-solutions-intern-data-software-engineering-undergraduate-?oga=true) | 2027 Business Technology Solutions Intern - Data & Software Engineering (Undergraduate) | North Chicago, IL, United States |  | 2026-12-20 | 1 | dreamwork-2027 |
