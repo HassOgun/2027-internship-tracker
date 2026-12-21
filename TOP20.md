@@ -1,18 +1,18 @@
-# MIS Internship Top 20 — 2026-12-20
+# MIS Internship Top 20 — 2026-12-21
 
 Ranked by MIS role relevance, posting freshness, and location (Greater Houston, US remote, other Texas, then nationwide).
 
 > Verify application status, graduation-date eligibility, internship term, and remote-work restrictions on the employer site. Unknown posting dates receive no freshness bonus.
 
-**20 matches selected** from 719 relevant active records (before recommendation deduplication).
+**20 matches selected** from 720 relevant active records (before recommendation deduplication).
 
 | # | Company | Role | Category | Location | Location status | Posted | Apply |
 |---|---|---|---|---|---|---|---|
 | 1 | ConocoPhillips | Information Technology Intern | IT / Information Systems | Bartlesville, OK, Houston, TX, Anchorage, AK | Houston area | 2026-12-08 | [Apply](https://go.vansh.nyc/1UQ) |
-| 2 | Clorox | Data Analytics Intern (Part-time days) | Data / BI | Spring Hill, KS - USA | Houston area | 2026-12-17 | [Apply](https://clorox.wd1.myworkdayjobs.com/inviteclorox/job/spring-hill-ks---usa/data-analytics-intern--part-time-days-_jr24283) |
-| 3 | Group 1 Automotive | IT Intern | IT / Information Systems | Houston, TX | Houston area | 2026-11-07 | [Apply](https://go.vansh.nyc/1ms) |
-| 4 | Kinder Morgan | Information Technology Intern - Application Development | IT / Information Systems | Houston, TX | Houston area | 2026-09-01 | [Apply](https://careers.kindermorgan.com/jobs/6032?icims=1) |
-| 5 | Kinder Morgan | Information Technology Intern, Application Development | IT / Information Systems | Houston, TX | Houston area | 2026-09-01 | [Apply](https://go.vansh.nyc/LX) |
+| 2 | Group 1 Automotive | IT Intern | IT / Information Systems | Houston, TX | Houston area | 2026-11-07 | [Apply](https://go.vansh.nyc/1ms) |
+| 3 | Kinder Morgan | Information Technology Intern - Application Development | IT / Information Systems | Houston, TX | Houston area | 2026-09-01 | [Apply](https://careers.kindermorgan.com/jobs/6032?icims=1) |
+| 4 | Kinder Morgan | Information Technology Intern, Application Development | IT / Information Systems | Houston, TX | Houston area | 2026-09-01 | [Apply](https://go.vansh.nyc/LX) |
+| 5 | Clorox | Data Analytics Intern (Part-time days) | Data / BI | Spring Hill, KS - USA | Houston area | 2026-12-17 | [Apply](https://clorox.wd1.myworkdayjobs.com/inviteclorox/job/spring-hill-ks---usa/data-analytics-intern--part-time-days-_jr24283) |
 | 6 | Constellation Energy | Powerfolio Data Analyst Intern | Data / BI | Houston, TX | Houston area | 2026-11-20 | [Apply](https://jobs.constellationenergy.com/jobs/143909?icims=1&lang=en-us) |
 | 7 | Vibrantz Technologies | Business Intelligence Intern | Data / BI | Houston, TX | Houston area | 2026-12-02 | [Apply](https://go.vansh.nyc/1Pb) |
 | 8 | AspenTech | Product Owner Intern - Product Management | Product | Houston, TX, Bedford, MA | Houston area | 2026-09-16 | [Apply](https://aspentech.wd5.myworkdayjobs.com/aspentech/job/Bedford-Massachusetts/Product-Owner-Intern---Product-Management----Summer-2027_R9471) |
@@ -29,4 +29,4 @@ Ranked by MIS role relevance, posting freshness, and location (Greater Houston, 
 | 19 | Businessolver | Product Manager Intern - Accounting Majors | Product | Remote in USA | US remote | 2026-12-09 | [Apply](https://businessolver.com/careers/openings?gh_jid=8360510) |
 | 20 | Ancestry | Product Manager Co-op - DNA to Family History - Bridges | Product | Remote in USA | US remote | 2026-11-25 | [Apply](https://ancestry.wd501.myworkdayjobs.com/Careers/job/Remote/Product-Manager-Co-op---DNA-to-Family-History--Bridges-_R003505) |
 
-*Generated 2026-12-20 20:22 UTC.*
+*Generated 2026-12-21 00:08 UTC.*
