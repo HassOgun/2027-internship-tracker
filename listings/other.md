@@ -1,4 +1,4 @@
-# Other (3939)
+# Other (3941)
 
 [← back to index](../README.md)
 
@@ -19,6 +19,8 @@
 | [BEUMER Group](https://go.vansh.nyc/27o) | AI Development Intern | Somerset, NJ | Winter | 2026-12-22 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Boise Cascade](https://go.vansh.nyc/275) | Data Integration Intern | Boise, ID | Summer | 2026-12-21 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Echo Neurotechnologies](https://go.vansh.nyc/27b) | Machine Learning Intern | San Francisco, CA | Summer | 2026-12-21 | 1 | vanshb03-2026, vanshb03-2027 |
+| [Lockheed Martin](https://go.vansh.nyc/27C) | AI Factory Apps Intern | Remote, United States | Summer | 2026-12-21 | 1 | vanshb03-2026, vanshb03-2027 |
+| [Precision Drilling Corporation](https://go.vansh.nyc/27B) | Software Engineering Intern | Nisku, Canada | Summer | 2026-12-21 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Port Authority NY NJ](https://go.vansh.nyc/26U) | Business & Data Analytics Intern | New York, NY | Summer | 2026-12-21 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Wallace Roberts & Todd](https://recruit.hirebridge.com/v3/jobs/jobdetails.aspx?cid=6205&jid=657353) | Architectural Intern - Full-Time | US-PA-Philadelphia |  | 2026-12-21 | 1 | dreamwork-2027 |
 | [The Wonderful Company](https://jobs.smartrecruiters.com/TheWonderfulCompany/744000168300968-wonderful-csr-internship-health-and-wellness-data-and-analytics?oga=true) | Wonderful CSR Internship, Health and Wellness Data and Analytics | Los Angeles, CA, United States |  | 2026-12-21 | 1 | dreamwork-2027 |
@@ -36,6 +38,7 @@
 | [State Street](https://statestreet.wd1.myworkdayjobs.com/global/job/Boston-Massachusetts/Software-Engineer-AI-Engineering--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-802460) | Software Engineer/AI Engineering, Technology Intern - Full-time Internship (Jan - June 2027) | Boston, Massachusetts; Quincy, Massachusetts |  | 2026-12-21 | 1 | dreamwork-2027 |
 | [Kimray](https://secure6.saashr.com/ta/6120308.careers?ShowJob=738864515) | IT Innovation Intern | Oklahoma City, OK, 73118, USA |  | 2026-12-21 | 1 | dreamwork-2027 |
 | [Motional](https://go.vansh.nyc/26E) | Engineer Intern, Infrastructure, Data Foundry | Pittsburgh, PA | Summer | 2026-12-21 | 1 | vanshb03-2026, vanshb03-2027 |
+| [Precision Drilling Corporation](https://go.vansh.nyc/27A) | Data Developer Intern | Calgary, Canada | Summer | 2026-12-21 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Kimray](https://secure6.saashr.com/ta/6120308.careers?ShowJob=738864516) | Product Management Intern | Oklahoma City, OK, 73118, USA |  | 2026-12-21 | 1 | dreamwork-2027 |
 | [Gdit](https://gdit.wd5.myworkdayjobs.com/External_Career_Site/job/USA-VA-Falls-Church/GDIT-Summer-Internship-Program---Summer-2027-Data-Analytics-Associate-Internship_RQ233985-1) | GDIT Summer Internship Program – Summer 2027 Data Analytics Associate Internship | USA VA Falls Church |  | 2026-12-21 | 1 | dreamwork-2027 |
 | [Timberline Construction](https://timberlineconstruction.isolvedhire.com/jobs/1925300) | Design Co-op | Mercantile Street, Worcester, MA, USA |  | 2026-12-21 | 1 | dreamwork-2027 |
@@ -3636,7 +3639,6 @@
 | [Campbell Soup Company](https://go.vansh.nyc/7K) | Data Engineer Intern, DA&AI Co-Op | Camden, NJ | Fall | 2026-08-21 | 123 | vanshb03-2026, vanshb03-2027 |
 | [Campbell Soup Company](https://go.vansh.nyc/7J) | Agentic AI Engineer Co-Op | Remote | Fall | 2026-08-21 | 123 | vanshb03-2026, vanshb03-2027 |
 | [DV Group](https://go.vansh.nyc/7B) | Software Engineer Intern, Commodities | New York, NY | Summer | 2026-08-21 | 123 | vanshb03-2026, vanshb03-2027 |
-| [Vertiv](https://go.vansh.nyc/7y) | Product Management Intern, MBA | Delaware, OH | Summer | 2026-08-21 | 123 | vanshb03-2026, vanshb03-2027 |
 | [Epic Games](https://go.vansh.nyc/7w) | Machine Learning Research Intern | Montreal, Canada | Summer | 2026-08-21 | 123 | vanshb03-2026, vanshb03-2027 |
 | [Atoms](https://go.vansh.nyc/7v) | ML PhD Software Engineer Intern | Multiple Locations Available | Winter | 2026-08-21 | 123 | vanshb03-2026, vanshb03-2027 |
 | [American Express](https://go.vansh.nyc/7u) | Product Management Intern, Global Merchant & Network Services | Phoenix, AZ | Summer | 2026-08-21 | 123 | vanshb03-2026, vanshb03-2027 |
