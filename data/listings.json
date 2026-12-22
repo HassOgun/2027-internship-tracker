@@ -1,5 +1,863 @@
 [
   {
+    "company_name": "Wawa",
+    "title": "Business Insights and Analytics Intern",
+    "url": "https://wawa.wd1.myworkdayjobs.com/careers/job/WAWA---Wawa-Inc---Corporate-Office/Finance-Internship_JR122357",
+    "locations": [
+      "Media, PA"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1795826809,
+    "date_updated": 1797941355,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Element Biosciences",
+    "title": "AI Intern",
+    "url": "https://job-boards.greenhouse.io/elementbiosciences/jobs/6293625004",
+    "locations": [
+      "San Diego, CA"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1797602279,
+    "date_updated": 1797935762,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "KLA",
+    "title": "Research Intern - High-Voltage Conditioning & Testing",
+    "url": "https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Research-Scientist-Intern_2643516",
+    "locations": [
+      "Milpitas, CA"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Hardware",
+    "date_posted": 1796083200,
+    "date_updated": 1797932881,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "BEUMER Group",
+    "title": "AI Development Intern",
+    "url": "https://go.vansh.nyc/27o",
+    "locations": [
+      "Somerset, NJ"
+    ],
+    "terms": [
+      "Winter"
+    ],
+    "category": "Other",
+    "date_posted": 1797897600,
+    "date_updated": 1797916088,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "TMRW Sports",
+    "title": "Technical Intern, AI & Business Solutions",
+    "url": "https://go.vansh.nyc/27n",
+    "locations": [
+      "Palm Beach Gardens, FL"
+    ],
+    "terms": [
+      "Winter"
+    ],
+    "category": "Other",
+    "date_posted": 1795120190,
+    "date_updated": 1797915903,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Insulet Corporation",
+    "title": "Software Development Engineer in Test Co-op",
+    "url": "https://go.vansh.nyc/fS",
+    "locations": [
+      "Acton, MA"
+    ],
+    "terms": [
+      "Winter"
+    ],
+    "category": "Other",
+    "date_posted": 1790640000,
+    "date_updated": 1797909346,
+    "active": false,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Cisco",
+    "title": "Software Consulting Engineer I Intern",
+    "url": "https://go.vansh.nyc/fX",
+    "locations": [
+      "Research Triangle Park, NC"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1790812800,
+    "date_updated": 1797909346,
+    "active": false,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "T-Mobile",
+    "title": "CSOC Intern",
+    "url": "https://go.vansh.nyc/27m",
+    "locations": [
+      "Bellevue, WA",
+      "Overland Park, KS",
+      "Frisco, TX"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1797721532,
+    "date_updated": 1797909061,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Bosch",
+    "title": "Foundation Models Intern, AI/ML",
+    "url": "https://go.vansh.nyc/27h",
+    "locations": [
+      "Sunnyvale, CA"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1797898439,
+    "date_updated": 1797908900,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Rolls-Royce Motorcars",
+    "title": "Software Engineer Co-op, Data/AI",
+    "url": "https://go.vansh.nyc/27i",
+    "locations": [
+      "Greenville, SC"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1797905704,
+    "date_updated": 1797908900,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Rolls-Royce Motorcars",
+    "title": "Production Digitalization Intern, Data/Computer Science",
+    "url": "https://go.vansh.nyc/27k",
+    "locations": [
+      "Woodruff, SC"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1797905706,
+    "date_updated": 1797908900,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Rolls-Royce Motorcars",
+    "title": "IT Innovation & Research Intern",
+    "url": "https://go.vansh.nyc/27l",
+    "locations": [
+      "Greenville, SC"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1797905711,
+    "date_updated": 1797908900,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Rolls-Royce Motorcars",
+    "title": "Production Digitalization Intern - Data / Computer Science",
+    "url": "https://jobs.bmwgroup.com/job/Woodruff-Production-Digitalization-(Data-Computer-Science)-Intern-(Summer-2027)-ID-83252/1463531833/?ats=successfactors",
+    "locations": [
+      "Woodruff, SC"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1797905706,
+    "date_updated": 1797905789,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Rolls-Royce Motorcars",
+    "title": "Software Engineer Co-op - Data/AI",
+    "url": "https://jobs.bmwgroup.com/job/Greenville-IT-Software-Engineer-(DataAI)-Co-Op-(Summer-2027)-Sout/1463133533/?ats=successfactors",
+    "locations": [
+      "Greenville, SC"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1797905704,
+    "date_updated": 1797905787,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Seagate Technology",
+    "title": "Ferroelectric Data Storage Modeling Intern",
+    "url": "https://seagatecareers.com/job/Bloomington-Summer-Intern-Ferroelectric-Data-Storage-Modeling-(PhD)-MN/1460317900/?ats=successfactors",
+    "locations": [
+      "Minnesota"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Hardware",
+    "date_posted": 1797905656,
+    "date_updated": 1797905783,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Rolls-Royce Motorcars",
+    "title": "Quality & Data Analytics Co-op",
+    "url": "https://jobs.bmwgroup.com/job/Spartanburg-Quality-&-Data-Analytics-Co-Op-(Summer-2027)-Sout/1463511533/?ats=successfactors",
+    "locations": [
+      "Spartanburg, SC"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1797905691,
+    "date_updated": 1797905777,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Seagate Technology",
+    "title": "Micromagnetic Modeler Intern - Advanced Data Storage, PhD",
+    "url": "https://seagatecareers.com/job/Bloomington-Summer-Intern-Advanced-Data-Storage-Micromagnetic-Modeler-(PhD)-MN/1460321900/?ats=successfactors",
+    "locations": [
+      "United States"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Hardware",
+    "date_posted": 1797905656,
+    "date_updated": 1797905771,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Seagate Technology",
+    "title": "Embedded Software Engineer Intern",
+    "url": "https://seagatecareers.com/job/Longmont-Embedded-Software-Engineer-(Bachelor's-Level,-Summer-2027-Intern)-CO-80501/1440885900/?ats=successfactors",
+    "locations": [
+      "Shakopee, MN",
+      "Longmont, CO"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Hardware",
+    "date_posted": 1797905652,
+    "date_updated": 1797905769,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Seagate Technology",
+    "title": "Advanced Media R&D Characterization and Recording Physicist Intern",
+    "url": "https://seagatecareers.com/job/Fremont-Intern,-Advanced-Media-R&D-Characterization-and-Recording-Physicist-CA-94536/1440191600/?ats=successfactors",
+    "locations": [
+      "Fremont, CA"
+    ],
+    "terms": [
+      "N/A"
+    ],
+    "category": "Hardware",
+    "date_posted": 1797905639,
+    "date_updated": 1797905766,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Seagate Technology",
+    "title": "Machine Learning Intern",
+    "url": "https://seagatecareers.com/job/DerryLondonderry-AI-Machine-Learning-Intern/1456355900/?ats=successfactors",
+    "locations": [
+      "Londonderry, UK"
+    ],
+    "terms": [
+      "Fall 2027"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1797905641,
+    "date_updated": 1797905762,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Seagate Technology",
+    "title": "Advanced Signal Processing and Embedded Engineer Intern",
+    "url": "https://seagatecareers.com/job/Shakopee-Intern-Advanced-Signal-Processing-and-Embedded-Engineer-MN/1454953700/?ats=successfactors",
+    "locations": [
+      "Shakopee, MN",
+      "Longmont, CO"
+    ],
+    "terms": [
+      "N/A"
+    ],
+    "category": "Hardware",
+    "date_posted": 1797905595,
+    "date_updated": 1797905761,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Rolls-Royce Motorcars",
+    "title": "Quality Systems Apex Co-op",
+    "url": "https://jobs.bmwgroup.com/job/Spartanburg-Quality-Systems-Apex-Co-Op-(Summer-2027)-Sout/1464099533/?ats=successfactors",
+    "locations": [
+      "Spartanburg, SC"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Software",
+    "date_posted": 1797905662,
+    "date_updated": 1797905756,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Seagate Technology",
+    "title": "Generative AI & Machine Learning Engineer Intern",
+    "url": "https://seagatecareers.com/job/Bloomington-Generative-AI-&-Machine-Learning-Engineering-Intern-(Summer-2027)-MN/1449487200/?ats=successfactors",
+    "locations": [
+      "United States"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1797905616,
+    "date_updated": 1797905753,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Seagate Technology",
+    "title": "NFT Optimization in Comsol Intern",
+    "url": "https://seagatecareers.com/job/Bloomington-NFT-Optimization-in-Comsol-Internship-Summer-2027-MN/1456870800/?ats=successfactors",
+    "locations": [
+      "United States"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Hardware",
+    "date_posted": 1797905606,
+    "date_updated": 1797905753,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Seagate Technology",
+    "title": "AFM Software and Data Analytics Development Intern",
+    "url": "https://seagatecareers.com/job/Bloomington-Summer-Intern-AFM-Software-and-Data-Analytics-Development-MN/1438719100/?ats=successfactors",
+    "locations": [
+      "United States"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Software",
+    "date_posted": 1797905652,
+    "date_updated": 1797905752,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Seagate Technology",
+    "title": "Physical Intelligence Engineer Intern",
+    "url": "https://seagatecareers.com/job/Shakopee-Physical-Intelligence-Engineering-Intern-Summer-2027-MN/1453520200/?ats=successfactors",
+    "locations": [
+      "Shakopee, MN"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1797905609,
+    "date_updated": 1797905752,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Seagate Technology",
+    "title": "Recording Subsystem Modeling and Optimization Intern",
+    "url": "https://seagatecareers.com/job/Bloomington-Recording-Subsystem-Modeling-and-Optimization-Internship-Summer-2027-MN/1456888500/?ats=successfactors",
+    "locations": [
+      "United States"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Hardware",
+    "date_posted": 1797905645,
+    "date_updated": 1797905751,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Seagate Technology",
+    "title": "Hardware Engineering Design Intern",
+    "url": "https://seagatecareers.com/job/Shakopee-Hardware-Engineering-Design-Summer-Internship-MN/1447935400/?ats=successfactors",
+    "locations": [
+      "Shakopee, MN"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Hardware",
+    "date_posted": 1797905653,
+    "date_updated": 1797905750,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Seagate Technology",
+    "title": "Software Engineer Intern - Edge Engineering, Client Software",
+    "url": "https://seagatecareers.com/job/Fremont-Software-Engineering-Summer-2027-Intern-Edge-Engineering-Client-Software-CA-94536/1457786400/?ats=successfactors",
+    "locations": [
+      "Bloomington, MN",
+      "Fremont, CA",
+      "Shakopee, MN",
+      "Remote in USA",
+      "Longmont, CO",
+      "Edina, MN"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Software",
+    "date_posted": 1797905635,
+    "date_updated": 1797905750,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Seagate Technology",
+    "title": "Device Physics Intern",
+    "url": "https://seagatecareers.com/job/Bloomington-Device-Physics-Summer-Intern-(PhD)-MN/1442391800/?ats=successfactors",
+    "locations": [
+      "Bloomington, MN"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Hardware",
+    "date_posted": 1797905634,
+    "date_updated": 1797905744,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Seagate Technology",
+    "title": "Semiconductor Equipment Engineering Intern",
+    "url": "https://seagatecareers.com/job/Bloomington-Semiconductor-Equipment-Engineering-Summer-Intern-MN/1459002600/?ats=successfactors",
+    "locations": [
+      "United States"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1797905606,
+    "date_updated": 1797905738,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Rolls-Royce Motorcars",
+    "title": "IT Innovation & Research Intern - Summer 2027",
+    "url": "https://jobs.bmwgroup.com/job/Greenville-IT-Innovation-&-Research-Intern-(Summer-2027)-Sout/1463127333/?ats=successfactors",
+    "locations": [
+      "Greenville, SC"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1797905711,
+    "date_updated": 1797905718,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Rolls-Royce Motorcars",
+    "title": "Digitalization Software Developer Intern",
+    "url": "https://jobs.bmwgroup.com/job/Woodruff-Digitalization-Software-Developer-Intern-(Summer-2027)-ID-83252/1463551533/?ats=successfactors",
+    "locations": [
+      "Woodruff, SC"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Software",
+    "date_posted": 1797905705,
+    "date_updated": 1797905718,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Seagate Technology",
+    "title": "Summer Intern - GPU-Accelerated Atomistic Magnetic Modeling",
+    "url": "https://seagatecareers.com/job/Bloomington-Summer-Intern-GPU-Accelerated-Atomistic-Magnetic-Modeling-(PhD)-MN/1460325700/?ats=successfactors",
+    "locations": [
+      "United States"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Software",
+    "date_posted": 1797905657,
+    "date_updated": 1797905718,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Rolls-Royce Motorcars",
+    "title": "E/E Analysis Co-op",
+    "url": "https://jobs.bmwgroup.com/job/Greer-EE-Analysis-Co-op,-Summer-2027-Sout/1463607133/?ats=successfactors",
+    "locations": [
+      "Spartanburg, SC"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Hardware",
+    "date_posted": 1797905688,
+    "date_updated": 1797905718,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Seagate Technology",
+    "title": "Embedded Software Engineering Intern",
+    "url": "https://seagatecareers.com/job/Longmont-Embedded-Software-Engineering-Intern-CO-80501/1440878400/?ats=successfactors",
+    "locations": [
+      "Shakopee, MN",
+      "Longmont, CO"
+    ],
+    "terms": [
+      "N/A"
+    ],
+    "category": "Hardware",
+    "date_posted": 1797905639,
+    "date_updated": 1797905718,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Seagate Technology",
+    "title": "Research Intern - ML and Security",
+    "url": "https://seagatecareers.com/job/Shakopee-Research-Intern-(Summer-2027),-ML-and-Security-MN/1439286800/?ats=successfactors",
+    "locations": [
+      "Shakopee, MN"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1797905651,
+    "date_updated": 1797905718,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Seagate Technology",
+    "title": "Manufacturing Execution Systems Intern",
+    "url": "https://seagatecareers.com/job/DerryLondonderry-Manufacturing-Execution-Systems-Intern/1456793500/?ats=successfactors",
+    "locations": [
+      "Londonderry, UK"
+    ],
+    "terms": [
+      "Fall 2027"
+    ],
+    "category": "Software",
+    "date_posted": 1797905626,
+    "date_updated": 1797905718,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Seagate Technology",
+    "title": "IT Intern",
+    "url": "https://seagatecareers.com/job/DerryLondonderry-IT-Intern/1457092000/?ats=successfactors",
+    "locations": [
+      "Londonderry, UK"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Software",
+    "date_posted": 1797905608,
+    "date_updated": 1797905718,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Seagate Technology",
+    "title": "Reader Characterization Intern",
+    "url": "https://seagatecareers.com/job/Bloomington-Reader-Characterization-Intern-Summer-2027-MN/1443691900/?ats=successfactors",
+    "locations": [
+      "United States"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Hardware",
+    "date_posted": 1797905629,
+    "date_updated": 1797905718,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Seagate Technology",
+    "title": "Engineering Intern - Technical Storage Product Analysis",
+    "url": "https://seagatecareers.com/job/Shakopee-Engineering-Intern-Technical-Storage-Product-Analysis-(Summer-2027)-MN/1458316600/?ats=successfactors",
+    "locations": [
+      "Shakopee, MN",
+      "Longmont, CO"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Hardware",
+    "date_posted": 1797905607,
+    "date_updated": 1797905718,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Seagate Technology",
+    "title": "Physical Intelligence Engineering Intern",
+    "url": "https://seagatecareers.com/job/Shakopee-Physical-Intelligence-Engineering-Intern-Summer-2027-MN/1453519900/?ats=successfactors",
+    "locations": [
+      "Shakopee, MN"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1797905608,
+    "date_updated": 1797905718,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Seagate Technology",
+    "title": "Research & Development Intern - Maths & Physics",
+    "url": "https://seagatecareers.com/job/DerryLondonderry-Research-&-Development-Intern-(Maths-&-Physics)/1457091600/?ats=successfactors",
+    "locations": [
+      "Londonderry, UK"
+    ],
+    "terms": [
+      "Fall 2027"
+    ],
+    "category": "Hardware",
+    "date_posted": 1797905612,
+    "date_updated": 1797905718,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Bosch Home Comfort",
+    "title": "AI/ML: Foundation Models Intern",
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168328399",
+    "locations": [
+      "Sunnyvale, CA"
+    ],
+    "terms": [
+      "N/A"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1797898439,
+    "date_updated": 1797905532,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
     "company_name": "Cisco",
     "title": "Site Reliability Engineer I Intern",
     "url": "https://go.vansh.nyc/27g",
@@ -2919,7 +3777,7 @@
     ]
   },
   {
-    "company_name": "Indiana Department of Correction",
+    "company_name": "Indiana Department of Health",
     "title": "Governor's Intern, Office of Data and Analytics",
     "url": "https://go.vansh.nyc/26s",
     "locations": [
@@ -7446,7 +8304,7 @@
     "category": "Hardware",
     "date_posted": 1797622970,
     "date_updated": 1797623128,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -11508,7 +12366,7 @@
     "category": "Software",
     "date_posted": 1797542682,
     "date_updated": 1797550921,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -12480,7 +13338,7 @@
     "category": "Software",
     "date_posted": 1797465600,
     "date_updated": 1797535261,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026",
@@ -28566,7 +29424,7 @@
     "category": "Software",
     "date_posted": 1797206400,
     "date_updated": 1797289718,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026",
@@ -29998,7 +30856,7 @@
     "category": "Software",
     "date_posted": 1797206400,
     "date_updated": 1797264560,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026",
@@ -30581,7 +31439,7 @@
     "category": "Software",
     "date_posted": 1797206400,
     "date_updated": 1797260981,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026",
@@ -31515,44 +32373,6 @@
     "url": "https://ag.wd3.myworkdayjobs.com/airbus/job/Wichita-KS/Long-term-Internship---Engineering-Applications-Developer_JR10458337",
     "locations": [
       "Wichita, KS"
-    ],
-    "terms": [
-      "Not specified"
-    ],
-    "category": "Software Engineering",
-    "date_posted": 1797206400,
-    "date_updated": 1797206400,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "applyguy-2027"
-    ]
-  },
-  {
-    "company_name": "Baxter",
-    "title": "Intern - Software Systems Engineer",
-    "url": "https://baxter.wd1.myworkdayjobs.com/baxter/job/Raleigh-North-Carolina/Intern---Software-Systems-Engineer_JR-214592-1",
-    "locations": [
-      "Raleigh, NC"
-    ],
-    "terms": [
-      "Not specified"
-    ],
-    "category": "Software Engineering",
-    "date_posted": 1797206400,
-    "date_updated": 1797206400,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "applyguy-2027"
-    ]
-  },
-  {
-    "company_name": "Baxter",
-    "title": "Intern, R&D Software",
-    "url": "https://baxter.wd1.myworkdayjobs.com/baxter/job/Raleigh-North-Carolina/Intern--R-D-Software_JR-214588-1",
-    "locations": [
-      "Raleigh, NC"
     ],
     "terms": [
       "Not specified"
@@ -32834,7 +33654,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1796947200,
     "date_updated": 1797041412,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -38151,7 +38971,7 @@
     "category": "Hardware",
     "date_posted": 1796945421,
     "date_updated": 1796945599,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026",
@@ -52215,7 +53035,7 @@
     "category": "Hardware",
     "date_posted": 1790000121,
     "date_updated": 1796552491,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -76223,7 +77043,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1794787200,
     "date_updated": 1795830914,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -102345,7 +103165,7 @@
     "category": "Hardware",
     "date_posted": 1795098000,
     "date_updated": 1795101180,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -121781,7 +122601,7 @@
     "category": "Hardware",
     "date_posted": 1794411060,
     "date_updated": 1794439103,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -193834,46 +194654,6 @@
     ]
   },
   {
-    "company_name": "Insulet Corporation",
-    "title": "Software Development Engineer in Test Co-op",
-    "url": "https://go.vansh.nyc/fS",
-    "locations": [
-      "Acton, MA"
-    ],
-    "terms": [
-      "Winter"
-    ],
-    "category": "Other",
-    "date_posted": 1790640000,
-    "date_updated": 1792731778,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
-    "company_name": "Cisco",
-    "title": "Software Consulting Engineer I Intern",
-    "url": "https://go.vansh.nyc/fX",
-    "locations": [
-      "Research Triangle Park, NC"
-    ],
-    "terms": [
-      "Summer"
-    ],
-    "category": "Other",
-    "date_posted": 1790812800,
-    "date_updated": 1792731778,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
     "company_name": "Election Systems & Software",
     "title": "DevOps Intern",
     "url": "https://go.vansh.nyc/fY",
@@ -210227,7 +211007,7 @@
     "category": "Software",
     "date_posted": 1792159776,
     "date_updated": 1792159954,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -210303,7 +211083,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1792108800,
     "date_updated": 1792159922,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -220030,7 +220810,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1791504000,
     "date_updated": 1791594721,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -240826,7 +241606,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1790806993,
     "date_updated": 1790808041,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -254801,7 +255581,7 @@
     "category": "Software",
     "date_posted": 1790029561,
     "date_updated": 1790040061,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -289075,7 +289855,7 @@
   {
     "company_name": "Trimble",
     "title": "Product Management Intern",
-    "url": "https://trimble.wd1.myworkdayjobs.com/trimblecareers/job/US---CO-Westminster/Product-Management-Intern_R58192-1",
+    "url": "https://trimble.wd1.myworkdayjobs.com/trimblecareers/job/US---CO-Westminster/Product-Management-Intern_R58296",
     "locations": [
       "Westminster, CO",
       "San Diego, CA"
@@ -298877,7 +299657,7 @@
     "category": "Software",
     "date_posted": 1788393600,
     "date_updated": 1788490875,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -336067,7 +336847,7 @@
     "category": "Product",
     "date_posted": 1787146371,
     "date_updated": 1787146381,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -337888,7 +338668,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1783158871,
     "date_updated": 1787055486,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -348384,7 +349164,7 @@
     "category": "Software",
     "date_posted": 1786141805,
     "date_updated": 1786143233,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -361202,7 +361982,7 @@
     "category": "Software",
     "date_posted": 1785276728,
     "date_updated": 1785279486,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -373224,7 +374004,7 @@
     "category": "Quant",
     "date_posted": 1783980952,
     "date_updated": 1783981441,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026",
