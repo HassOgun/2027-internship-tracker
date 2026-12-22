@@ -1,4 +1,4 @@
-# Other (3956)
+# Other (3955)
 
 [← back to index](../README.md)
 
@@ -8,6 +8,7 @@
 | [Rolls-Royce Motorcars](https://go.vansh.nyc/27k) | Production Digitalization Intern, Data/Computer Science | Woodruff, SC | Summer | 2026-12-22 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Rolls-Royce Motorcars](https://go.vansh.nyc/27i) | Software Engineer Co-op, Data/AI | Greenville, SC | Summer | 2026-12-22 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Bosch](https://go.vansh.nyc/27h) | Foundation Models Intern, AI/ML | Sunnyvale, CA | Summer | 2026-12-22 | 0 | vanshb03-2026, vanshb03-2027 |
+| [Kodiak Robotics](https://go.vansh.nyc/27p) | Software Intern | Mountain View, CA | Summer | 2026-12-22 | 0 | vanshb03-2026, vanshb03-2027 |
 | [BEUMER Group](https://go.vansh.nyc/27o) | AI Development Intern | Somerset, NJ | Winter | 2026-12-22 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Boise Cascade](https://go.vansh.nyc/275) | Data Integration Intern | Boise, ID | Summer | 2026-12-21 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Echo Neurotechnologies](https://go.vansh.nyc/27b) | Machine Learning Intern | San Francisco, CA | Summer | 2026-12-21 | 1 | vanshb03-2026, vanshb03-2027 |
@@ -908,7 +909,6 @@
 | [Lanteris Space](https://go.vansh.nyc/1Wb) | Flight Software Engineering Intern | Palo Alto, CA | Summer | 2026-12-09 | 13 | vanshb03-2026, vanshb03-2027 |
 | [Kentucky Farm Bureau Mutual Ins Co](https://careers-kyfb.icims.com/jobs/2486/job?in_iframe=1) | Video Production Intern | Louisville, Kentucky, United States |  | 2026-12-09 | 13 | dreamwork-2027 |
 | [Businessolver](https://www.businessolver.com/careers/openings/?gh_jid=8360510) | Product Manager Internship, Accounting Majors (Remote) | Remote - United States |  | 2026-12-09 | 13 | dreamwork-2027 |
-| [Post Holdings](https://go.vansh.nyc/1Xl) | SAP Programming/ABAP Intern | Hopkins, MN | Summer | 2026-12-09 | 13 | vanshb03-2026, vanshb03-2027 |
 | [Bayesian Health](https://go.vansh.nyc/1W6) | Data Science Intern | Remote, United States | Summer | 2026-12-09 | 13 | vanshb03-2026, vanshb03-2027 |
 | [Bayesianhealth](https://jobs.ashbyhq.com/bayesianhealth/4fc0701b-2fd3-4ee0-b39a-04c15e93b269) | Data Science Intern | Remote |  | 2026-12-09 | 13 | dreamwork-2027 |
 | [Iridium](https://go.vansh.nyc/1W4) | Data Engineering Intern | Chandler, AZ | Summer | 2026-12-09 | 13 | vanshb03-2026, vanshb03-2027 |
@@ -2513,7 +2513,6 @@
 | [General Intuition & Medal](https://go.vansh.nyc/12T) | Technical Intern | New York, NY | Summer | 2026-10-31 | 52 | vanshb03-2026, vanshb03-2027 |
 | [IDEMIA](https://go.vansh.nyc/12V) | Cybersecurity Intern | Remote, United States | Summer | 2026-10-31 | 52 | vanshb03-2026, vanshb03-2027 |
 | [IDEMIA](https://go.vansh.nyc/12W) | Software Engineer Intern | Remote, United States | Summer | 2026-10-31 | 52 | vanshb03-2026, vanshb03-2027 |
-| [Instead](https://go.vansh.nyc/12Y) | Software Engineering Intern | San Francisco, CA | Summer | 2026-10-31 | 52 | vanshb03-2026, vanshb03-2027 |
 | [Intercontinental Exchange](https://go.vansh.nyc/131) | Software Engineering Intern, Java | Jacksonville, FL | Summer | 2026-10-31 | 52 | vanshb03-2026, vanshb03-2027 |
 | [Intercontinental Exchange](https://go.vansh.nyc/135) | Software Development Engineer in Test Intern | Atlanta, GA | Summer | 2026-10-31 | 52 | vanshb03-2026, vanshb03-2027 |
 | [Keenfinity](https://go.vansh.nyc/139) | Software Engineering Intern | Lincoln, NE | Summer | 2026-10-31 | 52 | vanshb03-2026, vanshb03-2027 |

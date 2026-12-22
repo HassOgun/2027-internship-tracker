@@ -1,5 +1,129 @@
 [
   {
+    "company_name": "Post Holdings",
+    "title": "SAP Programming/ABAP Intern",
+    "url": "https://go.vansh.nyc/1Xl",
+    "locations": [
+      "Hopkins, MN"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1796838840,
+    "date_updated": 1797954302,
+    "active": false,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Centrica",
+    "title": "Commercial Analyst Intern",
+    "url": "https://centrica.wd3.myworkdayjobs.com/Centrica/job/Reading/Commercial-Analyst-Summer-Intern_R0093720",
+    "locations": [
+      "United Kingdom"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1797897600,
+    "date_updated": 1797953619,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Centrica",
+    "title": "Technology Intern",
+    "url": "https://centrica.wd3.myworkdayjobs.com/Centrica/job/Reading/Technology-Summer-Intern_R0093714",
+    "locations": [
+      "Reading, UK"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Software",
+    "date_posted": 1797897600,
+    "date_updated": 1797953619,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "PNC Financial Services",
+    "title": "Technology Undergraduate Intern",
+    "url": "https://pnc.wd5.myworkdayjobs.com/External/job/PA---Pittsburgh-15222/Technology-Undergraduate-Intern_R244977-1",
+    "locations": [
+      "Cleveland, OH",
+      "Birmingham, AL",
+      "Dallas, TX",
+      "Pittsburgh, PA",
+      "Phoenix, AZ",
+      "Denver, CO"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Software",
+    "date_posted": 1797897600,
+    "date_updated": 1797952360,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Kodiak Robotics",
+    "title": "Software Intern",
+    "url": "https://go.vansh.nyc/27p",
+    "locations": [
+      "Mountain View, CA"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1797897600,
+    "date_updated": 1797948483,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Instead",
+    "title": "Software Engineering Intern",
+    "url": "https://go.vansh.nyc/12Y",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1793404800,
+    "date_updated": 1797945290,
+    "active": false,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
     "company_name": "Wawa",
     "title": "Business Insights and Analytics Intern",
     "url": "https://wawa.wd1.myworkdayjobs.com/careers/job/WAWA---Wawa-Inc---Corporate-Office/Finance-Internship_JR122357",
@@ -538,7 +662,7 @@
     "category": "Hardware",
     "date_posted": 1797905653,
     "date_updated": 1797905750,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -1396,7 +1520,7 @@
     "category": "Software",
     "date_posted": 1797896296,
     "date_updated": 1797896393,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026",
@@ -1417,7 +1541,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1797811200,
     "date_updated": 1797896342,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -9292,7 +9416,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1797607734,
     "date_updated": 1797607842,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -12366,7 +12490,7 @@
     "category": "Software",
     "date_posted": 1797542682,
     "date_updated": 1797550921,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -29403,7 +29527,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1797206400,
     "date_updated": 1797289718,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026",
@@ -30877,7 +31001,7 @@
     "category": "Software",
     "date_posted": 1797206400,
     "date_updated": 1797264559,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -37592,26 +37716,6 @@
     ]
   },
   {
-    "company_name": "Post Holdings",
-    "title": "SAP Programming/ABAP Intern",
-    "url": "https://go.vansh.nyc/1Xl",
-    "locations": [
-      "Hopkins, MN"
-    ],
-    "terms": [
-      "Summer"
-    ],
-    "category": "Other",
-    "date_posted": 1796838840,
-    "date_updated": 1796947788,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
     "company_name": "Ralliant",
     "title": "Silicon Photonics Engineer Intern",
     "url": "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11317",
@@ -42486,7 +42590,7 @@
     "category": "Hardware",
     "date_posted": 1796847819,
     "date_updated": 1796859543,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -42505,7 +42609,7 @@
     "category": "Hardware",
     "date_posted": 1796846711,
     "date_updated": 1796859543,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -52385,6 +52489,25 @@
     ]
   },
   {
+    "company_name": "Microsoft",
+    "title": "Software Engineer: Intern Opportunities for University Students, CoreAI, Redmond, WA",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557114913",
+    "locations": [
+      "United States, Washington, Redmond"
+    ],
+    "terms": [
+      "Not specified"
+    ],
+    "category": "Software Engineering",
+    "date_posted": 1796601600,
+    "date_updated": 1796601600,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "applyguy-2027"
+    ]
+  },
+  {
     "company_name": "Pinterest",
     "title": "Software Engineer Intern, AI Enablement (USA)",
     "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8443043",
@@ -57176,7 +57299,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1796398119,
     "date_updated": 1796398255,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -159925,26 +160048,6 @@
     ]
   },
   {
-    "company_name": "Instead",
-    "title": "Software Engineering Intern",
-    "url": "https://go.vansh.nyc/12Y",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "terms": [
-      "Summer"
-    ],
-    "category": "Other",
-    "date_posted": 1793404800,
-    "date_updated": 1793491587,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
     "company_name": "Intercontinental Exchange",
     "title": "Software Engineering Intern, Java",
     "url": "https://go.vansh.nyc/131",
@@ -224407,7 +224510,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1791417600,
     "date_updated": 1791471121,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -255581,7 +255684,7 @@
     "category": "Software",
     "date_posted": 1790029561,
     "date_updated": 1790040061,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -279168,7 +279271,7 @@
     "category": "Software",
     "date_posted": 1789164353,
     "date_updated": 1789164792,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -296381,7 +296484,7 @@
     "category": "Software",
     "date_posted": 1788480000,
     "date_updated": 1788560204,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -319190,7 +319293,7 @@
     "category": "Hardware",
     "date_posted": 1788134400,
     "date_updated": 1788209109,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -396389,7 +396492,7 @@
     "category": "Software",
     "date_posted": 1780478009,
     "date_updated": 1780478230,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
