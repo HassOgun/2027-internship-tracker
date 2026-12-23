@@ -1,9 +1,11 @@
-# Other (3951)
+# Other (3955)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [Nowadays](https://go.vansh.nyc/282) | Product Engineer Intern | San Francisco, CA | Winter | 2026-12-23 | 0 | vanshb03-2026, vanshb03-2027 |
+| [Kontoor Brands](https://go.vansh.nyc/280) | Information Security Intern | Greensboro, NC | Summer | 2026-12-23 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Encepta](https://go.vansh.nyc/27K) | Data Architecture Co-op | Burnaby, Canada | Winter | 2026-12-22 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Encepta](https://go.vansh.nyc/27J) | Software Developer Co-op | Burnaby, Canada | Winter | 2026-12-22 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Tapestry](https://go.vansh.nyc/27I) | Software Engineer Intern, Backend | New York, NY | Winter | 2026-12-22 | 1 | vanshb03-2026, vanshb03-2027 |
@@ -13,13 +15,19 @@
 | [T-Mobile](https://go.vansh.nyc/27G) | CyberSecurity Engineer Intern | Atlanta, GA | Summer | 2026-12-22 | 1 | vanshb03-2026, vanshb03-2027 |
 | [T-Mobile](https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-CyberSecurity-Engineer-Internship_REQ386505) | Summer 2027 CyberSecurity Engineer Internship | Atlanta, Georgia |  | 2026-12-22 | 1 | dreamwork-2027 |
 | [Uline](https://uline.wd1.myworkdayjobs.com/Uline_Careers/job/Pleasant-Prairie-WI/Database-Administrator-Internship---Summer-2027_R268538) | Database Administrator Internship - Summer 2027 | Pleasant Prairie, WI; Milwaukee, WI; Waukegan, IL; Glenview, IL; Kenosha, WI |  | 2026-12-22 | 1 | dreamwork-2027 |
+| [MIT Lincoln Laboratory](https://go.vansh.nyc/285) | Student-Applied AI Engineer Co-op, Group 11-80 | Lexington, MA | Winter | 2026-12-22 | 1 | vanshb03-2026, vanshb03-2027 |
+| [Robert Bosch LLC](https://go.vansh.nyc/284) | Software Engineering Intern, Agentic AI Platform | Sunnyvale, CA | Summer | 2026-12-22 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Bosch](https://go.vansh.nyc/27t) | Software Engineer Intern, Agentic AI Platform | Sunnyvale, CA | Summer | 2026-12-22 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Copart](https://copart.wd12.myworkdayjobs.com/Copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR113335) | Software Engineering Intern | Dallas, TX - Headquarters |  | 2026-12-22 | 1 | dreamwork-2027 |
+| [Capstone Research Corporation](https://go.vansh.nyc/283) | Software Engineer Intern | Colorado Springs, CO | Summer | 2026-12-22 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Ryder](https://ryder.wd5.myworkdayjobs.com/rydercareers/job/USA---Remote-FL/AI-Intern_R192323) | AI Intern | USA - Remote FL |  | 2026-12-22 | 1 | dreamwork-2027 |
 | [Rolls-Royce Motorcars](https://go.vansh.nyc/27l) | IT Innovation & Research Intern | Greenville, SC | Summer | 2026-12-22 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Rolls-Royce Motorcars](https://go.vansh.nyc/27k) | Production Digitalization Intern, Data/Computer Science | Woodruff, SC | Summer | 2026-12-22 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Rolls-Royce Motorcars](https://go.vansh.nyc/27i) | Software Engineer Co-op, Data/AI | Greenville, SC | Summer | 2026-12-22 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Bosch](https://go.vansh.nyc/27h) | Foundation Models Intern, AI/ML | Sunnyvale, CA | Summer | 2026-12-22 | 1 | vanshb03-2026, vanshb03-2027 |
+| [Medical Mutual of Ohio](https://go.vansh.nyc/27Z) | IT Intern | Cleveland, OH | Summer | 2026-12-22 | 1 | vanshb03-2026, vanshb03-2027 |
+| [Northwell Health](https://go.vansh.nyc/27X) | Software Engineer Intern, Urology | Lake Success, NY | Summer | 2026-12-22 | 1 | vanshb03-2026, vanshb03-2027 |
+| [Western Digital](https://go.vansh.nyc/27Y) | Information Technology Intern | San Jose, CA | Summer | 2026-12-22 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Leidos](https://go.vansh.nyc/27Q) | AI/Automation Development Intern, Assessment & Authorization | Remote, United States | Summer | 2026-12-22 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Illinois Tool Works](https://go.vansh.nyc/27R) | Software Development Intern | Remote, United States | Summer | 2026-12-22 | 1 | vanshb03-2026, vanshb03-2027 |
 | [TD Synnex](https://go.vansh.nyc/27S) | AI Pioneer Intern | Greenville, SC, Gilbert, AZ, Clearwater, FL | Summer | 2026-12-22 | 1 | vanshb03-2026, vanshb03-2027 |
@@ -40,8 +48,6 @@
 | [Airbnb](https://careers.airbnb.com/positions/8506861?gh_jid=8506861) | Data Science Intern, Guest & Host (PhD) | San Francisco, CA |  | 2026-12-21 | 2 | dreamwork-2027 |
 | [Takeda](https://go.vansh.nyc/27u) | Business Excellence Intern | Round Lake, IL | Summer | 2026-12-21 | 2 | vanshb03-2026, vanshb03-2027 |
 | [Acima](https://go.vansh.nyc/26J) | Cybersecurity Intern | Plano, TX | Summer | 2026-12-21 | 2 | vanshb03-2026, vanshb03-2027 |
-| [Henry Ford Health](https://go.vansh.nyc/26X) | College Data Analytics Intern | Troy, MI | Summer | 2026-12-21 | 2 | vanshb03-2026, vanshb03-2027 |
-| [Henry Ford Health](https://go.vansh.nyc/26P) | Data Analytics Intern | Troy, MI | Summer | 2026-12-21 | 2 | vanshb03-2026, vanshb03-2027 |
 | [Henry Ford Health](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017565686-2027-summer-college-intern-data-analytics-hybrid-in-troy-mi-health-alliance-plan?oga=true) | 2027 Summer College Intern Data Analytics (Hybrid in Troy, MI) - Health Alliance Plan | Troy, MI, United States |  | 2026-12-21 | 2 | dreamwork-2027 |
 | [T-Mobile](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Product-Manager--AI-Consumer-Services-Internship_REQ385137) | Summer 2027 Product Manager, AI Consumer Services Internship | Bellevue, Washington |  | 2026-12-21 | 2 | dreamwork-2027 |
 | [Henry Ford Health](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017564436-college-intern-product-operations-hybrid-in-troy-mi-health-alliance-plan?oga=true) | College Intern Product Operations (Hybrid in Troy, MI) - Health Alliance Plan | Troy, MI, United States |  | 2026-12-21 | 2 | dreamwork-2027 |
@@ -1124,7 +1130,6 @@
 | [I 3 Corps](https://go.vansh.nyc/1Sg) | Software Engineering Intern | Huntsville, AL | Summer | 2026-12-04 | 19 | vanshb03-2026, vanshb03-2027 |
 | [Invitation Homes](https://go.vansh.nyc/1Sb) | Software Engineering Intern | Dallas, TX | Summer | 2026-12-04 | 19 | vanshb03-2026, vanshb03-2027 |
 | [Amazon](https://go.vansh.nyc/1Sa) | Software Engineering Intern | San Francisco, CA | Summer | 2026-12-04 | 19 | vanshb03-2026, vanshb03-2027 |
-| [Capula](https://go.vansh.nyc/1S9) | Trading and Research Intern | New York, NY | Summer | 2026-12-04 | 19 | vanshb03-2026, vanshb03-2027 |
 | [Cantor Fitzgerald](https://go.vansh.nyc/1YL) | FPGA Technology Intern | New York, NY | Summer | 2026-12-03 | 20 | vanshb03-2026, vanshb03-2027 |
 | [Alexander Group](https://go.vansh.nyc/1ZU) | Associate Commercial Data Scientist Intern | New York, NY | Summer | 2026-12-03 | 20 | vanshb03-2026, vanshb03-2027 |
 | [STARKEY DE MÉXICO S.A. DE C.V.](https://go.vansh.nyc/1RF) | Systems Engineering Intern | Eden Prairie, MN | Summer | 2026-12-03 | 20 | vanshb03-2026, vanshb03-2027 |
@@ -2716,7 +2721,6 @@
 | [Skydio](https://go.vansh.nyc/BC) | Process Engineering Intern | San Mateo, CA | Summer | 2026-10-25 | 59 | vanshb03-2026, vanshb03-2027 |
 | [Skydio](https://go.vansh.nyc/BB) | Product Design Engineer Intern | San Mateo, CA | Summer | 2026-10-25 | 59 | vanshb03-2026, vanshb03-2027 |
 | [Skydio](https://go.vansh.nyc/BA) | Autonomy Engineer Intern, Computer Vision / Deep Learning | San Mateo, CA | Summer | 2026-10-25 | 59 | vanshb03-2026, vanshb03-2027 |
-| [Skydio](https://go.vansh.nyc/Bz) | Flight Test Intern | San Mateo, CA | Summer | 2026-10-25 | 59 | vanshb03-2026, vanshb03-2027 |
 | [Skydio](https://go.vansh.nyc/BL) | Autonomy Engineer Intern, Deep Learning / Computer Vision | San Mateo, CA | Summer | 2026-10-25 | 59 | vanshb03-2026, vanshb03-2027 |
 | [Hook Music](https://go.vansh.nyc/BV) | Data Intern | New York, NY | Summer | 2026-10-24 | 60 | vanshb03-2026, vanshb03-2027 |
 | [Adobe](https://go.vansh.nyc/BO) | Machine Learning Engineer Intern | San Jose, CA, Waltham, MA, San Francisco, CA, Austin, TX, Seattle, WA, Lehi, UT, New York, NY | Summer | 2026-10-24 | 60 | vanshb03-2026, vanshb03-2027 |
