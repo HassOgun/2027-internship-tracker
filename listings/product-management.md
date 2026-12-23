@@ -1,4 +1,4 @@
-# Product Management (315)
+# Product Management (314)
 
 [← back to index](../README.md)
 
@@ -104,7 +104,6 @@
 | [Arch Capital Group](https://archgroup.wd1.myworkdayjobs.com/careers/job/Greensboro-NC-United-States-of-America/Digital-Product-Management-Intern_R26_1134) | Digital Product Management Intern | Greensboro, NC | Summer 2027 | 2026-12-02 | 21 | simplify-2026 |
 | [Veradigm](https://veradigm.wd12.myworkdayjobs.com/vr/job/Raleigh-NC/Product-Management-Intern---Payerpath_JR11252) | Product Management Intern - Payerpath | Raleigh, NC | Not specified | 2026-12-02 | 21 | applyguy-2027 |
 | [Podium](https://job-boards.greenhouse.io/podium81/jobs/8395930) | Product Intern | Lehi, UT | Spring 2027, Summer 2027 | 2026-12-01 | 22 | simplify-2026 |
-| [United Educators](https://www.ue.org/about-ue/careers/job-openings?gh_jid=5313569007) | Product Management Intern | Bethesda, MD | N/A | 2026-12-01 | 22 | simplify-2026 |
 | [Insulet](https://insulet.wd5.myworkdayjobs.com/insuletcareers/job/US---Massachusetts/Intern--Product-Management--June---August-2027--Hybrid-_REQ-2026-18170) | Product Management Intern | Massachusetts | Summer 2027 | 2026-12-01 | 22 | simplify-2026 |
 | [Veradigm](https://veradigm.wd12.myworkdayjobs.com/VR/job/Raleigh-NC/Product-Management-Intern---Payerpath_JR11252) | Product Management Intern | Raleigh, NC | Spring 2027 | 2026-12-01 | 22 | simplify-2026 |
 | [Lennox International](https://uscareers-lennox.icims.com/jobs/59838/product-management-intern/job) | Product Management Intern | Richardson, TX | N/A | 2026-12-01 | 22 | simplify-2026, applyguy-2027 |
@@ -136,7 +135,7 @@
 | [Illumio](https://jobs.ashbyhq.com/illumio/1dbbc51c-ede6-4067-98df-9e4d9d06f6d3/application?embed=true) | Product Manager Intern | Sunnyvale, CA | Summer 2027 | 2026-11-23 | 30 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Illumio](https://jobs.ashbyhq.com/illumio/96759634-4161-4931-9cf3-5933035be101/application?embed=true) | Product Management Intern - Solution Economics | Sunnyvale, CA | Summer 2027 | 2026-11-23 | 30 | simplify-2026 |
 | [Illumio](https://jobs.ashbyhq.com/illumio/37c87203-d74b-40f9-8ce6-30559f1594af/application?embed=true) | Technical Product Management Intern | Sunnyvale, CA | Summer 2027 | 2026-11-23 | 30 | simplify-2026, vanshb03-2026, vanshb03-2027 |
-| [Electric Power Engineers](https://careers-epeconsulting.icims.com/jobs/2449/product-management-intern/job) | Product Management Intern | Austin, TX | Summer 2026 | 2026-11-23 | 30 | simplify-2026, vanshb03-2026, vanshb03-2027, applyguy-2027 |
+| [Electric Power Engineers](https://careers-epeconsulting.icims.com/jobs/2449/job?mobile=true&needsRedirect=false) | Product Management Intern | Austin, TX | Summer 2026 | 2026-11-23 | 30 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [First Resonance](https://jobs.ashbyhq.com/first-resonance/56d901c8-ad63-4206-b5cb-b5691585b741/application?embed=true) | Product Management Intern | El Segundo, CA | Summer 2027 | 2026-11-23 | 30 | simplify-2026 |
 | [VanEck](https://vaneck.rec.pro.ukg.net/VAN1502VEAC/JobBoard/9158c56d-61c9-447f-98b1-4ba0b04ca31d/OpportunityDetail?opportunityId=185d986f-8f9f-40ac-bf05-a26e3aa02f9e) | ETF Product Intern | NYC | Summer 2026 | 2026-11-20 | 33 | simplify-2026 |
 | [iCapital Network](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8944694002) | Product Management Intern | NYC | Summer 2027 | 2026-11-20 | 33 | simplify-2026 |
