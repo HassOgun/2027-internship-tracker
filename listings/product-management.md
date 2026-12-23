@@ -5,6 +5,7 @@
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
 | [INNIO](https://jobs.jobvite.com/innio/job/oJHfBfw0?nl=1&nl=1&fr=false) | Product Management Intern | Waukesha, WI | Summer 2027 | 2026-12-23 | 0 | simplify-2026 |
+| [tarte cosmetics](https://apply.workable.com/j/5A398C1AC3) | Summer 2027 Product Development Internship | New York City, NY | Summer 2027 | 2026-12-23 | 0 | applyguy-2027 |
 | [Gaig](https://gaig.wd1.myworkdayjobs.com/gaig_external/job/Cincinnati-OH-USA/Product-Management-Intern--Summer-2027-_R10018) | Product Management Intern (Summer 2027) | Cincinnati, OH | Summer 2027 | 2026-12-22 | 1 | applyguy-2027 |
 | [Henry Ford Health](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017564436) | Product Operations Intern - Government Products | Remote in USA, Troy, MI | Summer 2027 | 2026-12-21 | 2 | simplify-2026 |
 | [SharkNinja](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4731398006) | Product Development Intern | Needham, MA | Summer 2027 | 2026-12-21 | 2 | simplify-2026 |
@@ -85,7 +86,6 @@
 | [Raveaerospace](https://apply.workable.com/raveaerospace/j/3DB5554B06/) | Intern - Product Management | Brea, CA | Not specified | 2026-12-08 | 15 | applyguy-2027 |
 | [NVIDIA](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Nemotron---Summer-2027_JR2030440) | Product Management MBA Intern | Canada, Santa Clara, CA, United States | Summer 2027 | 2026-12-07 | 16 | simplify-2026 |
 | [Aireon](https://careers-aireon.icims.com/jobs/5358/product-management-internship-%e2%80%93-summer-2027%e2%80%af/job) | Product Management Internship &ndash; Summer 2027 | McLean, VA | Summer 2027 | 2026-12-07 | 16 | applyguy-2027 |
-| [FieldPulse](https://ats.rippling.com/fieldpulse/jobs/687b0e5c-fa21-41e4-bc28-a61d801329f3) | AI Product Manager Internship | Dallas, TX | Not specified | 2026-12-07 | 16 | applyguy-2027 |
 | [Iridium Communications Inc.](https://careers-iridium.icims.com/jobs/5358/product-management-internship-%e2%80%93-summer-2027%e2%80%af/job) | Product Management Internship &ndash; Summer 2027 | McLean, VA | Summer 2027 | 2026-12-07 | 16 | applyguy-2027 |
 | [Iheartmedia](https://iheartmedia.wd5.myworkdayjobs.com/external_ihm/job/New-York-NY-55th-St/Digital-Product-Management-Intern_Req39758-3) | Digital Product Management Intern | New York City, NY | Not specified | 2026-12-05 | 18 | applyguy-2027 |
 | [Tanium](https://job-boards.greenhouse.io/tanium/jobs/8181019) | Product Management Intern | Durham, NC, Walnut Creek, CA, Bellevue, WA, Addison, TX | Summer 2027 | 2026-12-04 | 19 | simplify-2026 |
