@@ -1,15 +1,15 @@
-# MIS Internship Top 20 — 2026-12-22
+# MIS Internship Top 20 — 2026-12-23
 
 Ranked by MIS role relevance, posting freshness, and location (Greater Houston, US remote, other Texas, then nationwide).
 
 > Verify application status, graduation-date eligibility, internship term, and remote-work restrictions on the employer site. Unknown posting dates receive no freshness bonus.
 
-**20 matches selected** from 724 relevant active records (before recommendation deduplication).
+**20 matches selected** from 720 relevant active records (before recommendation deduplication).
 
 | # | Company | Role | Category | Location | Location status | Posted | Apply |
 |---|---|---|---|---|---|---|---|
-| 1 | ConocoPhillips | Information Technology Intern | IT / Information Systems | Bartlesville, OK, Houston, TX, Anchorage, AK | Houston area | 2026-12-08 | [Apply](https://go.vansh.nyc/1UQ) |
-| 2 | Vallourec | Supply Chain Planning & Business Intelligence Intern | Data / BI | Houston, TX | Houston area | 2026-12-22 | [Apply](https://recruiting.ultipro.com/VMS1001VMS/JobBoard/9388a390-4cce-4189-9528-ced5c42967a6/OpportunityDetail?opportunityId=a035e5a8-6884-4478-8d10-10c9497cfa42) |
+| 1 | Vallourec | Supply Chain Planning & Business Intelligence Intern | Data / BI | Houston, TX | Houston area | 2026-12-22 | [Apply](https://recruiting.ultipro.com/VMS1001VMS/JobBoard/9388a390-4cce-4189-9528-ced5c42967a6/OpportunityDetail?opportunityId=a035e5a8-6884-4478-8d10-10c9497cfa42) |
+| 2 | ConocoPhillips | Information Technology Intern | IT / Information Systems | Bartlesville, OK, Houston, TX, Anchorage, AK | Houston area | 2026-12-08 | [Apply](https://go.vansh.nyc/1UQ) |
 | 3 | Group 1 Automotive | IT Intern | IT / Information Systems | Houston, TX | Houston area | 2026-11-07 | [Apply](https://go.vansh.nyc/1ms) |
 | 4 | Kinder Morgan | Information Technology Intern - Application Development | IT / Information Systems | Houston, TX | Houston area | 2026-09-01 | [Apply](https://careers.kindermorgan.com/jobs/6032?icims=1) |
 | 5 | Kinder Morgan | Information Technology Intern, Application Development | IT / Information Systems | Houston, TX | Houston area | 2026-09-01 | [Apply](https://go.vansh.nyc/LX) |
@@ -26,7 +26,7 @@ Ranked by MIS role relevance, posting freshness, and location (Greater Houston, 
 | 16 | CareSource | AI Healthcare Operations Intern | Operations / Transformation | Remote in USA | US remote | 2026-12-16 | [Apply](https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---AI-Healthcare-Operations_R14126) |
 | 17 | Centene Corporation | Undergraduate Data Analyst Intern | Data / BI | Remote, United States | US remote | 2026-12-01 | [Apply](https://go.vansh.nyc/1O9) |
 | 18 | Lifeway | Summer Internship - Business Intelligence | Data / BI | Remote in USA | US remote | 2026-11-23 | [Apply](https://hq-lifeway.icims.com/jobs/27218/job?mobile=true&needsRedirect=false) |
-| 19 | Akamai Technologies | Product Management Intern | Product | Remote in USA | US remote | 2026-12-15 | [Apply](https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4888) |
-| 20 | Bask Health | Product Operations Intern | Operations / Transformation | Remote in USA | US remote | 2026-11-11 | [Apply](https://apply.workable.com/bask-health-1/j/69C7B282BF/apply) |
+| 19 | Bask Health | Product Operations Intern | Operations / Transformation | Remote in USA | US remote | 2026-11-11 | [Apply](https://apply.workable.com/bask-health-1/j/69C7B282BF/apply) |
+| 20 | Akamai Technologies | Product Management Intern | Product | Remote in USA | US remote | 2026-12-15 | [Apply](https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4888) |
 
-*Generated 2026-12-22 21:43 UTC.*
+*Generated 2026-12-23 00:59 UTC.*
