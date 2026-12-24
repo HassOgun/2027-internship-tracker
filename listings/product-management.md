@@ -1,4 +1,4 @@
-# Product Management (316)
+# Product Management (315)
 
 [← back to index](../README.md)
 
@@ -133,7 +133,6 @@
 | [Whitecap](https://whitecap.wd1.myworkdayjobs.com/careers/job/Atlanta_30360/Corporate-Intern---Product-Strategy-Category-Management_WCJR-036680) | Corporate Intern - Product Strategy/Category Management | Atlanta_30360 | Not specified | 2026-11-25 | 29 | applyguy-2027 |
 | [Intuitive Surgical](https://jobs.smartrecruiters.com/Intuitive/744000163546809) | Product Management MBA Intern | Sunnyvale, CA | Summer 2027 | 2026-11-24 | 30 | simplify-2026 |
 | [Fanatics](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4519886009) | Product Management Intern - Card Tech | NYC | Summer 2027 | 2026-11-24 | 30 | simplify-2026 |
-| [Fanatics Collectibles](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4519886009) | Summer 2027 Internship - Product Management Intern, Card Tech | New York City, NY | Summer 2027 | 2026-11-24 | 30 | applyguy-2027 |
 | [HighTower Advisors](https://jobs.dayforcehcm.com/en-US/hightower/CANDIDATEPORTAL/jobs/9294) | Advisor Products and Enablement Intern | Chicago, IL | Summer 2027 | 2026-11-23 | 31 | simplify-2026 |
 | [Illumio](https://jobs.ashbyhq.com/illumio/1dbbc51c-ede6-4067-98df-9e4d9d06f6d3/application?embed=true) | Product Manager Intern | Sunnyvale, CA | Summer 2027 | 2026-11-23 | 31 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Illumio](https://jobs.ashbyhq.com/illumio/96759634-4161-4931-9cf3-5933035be101/application?embed=true) | Product Management Intern - Solution Economics | Sunnyvale, CA | Summer 2027 | 2026-11-23 | 31 | simplify-2026 |

@@ -29,4 +29,4 @@ Ranked by MIS role relevance, posting freshness, and location (Greater Houston, 
 | 19 | CareSource | AI Healthcare Operations Intern | Operations / Transformation | Remote in USA | US remote | 2026-12-16 | [Apply](https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---AI-Healthcare-Operations_R14126) |
 | 20 | Bask Health | Product Operations Intern | Operations / Transformation | Remote in USA | US remote | 2026-11-11 | [Apply](https://apply.workable.com/bask-health-1/j/69C7B282BF/apply) |
 
-*Generated 2026-12-24 12:50 UTC.*
+*Generated 2026-12-24 16:00 UTC.*

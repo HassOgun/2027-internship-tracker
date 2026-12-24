@@ -7,6 +7,7 @@
 | [ByteDance](https://go.vansh.nyc/28L) | Software Engineer Project Intern, AI Agent Security | San Jose, CA | Summer | 2026-12-24 | 0 | vanshb03-2026, vanshb03-2027 |
 | [PCL Construction](https://go.vansh.nyc/28x) | Student AI Developer Intern | Edmonton, Canada | Summer | 2026-12-23 | 1 | vanshb03-2026, vanshb03-2027 |
 | [OceanX](https://go.vansh.nyc/28G) | Data & AI Intern | New York, NY | Summer | 2026-12-23 | 1 | vanshb03-2026, vanshb03-2027 |
+| [Zions Bancorporation](https://go.vansh.nyc/28N) | Software Engineer Intern | Midvale, UT | Summer | 2026-12-23 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Kepler Communications Inc.](https://go.vansh.nyc/28w) | Guidance, Navigation and Control (GNC) Software Intern | Toronto, Canada | Summer | 2026-12-23 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Port Authority NY NJ](https://go.vansh.nyc/28q) | Roadside Tolling and Data Analytics Intern | New York, NY | Summer | 2026-12-23 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Wavestone](https://go.vansh.nyc/28y) | Undergraduate Cybersecurity Intern | Pittsburgh, PA | Summer | 2026-12-23 | 1 | vanshb03-2026, vanshb03-2027 |
@@ -404,7 +405,6 @@
 | [WEG Electric Corp](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4741273) | Product Management Intern | Duluth, GA |  | 2026-12-18 | 6 | dreamwork-2027, applyguy-2027 |
 | [Thenewyorktimes](https://boards.greenhouse.io/thenewyorktimes/jobs/4765079005) | Cybersecurity Intern | New York, NY |  | 2026-12-18 | 6 | dreamwork-2027 |
 | [Lozier](https://lozier.wd5.myworkdayjobs.com/lozier_careers/job/omaha-ne/enterprise-analytics-intern--summer-2027-_jr103420) | Enterprise Analytics Intern (Summer 2027) | Omaha NE Main |  | 2026-12-18 | 6 | dreamwork-2027 |
-| [Prosper Global](https://go.vansh.nyc/249) | Geospatial Analytics & Mapping Intern | Remote, United States | Winter | 2026-12-18 | 6 | vanshb03-2026, vanshb03-2027 |
 | [Lee Enterprises](https://jobs.dayforcehcm.com/leeenterprises/candidateportal/jobs/31643) | Visual Journalist-Summer Internship, St. Louis Post-Dispatch | St. Louis, MO, USA |  | 2026-12-18 | 6 | dreamwork-2027 |
 | [Lee Enterprises](https://jobs.dayforcehcm.com/leeenterprises/candidateportal/jobs/31639) | Data Journalist-Summer Internship, St. Louis Post-Dispatch | St. Louis, MO, USA |  | 2026-12-18 | 6 | dreamwork-2027 |
 | [Applied Visions & Software Design Solutions](https://go.vansh.nyc/25U) | Embedded Systems Engineering Intern | Pittsburgh, PA | Summer | 2026-12-18 | 6 | vanshb03-2026, vanshb03-2027 |
