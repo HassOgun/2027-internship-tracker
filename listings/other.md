@@ -1,9 +1,10 @@
-# Other (4011)
+# Other (4012)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [ByteDance](https://go.vansh.nyc/28L) | Software Engineer Project Intern, AI Agent Security | San Jose, CA | Summer | 2026-12-24 | 0 | vanshb03-2026, vanshb03-2027 |
 | [PCL Construction](https://go.vansh.nyc/28x) | Student AI Developer Intern | Edmonton, Canada | Summer | 2026-12-23 | 1 | vanshb03-2026, vanshb03-2027 |
 | [OceanX](https://go.vansh.nyc/28G) | Data & AI Intern | New York, NY | Summer | 2026-12-23 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Kepler Communications Inc.](https://go.vansh.nyc/28w) | Guidance, Navigation and Control (GNC) Software Intern | Toronto, Canada | Summer | 2026-12-23 | 1 | vanshb03-2026, vanshb03-2027 |
