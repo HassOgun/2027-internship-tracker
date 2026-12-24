@@ -1,9 +1,10 @@
-# Other (4041)
+# Other (4048)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [Public Service Enterprise Group](https://go.vansh.nyc/28X) | IT Intern, EAPS Integration | Newark, NJ | Summer | 2026-12-24 | 0 | vanshb03-2026, vanshb03-2027 |
 | [ZOLLMedical Corp](https://zoll.wd5.myworkdayjobs.com/ZOLLMedicalCorp/job/Chelmsford-MA/Software-Engineering-Intern_R20923) | Software Engineering Intern | Chelmsford, MA |  | 2026-12-24 | 0 | dreamwork-2027 |
 | [Evolve Technology](https://go.vansh.nyc/28Q) | Applied Scientist Intern, CV and Sensor Fusion | Waltham, MA | Summer | 2026-12-24 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Cummins](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1005/job/2444402) | Information Technology Summer Internship Positions | Columbus, IN, United States |  | 2026-12-24 | 0 | dreamwork-2027 |
@@ -44,7 +45,9 @@
 | [Analog Devices](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-AZ-Chandler-East-Elliot/Analog-Design-Engineer-Intern_R2610180) | Analog Design Engineer Intern | US, AZ, Chandler, East Elliot |  | 2026-12-23 | 1 | dreamwork-2027 |
 | [Advanceauto](https://advanceauto.wd5.myworkdayjobs.com/AdvanceExternalCareers/job/Raleigh-NC/IT-Network-Intern_R-0624724) | IT Network Intern | Raleigh, NC |  | 2026-12-23 | 1 | dreamwork-2027 |
 | [Advanceauto](https://advanceauto.wd5.myworkdayjobs.com/AdvanceExternalCareers/job/Raleigh-NC/Cybersecurity-Intern_R-0624727) | Cybersecurity Intern | Raleigh, NC |  | 2026-12-23 | 1 | dreamwork-2027 |
+| [Pegasystems](https://go.vansh.nyc/296) | UX Engineering Intern | Waltham, MA | Summer | 2026-12-23 | 1 | vanshb03-2026, vanshb03-2027 |
 | [LJC](https://jobs.crelate.com/portal/clayco/job/xc78qhxdd78m168531k95x5eiy) | Landscape Architect Intern | St. Louis, Missouri, 63101, United States |  | 2026-12-23 | 1 | dreamwork-2027 |
+| [Pegasystems](https://go.vansh.nyc/295) | Software Engineer Intern | Waltham, MA, Manchester, NH, United States | Summer | 2026-12-23 | 1 | vanshb03-2026, vanshb03-2027 |
 | [SPS Commerce](https://spscommerce.wd108.myworkdayjobs.com/sps/job/us-mn-minneapolis-office/software-engineer-intern_r-001689-1) | Software Engineer Intern | US MN Minneapolis |  | 2026-12-23 | 1 | dreamwork-2027 |
 | [Taleo Social Sourcing](https://hdr.referrals.selectminds.com/jobs/lighting-designer-co-op-47960) | Lighting Designer Co-op | United States, Pennsylvania, Philadelphia |  | 2026-12-23 | 1 | dreamwork-2027 |
 | [West Monroe](https://go.vansh.nyc/28T) | Cybersecurity & Cloud and Infrastructure Consulting Intern | New York, NY | Summer | 2026-12-23 | 1 | vanshb03-2026, vanshb03-2027 |
@@ -94,6 +97,10 @@
 | [Rundell Ernstberger Associates](https://rundell-ernstberger-associates-inc.prismhr-hire.com/job/1084528) | Summer 2027 Intern: Landscape Architecture | Indianapolis, IN |  | 2026-12-23 | 1 | dreamwork-2027 |
 | [Faithtechnologies](https://faithtechnologies.wd1.myworkdayjobs.com/fti/job/wi---menasha/ai-engineer-intern--summer-2027_r13516) | AI Engineer Intern -Summer 2027 | WI - Menasha |  | 2026-12-23 | 1 | dreamwork-2027 |
 | [Texell Credit Union](https://paycomonline.net/v4/ats/web.php/portal/09f85366a20303e08fcbf1450ece35a8/jobs/501858) | UI/Graphic Design Intern | 7083 Members Parkway Temple, Texas, 76502 United States |  | 2026-12-23 | 1 | dreamwork-2027 |
+| [Pegasystems](https://go.vansh.nyc/291) | UI Engineering Intern | United States | Summer | 2026-12-23 | 1 | vanshb03-2026, vanshb03-2027 |
+| [Pegasystems](https://go.vansh.nyc/292) | Software Engineering Intern, Customer Service and GenAI | Waltham, MA | Summer | 2026-12-23 | 1 | vanshb03-2026, vanshb03-2027 |
+| [Pegasystems](https://go.vansh.nyc/293) | Product Management Intern | Waltham, MA | Summer | 2026-12-23 | 1 | vanshb03-2026, vanshb03-2027 |
+| [Pegasystems](https://go.vansh.nyc/294) | Cloud Engineering Intern | Waltham, MA | Summer | 2026-12-23 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Roche](https://roche.wd3.myworkdayjobs.com/roche-ext/job/Branchburg/XMLNAME-2027-Summer-Intern---North-America-Data-Support_202612-131848) | 2027 Summer Intern - North America Data Support | Branchburg |  | 2026-12-23 | 1 | dreamwork-2027 |
 | [Faithtechnologies](https://faithtechnologies.wd1.myworkdayjobs.com/fti/job/wi---menasha/cybersecurity-internship---summer-2027_r13508-1) | Cybersecurity Internship -Summer 2027 | WI - Menasha |  | 2026-12-23 | 1 | dreamwork-2027 |
 | [Baird](https://baird.wd1.myworkdayjobs.com/hidden/job/wi-milwaukee/internship---business-automation---ai-solutions--year-round-_r20261262) | Internship - Business Automation & AI Solutions (Year-Round) | Milwaukee - 14 |  | 2026-12-23 | 1 | dreamwork-2027 |
