@@ -1,9 +1,13 @@
-# Product Management (318)
+# Product Management (324)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [Autodesk](https://autodesk.eightfold.ai/careers/job/1443154162149) | Product Management Intern - Manufacturing | Toronto, ON, Canada | Winter 2027 | 2026-12-25 | 0 | simplify-2026 |
+| [BetaNXT](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=21b5e71b-5e64-4d33-b8de-26ea145e664a&jobId=9200856169709_105&requisitionId=9200856169709_105) | Product Management Intern | NYC | Summer 2027 | 2026-12-25 | 0 | simplify-2026 |
+| [Stellantis](https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001227206500) | Brands Student Program Intern - Jeep | Auburn Hills, MI, Remote in USA | Winter 2027, Spring 2027, Summer 2027, Fall 2027 | 2026-12-25 | 0 | simplify-2026 |
+| [Stellantis](https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001227188200) | North America Planning Student Program Intern - Feature Planning | Auburn Hills, MI, Remote in USA | Winter 2027, Spring 2027, Summer 2027, Fall 2027 | 2026-12-25 | 0 | simplify-2026 |
 | [IBM](https://careers.ibm.com/en_US/careers/JobDetail?jobId=128508) | Product Manager Co-op | Austin, TX, San Jose, CA, Durham, NC, Lowell, MA | Spring 2027 | 2026-12-25 | 0 | simplify-2026 |
 | [IBM](https://careers.ibm.com/en_US/careers/JobDetail?jobId=149361) | Digital Product and Delivery Consultant Intern | Toronto, ON, Canada | Summer 2027 | 2026-12-25 | 0 | simplify-2026 |
 | [IBM](https://careers.ibm.com/en_US/careers/JobDetail?jobId=128509) | Product Manager Intern | Austin, TX, San Jose, CA, Durham, NC, Lowell, MA | Summer 2027 | 2026-12-25 | 0 | simplify-2026 |
@@ -59,6 +63,7 @@
 | [Sec](https://sec.wd3.myworkdayjobs.com/samsung_careers/job/6625-Excellence-Way-Plano-TX-USA/Product-Management-Intern_R122859) | Product Management Intern | 6625 Excellence Way, TX | Not specified | 2026-12-15 | 10 | applyguy-2027 |
 | [zvoove](https://zvoove.jobs.personio.de/job/2936960) | Werkstudent (m/w/d) Product Management & Customer Success — Internship | Remote, U.S. | Not specified | 2026-12-15 | 10 | applyguy-2027 |
 | [ProCogia](https://procogia.com/about-us/careers/?gh_jid=5510009008) | Product Management Intern | Vancouver, BC, Canada | Winter 2027 | 2026-12-14 | 11 | simplify-2026 |
+| [Boardwalk Pipelines](https://jobs.dayforcehcm.com/en-US/bwp/CANDIDATEPORTAL/jobs/8585) | Innovation & Product Management Intern | Houston, TX | Summer 2027 | 2026-12-14 | 11 | simplify-2026 |
 | [Royal Bank of Canada](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/Summer-2027-Student---Product-Delivery-and-Growth--Commercial-Banking_R-0000195028-1) | Student Intern - Product Delivery and Growth - Commercial Banking | Toronto, ON, Canada | Summer 2027 | 2026-12-14 | 11 | simplify-2026 |
 | [Royal Bank of Canada](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---CDO--Product-Management-Analyst-Intern--4-Months-_R-0000194773) | Product Management Analyst Intern - Chief Data Office | Toronto, ON, Canada | Summer 2027 | 2026-12-14 | 11 | simplify-2026 |
 | [Royal Bank of Canada](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---CDO--Product-Management-Analyst-Intern--4-Months-_R-0000194773-1) | Product Management Analyst Intern - CDO | Toronto, ON, Canada | Summer 2027 | 2026-12-14 | 11 | simplify-2026 |
@@ -108,6 +113,7 @@
 | [Honeywell](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/160518) | Product Management Intern | Richardson, TX | N/A | 2026-12-03 | 22 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [TE Connectivity](https://careers.te.com/job/Middletown-Product-Management-Intern-PA-_/1455657400/?ats=successfactors) | Product Management Intern | Middletown, PA | Summer 2027 | 2026-12-03 | 22 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Schneider Electric](https://se.jibeapply.com/jobs/142117?icims=1&lang=en-us) | Product & Marketing Intern | Boston, MA, Nashville, TN | Summer 2027 | 2026-12-03 | 22 | simplify-2026 |
+| [WoodmenLife](https://jobs.dayforcehcm.com/en-US/woodmenlife/CANDIDATEPORTAL/jobs/3009) | Product Owner Intern | Omaha, NE | Summer 2027 | 2026-12-03 | 22 | simplify-2026 |
 | [Lennox International](https://uscareers-lennox.icims.com/jobs/59840/product-management-intern/job) | Product Management Intern | Columbia, SC | N/A | 2026-12-03 | 22 | simplify-2026, applyguy-2027 |
 | [Archgroup](https://archgroup.wd1.myworkdayjobs.com/careers/job/Greensboro-NC-United-States-of-America/Digital-Product-Management-Intern_R26_1134) | Digital Product Management Intern | Greensboro, NC | Not specified | 2026-12-03 | 22 | applyguy-2027 |
 | [Panduit](https://panduit.wd1.myworkdayjobs.com/interncoop/job/USA-IL-Tinley-Park-WHQ/Product-Management-Intern_R-30438) | Product Management Intern | Tinley Park WHQ, IL | Not specified | 2026-12-03 | 22 | applyguy-2027 |
