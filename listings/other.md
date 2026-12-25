@@ -1,4 +1,4 @@
-# Other (4047)
+# Other (4045)
 
 [← back to index](../README.md)
 
@@ -241,7 +241,6 @@
 | [Wallace Roberts & Todd](https://recruit.hirebridge.com/v3/jobs/jobdetails.aspx?cid=6205&jid=657353) | Architectural Intern - Full-Time | US-PA-Philadelphia |  | 2026-12-21 | 4 | dreamwork-2027 |
 | [The Wonderful Company](https://jobs.smartrecruiters.com/TheWonderfulCompany/744000168300968-wonderful-csr-internship-health-and-wellness-data-and-analytics?oga=true) | Wonderful CSR Internship, Health and Wellness Data and Analytics | Los Angeles, CA, United States |  | 2026-12-21 | 4 | dreamwork-2027 |
 | [Airbnb](https://careers.airbnb.com/positions/8506861?gh_jid=8506861) | Data Science Intern, Guest & Host (PhD) | San Francisco, CA |  | 2026-12-21 | 4 | dreamwork-2027 |
-| [Takeda](https://go.vansh.nyc/27u) | Business Excellence Intern | Round Lake, IL | Summer | 2026-12-21 | 4 | vanshb03-2026, vanshb03-2027 |
 | [Acima](https://go.vansh.nyc/26J) | Cybersecurity Intern | Plano, TX | Summer | 2026-12-21 | 4 | vanshb03-2026, vanshb03-2027 |
 | [SportsMed Physical Therapy](https://jobs.lever.co/spineandsportsmed/7f4d702f-2ac0-4a54-b376-7d7d5211fa8d) | Internship | Data & Reporting Analyst (On-Site) | Glen Rock, NJ |  | 2026-12-21 | 4 | dreamwork-2027 |
 | [Henry Ford Health](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017565686-2027-summer-college-intern-data-analytics-hybrid-in-troy-mi-health-alliance-plan?oga=true) | 2027 Summer College Intern Data Analytics (Hybrid in Troy, MI) - Health Alliance Plan | Troy, MI, United States |  | 2026-12-21 | 4 | dreamwork-2027 |
@@ -1137,7 +1136,6 @@
 | [Internships](https://job-boards.greenhouse.io/eginterns/jobs/8770427002) | Summer 2027 Software Development Intern | Indianapolis, IN |  | 2026-12-07 | 18 | dreamwork-2027, applyguy-2027 |
 | [ProArch](https://go.vansh.nyc/1TK) | Cybersecurity Intern, Security Consulting | Rochester, NY | Spring | 2026-12-07 | 18 | vanshb03-2026, vanshb03-2027 |
 | [Schneider Electric](https://go.vansh.nyc/1VL) | Security Analyst Co-op | Andover, MA | Summer | 2026-12-07 | 18 | vanshb03-2026, vanshb03-2027 |
-| [Takeda](https://go.vansh.nyc/1UP) | Process Data Engineer Intern | Lexington, MA | Summer | 2026-12-07 | 18 | vanshb03-2026, vanshb03-2027 |
 | [Ally Financial](https://go.vansh.nyc/1UN) | Technology Intern, Software Engineering | Detroit, MI, Charlotte, NC | Summer | 2026-12-07 | 18 | vanshb03-2026, vanshb03-2027 |
 | [Cooper Standard](https://go.vansh.nyc/1UH) | AI & Digital Tools Intern, Fluids Product Development | Northville, MI | Summer | 2026-12-07 | 18 | vanshb03-2026, vanshb03-2027 |
 | [Bristol Myers Squibb](https://go.vansh.nyc/1UG) | Agentic AI & Enterprise Workflow Automation Intern | Remote, United States, Princeton, NJ | Summer | 2026-12-07 | 18 | vanshb03-2026, vanshb03-2027 |
