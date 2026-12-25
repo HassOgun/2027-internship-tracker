@@ -1,4 +1,4 @@
-# Product Management (315)
+# Product Management (312)
 
 [← back to index](../README.md)
 
@@ -51,6 +51,7 @@
 | [Motorolasolutions](https://motorolasolutions.wd5.myworkdayjobs.com/careers/job/Chicago-IL/Public-Safety-Product-Operations-Intern---Summer-2027-Internship_R70225) | Public Safety Product Operations Intern - Summer 2027 Internship | Chicago, IL | Summer 2027 | 2026-12-15 | 10 | applyguy-2027 |
 | [Oscar Health](https://oscarhealth.com/careers/jobs?gh_jid=8484122) | Technical Product Manager Intern | New York City, NY | Not specified | 2026-12-15 | 10 | applyguy-2027 |
 | [Sec](https://sec.wd3.myworkdayjobs.com/samsung_careers/job/6625-Excellence-Way-Plano-TX-USA/Product-Management-Intern_R122859) | Product Management Intern | 6625 Excellence Way, TX | Not specified | 2026-12-15 | 10 | applyguy-2027 |
+| [zvoove](https://zvoove.jobs.personio.de/job/2936960) | Werkstudent (m/w/d) Product Management & Customer Success — Internship | Remote, U.S. | Not specified | 2026-12-15 | 10 | applyguy-2027 |
 | [ProCogia](https://procogia.com/about-us/careers/?gh_jid=5510009008) | Product Management Intern | Vancouver, BC, Canada | Winter 2027 | 2026-12-14 | 11 | simplify-2026 |
 | [Royal Bank of Canada](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/Summer-2027-Student---Product-Delivery-and-Growth--Commercial-Banking_R-0000195028-1) | Student Intern - Product Delivery and Growth - Commercial Banking | Toronto, ON, Canada | Summer 2027 | 2026-12-14 | 11 | simplify-2026 |
 | [Royal Bank of Canada](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---CDO--Product-Management-Analyst-Intern--4-Months-_R-0000194773) | Product Management Analyst Intern - Chief Data Office | Toronto, ON, Canada | Summer 2027 | 2026-12-14 | 11 | simplify-2026 |
@@ -128,8 +129,6 @@
 | [NVIDIA](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--GenAI-Data-Strategy---Summer-2027_JR2029639) | Product Management MBA Intern - GenAI Data Strategy | Canada, Santa Clara, CA, United States | Summer 2027 | 2026-11-25 | 30 | simplify-2026 |
 | [Ancestry](https://ancestry.wd501.myworkdayjobs.com/Careers/job/Remote/Product-Manager-Co-op---DNA-to-Family-History--Bridges-_R003505) | Product Manager Co-op - DNA to Family History - Bridges | Remote in USA | N/A | 2026-11-25 | 30 | simplify-2026 |
 | [Nikkiso](https://careers-nikkiso.icims.com/jobs/4528/job?mobile=true&needsRedirect=false) | Product Management Intern | Huntington Beach, CA | N/A | 2026-11-25 | 30 | simplify-2026 |
-| [Inscipher Careers](https://ats.rippling.com/inscipher-careers/jobs/a79113bc-e11e-47a3-9d4e-8847e5ff4c9c) | AI Product Intern | Pleasant Grove, UT | Not specified | 2026-11-25 | 30 | applyguy-2027 |
-| [Nikkiso Clean Energy &amp; Industrial Gases](https://careers-nikkiso.icims.com/jobs/4528/product-management-intern/job) | Product Management Intern | Huntington Beach, CA | Not specified | 2026-11-25 | 30 | applyguy-2027 |
 | [QuEra Computing, Inc.](https://job-boards.greenhouse.io/queracomputinginc/jobs/5495037008) | Internship – Technical Product Management | Boston, MA | Not specified | 2026-11-25 | 30 | applyguy-2027 |
 | [Intuitive Surgical](https://jobs.smartrecruiters.com/Intuitive/744000163546809) | Product Management MBA Intern | Sunnyvale, CA | Summer 2027 | 2026-11-24 | 31 | simplify-2026 |
 | [Fanatics](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4519886009) | Product Management Intern - Card Tech | NYC | Summer 2027 | 2026-11-24 | 31 | simplify-2026 |
@@ -286,8 +285,6 @@
 | [Vertiv](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279952) | DC Power Product Management Intern - Summer 2027 | Delaware, OH | Summer 2027 | 2026-08-25 | 122 | simplify-2026 |
 | [Brunswick](https://brunswick.wd1.myworkdayjobs.com/en-US/search/job/Fond-du-Lac-WI/Merucry-Marine--Product-Management-Intern---Parts---Accessories_JR-051142) | Product Management Intern - Parts & Accessories | Fond du Lac, WI | Fall 2026 | 2026-08-25 | 122 | simplify-2026 |
 | [Brunswick](https://brunswick.wd1.myworkdayjobs.com/en-US/search/job/Fond-du-Lac-WI/Mercury-Marine--Product-Management-Intern---Oils---Lubricants_JR-051213) | Product Management Intern - Oils & Lubricants | Fond du Lac, WI | Summer 2027 | 2026-08-25 | 122 | simplify-2026 |
-| [TikTok](https://lifeattiktok.com/search/7673365416605010229) | Product Manager Intern - Pgc | LA | Summer 2027 | 2026-08-24 | 123 | simplify-2026 |
-| [TikTok](https://lifeattiktok.com/search/7673365923163638069) | Product Manager Intern - Pgc | San Jose, CA | Summer 2027 | 2026-08-24 | 123 | simplify-2026 |
 | [BNY](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/81345) | Product Management Intern - Product Management | NYC | Summer 2027 | 2026-08-24 | 123 | simplify-2026 |
 | [Springs Window Fashions](https://careers-springswindowfashions.icims.com/jobs/12892/job?mobile=true&needsRedirect=false) | Product Management Intern | Long Island City, Queens, NY | Summer 2027 | 2026-08-22 | 125 | simplify-2026 |
 | [TikTok](https://lifeattiktok.com/search/7675616554318596357) | AI Product Manager Intern - Product Social | San Jose, CA | Summer 2027 | 2026-08-22 | 125 | simplify-2026 |

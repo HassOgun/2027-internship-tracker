@@ -1,9 +1,11 @@
-# Hardware Engineering (852)
+# Hardware Engineering (853)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [Stanford University](https://careersearch.stanford.edu/hcmUI/CandidateExperience/en/sites/Stanford/job/202053) | Research in Energy of Computing in AI & Scientific Applications Intern | Menlo Park, CA | Summer 2027 | 2026-12-25 | 0 | simplify-2026 |
+| [Stanford University](https://careersearch.stanford.edu/hcmUI/CandidateExperience/en/sites/Stanford/job/201974) | Cryogenic Electronics Intern | Menlo Park, CA | N/A | 2026-12-25 | 0 | simplify-2026 |
 | [Dedicated Computing](https://ats.rippling.com/dedicated-computing-llc/jobs/12cf0792-f126-438b-b8a9-4366fe9104c9) | Component Engineering Intern - BOM Change and Lifecycle | Waukesha, WI | Spring 2027, Summer 2027 | 2026-12-24 | 1 | simplify-2026 |
 | [Kepler Communications](https://jobs.lever.co/kepler/0cfe3ce0-5f42-4e77-9c3f-c51146628307/apply) | Guidance, Navigation and Control Software Intern | Toronto, ON, Canada | Summer 2027 | 2026-12-23 | 2 | simplify-2026 |
 | [Evolve Technology](https://apply.workable.com/evolv-technology/j/0419C27B80/apply) | Electrical Engineer Intern | Waltham, MA | Summer 2027 | 2026-12-23 | 2 | simplify-2026 |
@@ -110,7 +112,6 @@
 | [Parsons](https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---AL-Huntsville/Computer-Engineer-Internship--Summer-2027-_R189637) | Computer Engineer Intern | Huntsville, AL | Summer 2027 | 2026-12-14 | 11 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Terranova](https://jobs.ashbyhq.com/terranova/8d28627e-0828-4acc-833d-cf53c4cce31f/application?embed=true) | Embedded Systems Engineer Intern - Summer 2027 | Berkeley, CA | Summer 2027 | 2026-12-12 | 13 | simplify-2026 |
 | [Skyworks](https://careers.skyworksinc.com/job/Andover-RFIC-Design-6-month-SummerFall-Co-op-(June-'27-Dec-'27)-MA-01810/1458003300/?ats=successfactors) | Radio Frequency Integrated Circuit Design Co-op | Andover, MA | Summer 2027 | 2026-12-11 | 14 | simplify-2026 |
-| [Synopsys](https://synopsys.avature.net/careers/JobDetail/20084) | GPU-Accelerated Design Analysis & Verification Intern | Sunnyvale, CA | Summer 2027 | 2026-12-11 | 14 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Nokia](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42217) | Optical Sensing Hardware Developer Co-op | New Providence, NJ | Summer 2027 | 2026-12-11 | 14 | simplify-2026 |
 | [Rocket Lab Corporation](https://job-boards.greenhouse.io/rocketlab/jobs/8232634003) | Flight Software Intern | Long Beach, CA | Summer 2027 | 2026-12-11 | 14 | simplify-2026 |
 | [Space Kinetic](https://job-boards.greenhouse.io/spacekinetic/jobs/5482826008) | Software Engineer Intern - Firmware - Engineering Development Program | El Segundo, CA | Summer 2027 | 2026-12-11 | 14 | simplify-2026 |
