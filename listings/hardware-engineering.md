@@ -1,4 +1,4 @@
-# Hardware Engineering (875)
+# Hardware Engineering (873)
 
 [← back to index](../README.md)
 
@@ -513,7 +513,6 @@
 | [Meta](https://www.metacareers.com/jobs/2105411693413958) | Research Scientist Intern - Robotics Hardware | Redmond, WA | N/A | 2026-10-19 | 67 | simplify-2026 |
 | [Inversion Space](https://job-boards.greenhouse.io/inversionspace/jobs/4745083005) | Vehicle Software Engineer Intern | Playa Vista, LA | Summer 2027 | 2026-10-19 | 67 | simplify-2026 |
 | [Keysight Technologies](https://jobs.keysight.com/jobs/54804?icims=1) | R&D Hardware Engineer Intern | Santa Clara, CA | N/A | 2026-10-19 | 67 | simplify-2026, vanshb03-2026, vanshb03-2027 |
-| [Eclipse Automation](https://jobs.dayforcehcm.com/en-US/eclipse/CANDIDATEPORTAL/jobs/4201) | Hardware Design Co-op | Cambridge, ON, Canada | N/A | 2026-10-19 | 67 | simplify-2026 |
 | [Hewlett Packard Enterprise](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Roseville-California-United-States-of-America/ASIC-Intern_1214020) | ASIC Intern | Roseville, CA | Summer 2026 | 2026-10-19 | 67 | simplify-2026 |
 | [Hewlett Packard Enterprise](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Roseville-California-United-States-of-America/Hardware-Engineering-Design-Intern_1214168) | Hardware Engineering Design Intern | Roseville, CA | N/A | 2026-10-19 | 67 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Badger Meter](https://badgermeter.wd5.myworkdayjobs.com/US_CareerSite/job/US---WI---Milwaukee-HQ/Systems-Integration---Engineering-Intern_4641) | Systems Integration Engineer Intern | Milwaukee, WI | Summer 2027 | 2026-10-19 | 67 | simplify-2026 |
@@ -526,7 +525,6 @@
 | [Leonardo](https://leonardocompany.wd3.myworkdayjobs.com/LeonardoCareerSite/job/GB---Luton---Cap-Green-300/Industrial-Placement-Hardware-Engineer_R0032911) | Hardware Engineer Intern | Luton, UK | N/A | 2026-10-18 | 68 | simplify-2026 |
 | [Leonardo](https://leonardocompany.wd3.myworkdayjobs.com/LeonardoCareerSite/job/GB---Edinburgh/Software-Engineer-Graduate-Apprenticeship_R0034176) | Software Engineer Graduate Apprentice | Edinburgh, UK | N/A | 2026-10-18 | 68 | simplify-2026 |
 | [Leonardo](https://leonardocompany.wd3.myworkdayjobs.com/LeonardoCareerSite/job/GB---Luton---Cap-Green-300/Test-Engineering-Degree-Apprentice_R0034143) | Test Engineer Apprentice | Luton, UK | N/A | 2026-10-18 | 68 | simplify-2026 |
-| [Eclipse Automation](https://jobs.dayforcehcm.com/en-US/eclipse/CANDIDATEPORTAL/jobs/4199) | Software Design Co-op - Nuclear | Cambridge, ON, Canada | N/A | 2026-10-17 | 69 | simplify-2026 |
 | [QuEra Computing](https://job-boards.greenhouse.io/queracomputinginc/jobs/5455950008) | QPU Build Co-op - Optics & Data Analysis | Boston, MA | N/A | 2026-10-17 | 69 | simplify-2026 |
 | [ADT](https://fa-erqb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3022475) | Hardware Engineering & Connected Devices Intern | Boca Raton, FL | Summer 2027 | 2026-10-16 | 70 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [SiTime](https://job-boards.greenhouse.io/sitimecorporation/jobs/4452953009) | Validation Engineer Intern | Tempe, AZ | N/A | 2026-10-16 | 70 | simplify-2026 |

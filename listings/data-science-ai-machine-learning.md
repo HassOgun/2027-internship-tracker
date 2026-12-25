@@ -1,9 +1,12 @@
-# Data Science, AI & Machine Learning (1951)
+# Data Science, AI & Machine Learning (1954)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [Siemens](https://siemens.avature.net/en_US/externaljobs/JobDetail/530521) | Research Intern - Machine Learning for Power Systems | Remote in USA | Spring 2027 | 2026-12-25 | 0 | simplify-2026 |
+| [Siemens](https://siemens.avature.net/en_US/externaljobs/JobDetail/531763) | System Simulation and AI-driven Design Engineer Intern | Remote in USA, Princeton, NJ | N/A | 2026-12-25 | 0 | simplify-2026 |
+| [Siemens](https://siemens.avature.net/en_US/externaljobs/JobDetail/531764) | Scientific ML for Fluid Dynamics Simulations Intern | Remote in USA, Princeton, NJ | N/A | 2026-12-25 | 0 | simplify-2026 |
 | [Ipsos](https://ecqf.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/IpsosCareers/job/10335) | Research Analyst Co-op - Channel Performance | Toronto, ON, Canada | N/A | 2026-12-25 | 0 | simplify-2026 |
 | [McLaren](https://mclaren.avature.net/careers/JobDetail/59976) | Data Engineering Industrial Placement Intern | Woking, UK | Summer 2027 | 2026-12-25 | 0 | simplify-2026 |
 | [Shape Corp](https://myjobs.adp.com/shapecareers/cx/job-details?reqId=5001237300900) | Digital Transformation Engineer Intern | Grand Haven, MI | Summer 2027 | 2026-12-25 | 0 | simplify-2026 |
@@ -703,7 +706,7 @@
 | [Tombras](https://ats.rippling.com/tombrascareers/jobs/fe7d5efc-78ca-4e57-8f46-2b9a1c9e8cf9) | Data Science Intern | Knoxville, TN | Spring 2027 | 2026-11-25 | 30 | simplify-2026 |
 | [Tesla](https://www.tesla.com/careers/search/job/291227) | Robotics Audio DSP Engineer Intern | Palo Alto, CA | Summer 2027 | 2026-11-25 | 30 | simplify-2026 |
 | [Veolia](https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000163751559) | Energy Management Co-op | Boston, MA | N/A | 2026-11-25 | 30 | simplify-2026 |
-| [SambaNova Systems](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271395004) | Machine Learning Engineer Intern | Austin, TX, San Jose, CA | Summer 2026 | 2026-11-25 | 30 | simplify-2026, applyguy-2027 |
+| [SambaNova Systems](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271395004) | Machine Learning Engineer Intern | Austin, TX, San Jose, CA | Summer 2026 | 2026-11-25 | 30 | simplify-2026 |
 | [Wabash Valley Power Alliance](https://jobs.smartrecruiters.com/WabashValleyPowerAlliance/744000163744159) | Energy Efficiency & Demand Response Intern - Summer 2027 | Indianapolis, IN | Summer 2027 | 2026-11-25 | 30 | simplify-2026 |
 | [Waymo](https://careers.withwaymo.com/jobs?gh_jid=8415223) | Summer Intern - Driver Understanding and Evaluation - Large Model Evaluation | Mountain View, CA | Summer 2027 | 2026-11-25 | 30 | simplify-2026 |
 | [SambaNova Systems](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271183004) | AI Performance Engineer Intern | Austin, TX, San Jose, CA | Summer 2026 | 2026-11-25 | 30 | simplify-2026 |
