@@ -29,4 +29,4 @@ Ranked by MIS role relevance, posting freshness, and location (Greater Houston, 
 | 19 | Henry Ford Health | Product Operations Intern - Government Products | Operations / Transformation | Remote in USA, Troy, MI | US remote | 2026-12-21 | [Apply](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017564436) |
 | 20 | Lifeway | Summer Internship - Business Intelligence | Data / BI | Remote in USA | US remote | 2026-11-23 | [Apply](https://hq-lifeway.icims.com/jobs/27218/job?mobile=true&needsRedirect=false) |
 
-*Generated 2026-12-26 15:25 UTC.*
+*Generated 2026-12-26 17:56 UTC.*
