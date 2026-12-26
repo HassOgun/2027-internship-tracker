@@ -4,7 +4,7 @@ Ranked by MIS role relevance, posting freshness, and location (Greater Houston, 
 
 > Verify application status, graduation-date eligibility, internship term, and remote-work restrictions on the employer site. Unknown posting dates receive no freshness bonus.
 
-**20 matches selected** from 745 relevant active records (before recommendation deduplication).
+**20 matches selected** from 753 relevant active records (before recommendation deduplication).
 
 | # | Company | Role | Category | Location | Location status | Posted | Apply |
 |---|---|---|---|---|---|---|---|
@@ -23,10 +23,10 @@ Ranked by MIS role relevance, posting freshness, and location (Greater Houston, 
 | 13 | Hewlett Packard Enterprise | Product Management Intern | Product | Andover, MA, Bloomington, MN, San Jose, CA, Spring, TX, Durham, NC, Westford, MA, Chippewa Falls, WI, Fort Collins, CO, Sunnyvale, CA, Roseville, CA | Houston area | 2026-08-28 | [Apply](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Spring-Texas-United-States-of-America/Product-Management-Intern--Master-s-MBA-_1213634) |
 | 14 | HPE | Product Management Intern (Master's/MBA) | Product | Spring, Texas, United States of America; Westford, Massachusetts, United States of America; Ft. Collins, Colorado, United States of America; Chippewa Falls, Wisconsin, United States of America; Durham, North Carolina, United States of America (+5 more) | Houston area | 2026-08-28 | [Apply](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Spring-Texas-United-States-of-America/Product-Management-Intern--Master-s-MBA-_1213634) |
 | 15 | Susquehanna International Group | Technical Business Analyst Co-op | Business Analysis | Remote (US) | US remote | 2026-10-15 | [Apply](https://go.vansh.nyc/a6) |
-| 16 | Biogen | Real World Data Analytics Intern | Data / BI | Remote in USA | US remote | 2026-12-18 | [Apply](https://biibhr.wd3.myworkdayjobs.com/external/job/Remote-USA/Intern--Real-World-Data-Analytics_REQ24750) |
-| 17 | Centene Corporation | Undergraduate Data Analyst Intern | Data / BI | Remote, United States | US remote | 2026-12-01 | [Apply](https://go.vansh.nyc/1O9) |
-| 18 | Henry Ford Health | Product Operations Intern - Government Products | Operations / Transformation | Remote in USA, Troy, MI | US remote | 2026-12-21 | [Apply](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017564436) |
-| 19 | Lifeway | Summer Internship - Business Intelligence | Data / BI | Remote in USA | US remote | 2026-11-23 | [Apply](https://hq-lifeway.icims.com/jobs/27218/job?mobile=true&needsRedirect=false) |
-| 20 | CareSource | AI Healthcare Operations Intern | Operations / Transformation | Remote in USA | US remote | 2026-12-16 | [Apply](https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---AI-Healthcare-Operations_R14126) |
+| 16 | Modine | Engineering/Program Management Intern | IT Project Management | Remote in USA | US remote | 2026-12-26 | [Apply](https://careers.modine.com/job/Remote-EngineeringProgram-Management-Intern/1440080900?ats=successfactors) |
+| 17 | Biogen | Real World Data Analytics Intern | Data / BI | Remote in USA | US remote | 2026-12-18 | [Apply](https://biibhr.wd3.myworkdayjobs.com/external/job/Remote-USA/Intern--Real-World-Data-Analytics_REQ24750) |
+| 18 | Centene Corporation | Undergraduate Data Analyst Intern | Data / BI | Remote, United States | US remote | 2026-12-01 | [Apply](https://go.vansh.nyc/1O9) |
+| 19 | Henry Ford Health | Product Operations Intern - Government Products | Operations / Transformation | Remote in USA, Troy, MI | US remote | 2026-12-21 | [Apply](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017564436) |
+| 20 | Lifeway | Summer Internship - Business Intelligence | Data / BI | Remote in USA | US remote | 2026-11-23 | [Apply](https://hq-lifeway.icims.com/jobs/27218/job?mobile=true&needsRedirect=false) |
 
-*Generated 2026-12-26 00:51 UTC.*
+*Generated 2026-12-26 11:58 UTC.*

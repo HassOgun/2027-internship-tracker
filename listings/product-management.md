@@ -1,9 +1,10 @@
-# Product Management (325)
+# Product Management (331)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [St. Louis CITY SC](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c69520a6c801956d72bdd61968&id=8a78839fa2397dff01a275d5a9306ad6) | Product Management Intern | St. Louis, MO | Summer 2027 | 2026-12-26 | 0 | simplify-2026 |
 | [Autodesk](https://autodesk.eightfold.ai/careers/job/1443154162149) | Product Management Intern - Manufacturing | Toronto, ON, Canada | Winter 2027 | 2026-12-25 | 1 | simplify-2026 |
 | [BetaNXT](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=21b5e71b-5e64-4d33-b8de-26ea145e664a&jobId=9200856169709_105&requisitionId=9200856169709_105) | Product Management Intern | NYC | Summer 2027 | 2026-12-25 | 1 | simplify-2026 |
 | [Stellantis](https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001227206500) | Brands Student Program Intern - Jeep | Auburn Hills, MI, Remote in USA | Winter 2027, Spring 2027, Summer 2027, Fall 2027 | 2026-12-25 | 1 | simplify-2026 |
@@ -78,6 +79,10 @@
 | [TikTok](https://lifeattiktok.com/search/7717548092419442949) | AI Product Manager Intern | San Jose, CA | Summer 2027 | 2026-12-11 | 15 | simplify-2026 |
 | [Allianz](https://internal-careers.allianz.com/job/Richmond-Digital-Platforms-Intern-VA-23233/1460033333/?ats=successfactors) | Digital Platforms Intern | Richmond, VA | Summer 2027 | 2026-12-11 | 15 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Vontier](https://jobs.dayforcehcm.com/en-US/vontier/CANDIDATEPORTAL/jobs/987) | Product Owner Intern | Raleigh, NC | Summer 2027 | 2026-12-11 | 15 | simplify-2026 |
+| [Lloyds Bank](https://lbg.wd3.myworkdayjobs.com/Undergraduate_careers/job/Leeds-Wellington-Place/Product---Partnerships-Industrial-Placement---Leeds-_163483-1) | Product and Partnerships Industrial Placement Intern | Cardiff, UK, Leeds, UK, Chester, UK, Manchester, UK, Watford, UK | N/A | 2026-12-11 | 15 | simplify-2026 |
+| [Lloyds Bank](https://lbg.wd3.myworkdayjobs.com/Undergraduate_careers/job/Chester/Product---Partnerships-Industrial-Placement---Chester-_163488-1) | Product and Partnerships Intern | Chester, UK | N/A | 2026-12-11 | 15 | simplify-2026 |
+| [Lloyds Bank](https://lbg.wd3.myworkdayjobs.com/Undergraduate_careers/job/Manchester/Product---Partnerships-Industrial-Placement---Manchester-_163467-1) | Product & Partnerships Industrial Placement Intern | Manchester, UK | N/A | 2026-12-11 | 15 | simplify-2026 |
+| [Lloyds Bank](https://lbg.wd3.myworkdayjobs.com/Undergraduate_careers/job/Cardiff-John-Street/Product---Partnerships-Industrial-Placement---Cardiff-_163479-1) | Product & Partnerships Industrial Placement Intern | Cardiff, UK | N/A | 2026-12-11 | 15 | simplify-2026 |
 | [Western Governors University](https://wgu.wd5.myworkdayjobs.com/External/job/Salt-Lake-City-UT/Technical-Intern_JR-026378) | Software Product Intern | Salt Lake City, UT | N/A | 2026-12-11 | 15 | simplify-2026 |
 | [Elevance Health](https://elevancehealth.wd1.myworkdayjobs.com/ELV-ET/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Commercial-Product-Development-Intern--Summer-2027_JR214994) | Commercial Product Development Intern | Atlanta, GA | Summer 2027 | 2026-12-11 | 15 | simplify-2026 |
 | [UMB](https://umb.wd1.myworkdayjobs.com/umbexternal/job/Kansas-City-MO/Data-Product-Management-Intern_R-9900-1) | Data Product Management Intern | Kansas City, MO | Summer 2027 | 2026-12-10 | 16 | simplify-2026, applyguy-2027 |
@@ -103,6 +108,7 @@
 | [NVIDIA](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Nemotron---Summer-2027_JR2030440) | Product Management MBA Intern, Nemotron - Summer 2027 | Santa Clara, CA | Summer 2027 | 2026-12-08 | 18 | applyguy-2027 |
 | [RAVE Aerospace LLC](https://jobs.workable.com/view/dSKQcHdS6PLRyAvgVVe7wr/intern---product-management-in-brea-at-rave-aerospace-llc) | Intern - Product Management | Brea, CA | Not specified | 2026-12-08 | 18 | applyguy-2027 |
 | [Raveaerospace](https://apply.workable.com/raveaerospace/j/3DB5554B06/) | Intern - Product Management | Brea, CA | Not specified | 2026-12-08 | 18 | applyguy-2027 |
+| [Midwest BankCentre](https://jobs.dayforcehcm.com/en-US/midwestbankcentre/candidateportal/jobs/2465) | Digital Product Management Intern | St. Louis, MO | Summer 2027 | 2026-12-07 | 19 | simplify-2026 |
 | [NVIDIA](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Nemotron---Summer-2027_JR2030440) | Product Management MBA Intern | Canada, Santa Clara, CA, United States | Summer 2027 | 2026-12-07 | 19 | simplify-2026 |
 | [Aireon](https://careers-aireon.icims.com/jobs/5358/product-management-internship-%e2%80%93-summer-2027%e2%80%af/job) | Product Management Internship &ndash; Summer 2027 | McLean, VA | Summer 2027 | 2026-12-07 | 19 | applyguy-2027 |
 | [Iridium Communications Inc.](https://careers-iridium.icims.com/jobs/5358/product-management-internship-%e2%80%93-summer-2027%e2%80%af/job) | Product Management Internship &ndash; Summer 2027 | McLean, VA | Summer 2027 | 2026-12-07 | 19 | applyguy-2027 |
@@ -116,6 +122,7 @@
 | [TE Connectivity](https://careers.te.com/job/Middletown-Product-Management-Intern-PA-_/1455657400/?ats=successfactors) | Product Management Intern | Middletown, PA | Summer 2027 | 2026-12-03 | 23 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Schneider Electric](https://se.jibeapply.com/jobs/142117?icims=1&lang=en-us) | Product & Marketing Intern | Boston, MA, Nashville, TN | Summer 2027 | 2026-12-03 | 23 | simplify-2026 |
 | [WoodmenLife](https://jobs.dayforcehcm.com/en-US/woodmenlife/CANDIDATEPORTAL/jobs/3009) | Product Owner Intern | Omaha, NE | Summer 2027 | 2026-12-03 | 23 | simplify-2026 |
+| [Panduit](https://panduit.wd1.myworkdayjobs.com/InternCoOp/job/USA-IL-Tinley-Park-WHQ/Product-Management-Intern_R-30438) | Product Management Intern | Tinley Park, IL | Summer 2027 | 2026-12-03 | 23 | simplify-2026 |
 | [Lennox International](https://uscareers-lennox.icims.com/jobs/59840/product-management-intern/job) | Product Management Intern | Columbia, SC | N/A | 2026-12-03 | 23 | simplify-2026, applyguy-2027 |
 | [Archgroup](https://archgroup.wd1.myworkdayjobs.com/careers/job/Greensboro-NC-United-States-of-America/Digital-Product-Management-Intern_R26_1134) | Digital Product Management Intern | Greensboro, NC | Not specified | 2026-12-03 | 23 | applyguy-2027 |
 | [Panduit](https://panduit.wd1.myworkdayjobs.com/interncoop/job/USA-IL-Tinley-Park-WHQ/Product-Management-Intern_R-30438) | Product Management Intern | Tinley Park WHQ, IL | Not specified | 2026-12-03 | 23 | applyguy-2027 |
@@ -133,7 +140,6 @@
 | [Stbancorp](https://stbancorp.wd5.myworkdayjobs.com/st_bank_careers/job/Main-Office/Intern-Systems-Product-Management_R-1809) | Intern-Systems Product Management | Main Office | Not specified | 2026-11-30 | 26 | applyguy-2027 |
 | [Intercept](https://intercept.bamboohr.com/careers/48/) | Product Co-op | Toronto, ON, Canada | Summer 2027 | 2026-11-27 | 29 | simplify-2026 |
 | [Bank of Montreal](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Product-Associate--Summer-2027--Co-op-Internship----4-Months_R260031145-2) | Product Associate Co-op Intern | Toronto, ON, Canada | Summer 2027 | 2026-11-27 | 29 | simplify-2026 |
-| [Ancestry](https://ancestry.wd501.myworkdayjobs.com/Careers/job/Remote/Product-Manager-Co-op---DNA-to-Family-History--Bridges-_R003505) | Product Manager Co-op – DNA to Family History (Bridges) | Remote, U.S. | Co-op | 2026-11-26 | 30 | applyguy-2027 |
 | [Total Quality Logistics](https://tql.avature.net/en_US/TQLexternalcareers/JobDetail/19765) | Product Management Intern | Cincinnati, OH | Summer 2027 | 2026-11-25 | 31 | simplify-2026 |
 | [Total Quality Logistics](https://tql.avature.net/en_US/TQLexternalcareers/JobDetail/19757) | AI Product Intern | Cincinnati, OH | Summer 2027 | 2026-11-25 | 31 | simplify-2026 |
 | [OpenSesame](https://boards.greenhouse.io/opensesame/jobs/8418204) | Product Intern | Remote in USA | Summer 2027 | 2026-11-25 | 31 | simplify-2026 |
