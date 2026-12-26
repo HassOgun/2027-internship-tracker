@@ -1,4 +1,4 @@
-# MIS Internship Top 20 — 2026-12-25
+# MIS Internship Top 20 — 2026-12-26
 
 Ranked by MIS role relevance, posting freshness, and location (Greater Houston, US remote, other Texas, then nationwide).
 
@@ -9,12 +9,12 @@ Ranked by MIS role relevance, posting freshness, and location (Greater Houston, 
 | # | Company | Role | Category | Location | Location status | Posted | Apply |
 |---|---|---|---|---|---|---|---|
 | 1 | Vallourec | Data Analyst Intern | Data / BI | Houston, TX | Houston area | 2026-12-23 | [Apply](https://recruiting.ultipro.com/VMS1001VMS/JobBoard/9388a390-4cce-4189-9528-ced5c42967a6/OpportunityDetail?opportunityId=eeef7438-8630-4a18-a189-c8309848149b) |
-| 2 | Vallourec | Supply Chain Planning & Business Intelligence Intern | Data / BI | Houston, TX | Houston area | 2026-12-22 | [Apply](https://recruiting.ultipro.com/VMS1001VMS/JobBoard/9388a390-4cce-4189-9528-ced5c42967a6/OpportunityDetail?opportunityId=a035e5a8-6884-4478-8d10-10c9497cfa42) |
-| 3 | Vallourec North America | Data Analyst Intern | Data / BI | Houston, Texas, 77042, United States | Houston area | 2026-12-24 | [Apply](https://recruiting.ultipro.com/vms1001vms/jobboard/9388a390-4cce-4189-9528-ced5c42967a6/opportunitydetail?opportunityid=eeef7438-8630-4a18-a189-c8309848149b) |
-| 4 | ConocoPhillips | Information Technology Intern | IT / Information Systems | Bartlesville, OK, Houston, TX, Anchorage, AK | Houston area | 2026-12-08 | [Apply](https://go.vansh.nyc/1UQ) |
-| 5 | Group 1 Automotive | IT Intern | IT / Information Systems | Houston, TX | Houston area | 2026-11-07 | [Apply](https://go.vansh.nyc/1ms) |
-| 6 | Kinder Morgan | Information Technology Intern - Application Development | IT / Information Systems | Houston, TX | Houston area | 2026-09-01 | [Apply](https://careers.kindermorgan.com/jobs/6032?icims=1) |
-| 7 | Kinder Morgan | Information Technology Intern, Application Development | IT / Information Systems | Houston, TX | Houston area | 2026-09-01 | [Apply](https://go.vansh.nyc/LX) |
+| 2 | Vallourec North America | Data Analyst Intern | Data / BI | Houston, Texas, 77042, United States | Houston area | 2026-12-24 | [Apply](https://recruiting.ultipro.com/vms1001vms/jobboard/9388a390-4cce-4189-9528-ced5c42967a6/opportunitydetail?opportunityid=eeef7438-8630-4a18-a189-c8309848149b) |
+| 3 | ConocoPhillips | Information Technology Intern | IT / Information Systems | Bartlesville, OK, Houston, TX, Anchorage, AK | Houston area | 2026-12-08 | [Apply](https://go.vansh.nyc/1UQ) |
+| 4 | Group 1 Automotive | IT Intern | IT / Information Systems | Houston, TX | Houston area | 2026-11-07 | [Apply](https://go.vansh.nyc/1ms) |
+| 5 | Kinder Morgan | Information Technology Intern - Application Development | IT / Information Systems | Houston, TX | Houston area | 2026-09-01 | [Apply](https://careers.kindermorgan.com/jobs/6032?icims=1) |
+| 6 | Kinder Morgan | Information Technology Intern, Application Development | IT / Information Systems | Houston, TX | Houston area | 2026-09-01 | [Apply](https://go.vansh.nyc/LX) |
+| 7 | Vallourec | Supply Chain Planning & Business Intelligence Intern | Data / BI | Houston, TX | Houston area | 2026-12-22 | [Apply](https://recruiting.ultipro.com/VMS1001VMS/JobBoard/9388a390-4cce-4189-9528-ced5c42967a6/OpportunityDetail?opportunityId=a035e5a8-6884-4478-8d10-10c9497cfa42) |
 | 8 | Constellation Energy | Powerfolio Data Analyst Intern | Data / BI | Houston, TX | Houston area | 2026-11-20 | [Apply](https://jobs.constellationenergy.com/jobs/143909?icims=1&lang=en-us) |
 | 9 | Vibrantz Technologies | Business Intelligence Intern | Data / BI | Houston, TX | Houston area | 2026-11-19 | [Apply](https://vibrantz.wd503.myworkdayjobs.com/vibrantzcareers/job/Houston-TX/Intern---Business-Intelligence_REQ269127) |
 | 10 | Boardwalk Pipelines | Innovation & Product Management Intern | Product | Houston, TX | Houston area | 2026-12-14 | [Apply](https://jobs.dayforcehcm.com/en-US/bwp/CANDIDATEPORTAL/jobs/8585) |
@@ -29,4 +29,4 @@ Ranked by MIS role relevance, posting freshness, and location (Greater Houston, 
 | 19 | Lifeway | Summer Internship - Business Intelligence | Data / BI | Remote in USA | US remote | 2026-11-23 | [Apply](https://hq-lifeway.icims.com/jobs/27218/job?mobile=true&needsRedirect=false) |
 | 20 | CareSource | AI Healthcare Operations Intern | Operations / Transformation | Remote in USA | US remote | 2026-12-16 | [Apply](https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---AI-Healthcare-Operations_R14126) |
 
-*Generated 2026-12-25 21:43 UTC.*
+*Generated 2026-12-26 00:51 UTC.*
