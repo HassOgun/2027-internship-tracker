@@ -1,9 +1,24 @@
-# Other (4083)
+# Other (4098)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [Alstom](https://go.vansh.nyc/2at) | Data Science & AI Intern, Quality | St-Bruno-de-Montarville, Canada | Winter | 2026-12-26 | 0 | vanshb03-2026, vanshb03-2027 |
+| [Precision Drilling Corporation](https://go.vansh.nyc/2ap) | Rig Automation Software Engineer Intern | Nisku, Canada | Summer | 2026-12-26 | 0 | vanshb03-2026, vanshb03-2027 |
+| [Landis+Gyr](https://go.vansh.nyc/2an) | Software Engineering Intern, IoT & Device Data Analytics | Alpharetta, GA | Summer | 2026-12-26 | 0 | vanshb03-2026, vanshb03-2027 |
+| [Hubbell](https://go.vansh.nyc/2aw) | Engineering Intern, Software | St. Louis, MO | Summer | 2026-12-26 | 0 | vanshb03-2026, vanshb03-2027 |
+| [Hubbell](https://go.vansh.nyc/2am) | Engineering Intern, AI Software | Herndon, VA | Summer | 2026-12-26 | 0 | vanshb03-2026, vanshb03-2027 |
+| [Lincoln Electric](https://go.vansh.nyc/2ah) | Software Engineer Intern | Hamilton, Canada | Spring | 2026-12-26 | 0 | vanshb03-2026, vanshb03-2027 |
+| [TGS](https://go.vansh.nyc/2ag) | Data Science Intern, R&T | Houston, TX | Summer | 2026-12-26 | 0 | vanshb03-2026, vanshb03-2027 |
+| [MIT Lincoln Laboratory](https://go.vansh.nyc/2af) | Research Program Intern, AI and Geospatial Analysis for Natural Hazards | Lexington, MA | Summer | 2026-12-26 | 0 | vanshb03-2026, vanshb03-2027 |
+| [MIT Lincoln Laboratory](https://go.vansh.nyc/2ad) | Research Program Intern, Air Traffic Control Systems | Lexington, MA | Summer | 2026-12-26 | 0 | vanshb03-2026, vanshb03-2027 |
+| [MIT Lincoln Laboratory](https://go.vansh.nyc/2ae) | Research Program Intern, Homeland Sensors and Analytics | Lexington, MA | Summer | 2026-12-26 | 0 | vanshb03-2026, vanshb03-2027 |
+| [MIT Lincoln Laboratory](https://go.vansh.nyc/2ac) | Research Program Intern, AI & Machine Learning Researcher | Lexington, MA | Summer | 2026-12-26 | 0 | vanshb03-2026, vanshb03-2027 |
+| [MIT Lincoln Laboratory](https://go.vansh.nyc/2aa) | Student Technical Assistant Intern, Computational Scientist/Engineer | Lexington, MA | Summer | 2026-12-26 | 0 | vanshb03-2026, vanshb03-2027 |
+| [MIT Lincoln Laboratory](https://go.vansh.nyc/2ab) | Research Program Intern, Embedded and AI Systems | Lexington, MA | Summer | 2026-12-26 | 0 | vanshb03-2026, vanshb03-2027 |
+| [Yazaki](https://go.vansh.nyc/2a7) | Software Engineer Intern, EI Software | Canton, MI | Summer | 2026-12-26 | 0 | vanshb03-2026, vanshb03-2027 |
+| [SPX Technologies](https://go.vansh.nyc/2a6) | Software Engineer Intern, Generative AI | Elk Grove Village, IL | Summer | 2026-12-26 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Deloitte](https://go.vansh.nyc/29V) | Tech & Transformation Co-op, Engineering | Montreal, Canada, Toronto, Canada | Winter | 2026-12-25 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Deloitte](https://go.vansh.nyc/29W) | Tech & Transformation Intern, AI & Data, Data Modernization & Migration | Montreal, Canada | Summer | 2026-12-25 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Deloitte](https://go.vansh.nyc/29U) | Technology and Transformation Intern, AI and Data, Data Modernization and Migration | Montreal, Canada | Summer | 2026-12-25 | 1 | vanshb03-2026, vanshb03-2027 |
