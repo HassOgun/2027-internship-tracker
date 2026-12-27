@@ -1,5 +1,85 @@
 [
   {
+    "company_name": "Disney",
+    "title": "AI Software Engineering Intern",
+    "url": "https://go.vansh.nyc/24Y",
+    "locations": [
+      "Orlando, FL"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1797617219,
+    "date_updated": 1798391675,
+    "active": false,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Disney",
+    "title": "Site Reliability Engineering Intern",
+    "url": "https://go.vansh.nyc/25T",
+    "locations": [
+      "Orlando, FL"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1797653205,
+    "date_updated": 1798391675,
+    "active": false,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "MIT Lincoln Laboratory",
+    "title": "Research Program Intern, CI Cybersecurity, Energy Systems",
+    "url": "https://go.vansh.nyc/2bd",
+    "locations": [
+      "Lexington, MA"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1798185600,
+    "date_updated": 1798391419,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "MIT Lincoln Laboratory",
+    "title": "Cyber Security Co-op",
+    "url": "https://go.vansh.nyc/2be",
+    "locations": [
+      "Lexington, MA"
+    ],
+    "terms": [
+      "Winter"
+    ],
+    "category": "Other",
+    "date_posted": 1798185600,
+    "date_updated": 1798391419,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
     "company_name": "Dare",
     "title": "Trading Intern",
     "url": "https://careers.dare.global/jobs/8862519-trading-summer-internship-2027?ats=teamtailor",
@@ -409,6 +489,40 @@
     "is_visible": true,
     "_sources": [
       "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Clear",
+    "title": "Brand Protection & Security Intelligence Intern",
+    "url": "https://job-boards.greenhouse.io/clear/jobs/8506274",
+    "locations": [
+      "New York, New York, United States"
+    ],
+    "terms": [],
+    "category": "Other",
+    "date_posted": 1798337890,
+    "date_updated": 1798337890,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "dreamwork-2027"
+    ]
+  },
+  {
+    "company_name": "Clear",
+    "title": "Conversational AI & Member Experience Intern",
+    "url": "https://job-boards.greenhouse.io/clear/jobs/8507036",
+    "locations": [
+      "New York, New York, United States"
+    ],
+    "terms": [],
+    "category": "Other",
+    "date_posted": 1798337873,
+    "date_updated": 1798337873,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "dreamwork-2027"
     ]
   },
   {
@@ -2505,6 +2619,23 @@
     "is_visible": true,
     "_sources": [
       "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "ConnectPrep",
+    "title": "Data Analyst Internship",
+    "url": "https://apply.workable.com/connectprep/j/620BFD5091",
+    "locations": [
+      "Washington, District of Columbia, United States"
+    ],
+    "terms": [],
+    "category": "Other",
+    "date_posted": 1798298932,
+    "date_updated": 1798298932,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "dreamwork-2027"
     ]
   },
   {
@@ -13458,8 +13589,8 @@
     ],
     "terms": [],
     "category": "Other",
-    "date_posted": 1798139447,
-    "date_updated": 1798139447,
+    "date_posted": 1798139920,
+    "date_updated": 1798139920,
     "active": true,
     "is_visible": true,
     "_sources": [
@@ -14499,6 +14630,23 @@
     ]
   },
   {
+    "company_name": "Takeda Pharmaceutical",
+    "title": "2027 Summer Internship Program: Manufacturing Science AI/ML Intern",
+    "url": "https://takeda.wd502.myworkdayjobs.com/external/job/USA---IL---Round-Lake---Drug-Delivery/XMLNAME-2027-Summer-Internship-Program--Manufacturing-Science-AI-ML-Intern_R0193740",
+    "locations": [
+      "USA - IL - Round Lake - Drug Delivery"
+    ],
+    "terms": [],
+    "category": "Other",
+    "date_posted": 1798088569,
+    "date_updated": 1798088569,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "dreamwork-2027"
+    ]
+  },
+  {
     "company_name": "Cummins",
     "title": "Product Systems Validation \u2013 Summer Internship Positions",
     "url": "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1005/job/2444439",
@@ -14568,23 +14716,6 @@
   },
   {
     "company_name": "Cummins",
-    "title": "Product Systems Design - Co-Op Positions",
-    "url": "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1005/job/2444424",
-    "locations": [
-      "Columbus, IN, United States"
-    ],
-    "terms": [],
-    "category": "Other",
-    "date_posted": 1798088400,
-    "date_updated": 1798088400,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "dreamwork-2027"
-    ]
-  },
-  {
-    "company_name": "Cummins",
     "title": "Product Functional Test - Co-Op Positions",
     "url": "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1005/job/2444422",
     "locations": [
@@ -14601,16 +14732,16 @@
     ]
   },
   {
-    "company_name": "Takeda Pharmaceutical",
-    "title": "2027 Summer Internship Program: Manufacturing Science AI/ML Intern",
-    "url": "https://takeda.wd502.myworkdayjobs.com/external/job/USA---IL---Round-Lake---Drug-Delivery/XMLNAME-2027-Summer-Internship-Program--Manufacturing-Science-AI-ML-Intern_R0193740",
+    "company_name": "Cummins",
+    "title": "Product Systems Design - Co-Op Positions",
+    "url": "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1005/job/2444424",
     "locations": [
-      "USA - IL - Round Lake - Drug Delivery"
+      "Columbus, IN, United States"
     ],
     "terms": [],
     "category": "Other",
-    "date_posted": 1798087782,
-    "date_updated": 1798087782,
+    "date_posted": 1798088400,
+    "date_updated": 1798088400,
     "active": true,
     "is_visible": true,
     "_sources": [
@@ -15884,6 +16015,23 @@
     ]
   },
   {
+    "company_name": "CACI",
+    "title": "Configuration Control/Data Management Co-op - Spring & Summer 2027",
+    "url": "https://caci.wd1.myworkdayjobs.com/External/job/Danbury-CT-US/Configuration-Control-Data-Management-Co-op---Spring---Summer-2027_334005",
+    "locations": [
+      "Danbury, CT, US"
+    ],
+    "terms": [],
+    "category": "Other",
+    "date_posted": 1798055369,
+    "date_updated": 1798055369,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "dreamwork-2027"
+    ]
+  },
+  {
     "company_name": "INTERA",
     "title": "Environmental Science Intern - Data Management & Technology",
     "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4754187",
@@ -16245,8 +16393,8 @@
     ],
     "terms": [],
     "category": "Other",
-    "date_posted": 1798053152,
-    "date_updated": 1798053152,
+    "date_posted": 1798053442,
+    "date_updated": 1798053442,
     "active": true,
     "is_visible": true,
     "_sources": [
@@ -16262,8 +16410,8 @@
     ],
     "terms": [],
     "category": "Other",
-    "date_posted": 1798053152,
-    "date_updated": 1798053152,
+    "date_posted": 1798053442,
+    "date_updated": 1798053442,
     "active": true,
     "is_visible": true,
     "_sources": [
@@ -16279,8 +16427,8 @@
     ],
     "terms": [],
     "category": "Other",
-    "date_posted": 1798053152,
-    "date_updated": 1798053152,
+    "date_posted": 1798053442,
+    "date_updated": 1798053442,
     "active": true,
     "is_visible": true,
     "_sources": [
@@ -16296,8 +16444,8 @@
     ],
     "terms": [],
     "category": "Other",
-    "date_posted": 1798053152,
-    "date_updated": 1798053152,
+    "date_posted": 1798053442,
+    "date_updated": 1798053442,
     "active": true,
     "is_visible": true,
     "_sources": [
@@ -16488,6 +16636,40 @@
     ]
   },
   {
+    "company_name": "Advanceauto",
+    "title": "IT Network Intern",
+    "url": "https://advanceauto.wd5.myworkdayjobs.com/AdvanceExternalCareers/job/Raleigh-NC/IT-Network-Intern_R-0624724",
+    "locations": [
+      "Raleigh, NC"
+    ],
+    "terms": [],
+    "category": "Other",
+    "date_posted": 1798046641,
+    "date_updated": 1798046641,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "dreamwork-2027"
+    ]
+  },
+  {
+    "company_name": "Advanceauto",
+    "title": "Cybersecurity Intern",
+    "url": "https://advanceauto.wd5.myworkdayjobs.com/AdvanceExternalCareers/job/Raleigh-NC/Cybersecurity-Intern_R-0624727",
+    "locations": [
+      "Raleigh, NC"
+    ],
+    "terms": [],
+    "category": "Other",
+    "date_posted": 1798046641,
+    "date_updated": 1798046641,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "dreamwork-2027"
+    ]
+  },
+  {
     "company_name": "LJC",
     "title": "Landscape Architect Intern",
     "url": "https://jobs.crelate.com/portal/clayco/job/xc78qhxdd78m168531k95x5eiy",
@@ -16619,40 +16801,6 @@
     "_sources": [
       "vanshb03-2026",
       "vanshb03-2027"
-    ]
-  },
-  {
-    "company_name": "Advanceauto",
-    "title": "IT Network Intern",
-    "url": "https://advanceauto.wd5.myworkdayjobs.com/AdvanceExternalCareers/job/Raleigh-NC/IT-Network-Intern_R-0624724",
-    "locations": [
-      "Raleigh, NC"
-    ],
-    "terms": [],
-    "category": "Other",
-    "date_posted": 1798045644,
-    "date_updated": 1798045644,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "dreamwork-2027"
-    ]
-  },
-  {
-    "company_name": "Advanceauto",
-    "title": "Cybersecurity Intern",
-    "url": "https://advanceauto.wd5.myworkdayjobs.com/AdvanceExternalCareers/job/Raleigh-NC/Cybersecurity-Intern_R-0624727",
-    "locations": [
-      "Raleigh, NC"
-    ],
-    "terms": [],
-    "category": "Other",
-    "date_posted": 1798045644,
-    "date_updated": 1798045644,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "dreamwork-2027"
     ]
   },
   {
@@ -17240,23 +17388,6 @@
     ]
   },
   {
-    "company_name": "CACI",
-    "title": "Configuration Control/Data Management Co-op - Spring & Summer 2027",
-    "url": "https://caci.wd1.myworkdayjobs.com/External/job/Danbury-CT-US/Configuration-Control-Data-Management-Co-op---Spring---Summer-2027_334005",
-    "locations": [
-      "Danbury, CT, US"
-    ],
-    "terms": [],
-    "category": "Other",
-    "date_posted": 1798032434,
-    "date_updated": 1798032434,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "dreamwork-2027"
-    ]
-  },
-  {
     "company_name": "Intermetro Industries Corp",
     "title": "Intern - Product Management",
     "url": "https://paycomonline.net/v4/ats/web.php/portal/e1ea9276fe3a682dd15cd3d2402b9e5e/jobs/281173",
@@ -17670,8 +17801,8 @@
     ],
     "terms": [],
     "category": "Other",
-    "date_posted": 1798018987,
-    "date_updated": 1798018987,
+    "date_posted": 1798019658,
+    "date_updated": 1798019658,
     "active": true,
     "is_visible": true,
     "_sources": [
@@ -17798,6 +17929,23 @@
     ]
   },
   {
+    "company_name": "Gdit",
+    "title": "Summer 2027 Software Development Internship",
+    "url": "https://gdit.wd5.myworkdayjobs.com/External_Career_Site/job/USA-VA-Falls-Church/Summer-2027-Software-Development-Internship_RQ228406",
+    "locations": [
+      "USA VA Falls Church"
+    ],
+    "terms": [],
+    "category": "Other",
+    "date_posted": 1798010276,
+    "date_updated": 1798010276,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "dreamwork-2027"
+    ]
+  },
+  {
     "company_name": "Rundell Ernstberger Associates",
     "title": "Summer 2027 Intern: Landscape Architecture",
     "url": "https://rundell-ernstberger-associates-inc.prismhr-hire.com/job/1084528",
@@ -17808,6 +17956,23 @@
     "category": "Other",
     "date_posted": 1798009947,
     "date_updated": 1798009947,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "dreamwork-2027"
+    ]
+  },
+  {
+    "company_name": "TD SYNNEX",
+    "title": "AI Pioneer Internship Program | Summer 2027",
+    "url": "https://synnex.wd5.myworkdayjobs.com/tdsynnexcareers/job/Greenville-SC/AI-Pioneer-Internship-Program---Summer-2027_R59324",
+    "locations": [
+      "Greenville, SC; Clearwater, Florida, United States; Gilbert, Arizona, United States"
+    ],
+    "terms": [],
+    "category": "Other",
+    "date_posted": 1798008473,
+    "date_updated": 1798008473,
     "active": true,
     "is_visible": true,
     "_sources": [
@@ -17893,23 +18058,6 @@
     "category": "Other",
     "date_posted": 1798007680,
     "date_updated": 1798007680,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "dreamwork-2027"
-    ]
-  },
-  {
-    "company_name": "TD SYNNEX",
-    "title": "AI Pioneer Internship Program | Summer 2027",
-    "url": "https://synnex.wd5.myworkdayjobs.com/tdsynnexcareers/job/Greenville-SC/AI-Pioneer-Internship-Program---Summer-2027_R59324",
-    "locations": [
-      "Greenville, SC; Clearwater, Florida, United States; Gilbert, Arizona, United States"
-    ],
-    "terms": [],
-    "category": "Other",
-    "date_posted": 1798007539,
-    "date_updated": 1798007539,
     "active": true,
     "is_visible": true,
     "_sources": [
@@ -18088,23 +18236,6 @@
     ]
   },
   {
-    "company_name": "Baird",
-    "title": "Internship - Business Automation & AI Solutions (Year-Round)",
-    "url": "https://baird.wd1.myworkdayjobs.com/hidden/job/wi-milwaukee/internship---business-automation---ai-solutions--year-round-_r20261262",
-    "locations": [
-      "Milwaukee - 14"
-    ],
-    "terms": [],
-    "category": "Other",
-    "date_posted": 1798001525,
-    "date_updated": 1798001525,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "dreamwork-2027"
-    ]
-  },
-  {
     "company_name": "Takeda Pharmaceutical",
     "title": "2027 Summer Internship Program: Automation Intern",
     "url": "https://takeda.wd502.myworkdayjobs.com/external/job/USA---MA---Lexington---BIO-OPS/XMLNAME-2027-Summer-Internship-Program--Automation-Intern_R0194230",
@@ -18113,8 +18244,8 @@
     ],
     "terms": [],
     "category": "Other",
-    "date_posted": 1798001382,
-    "date_updated": 1798001382,
+    "date_posted": 1798002169,
+    "date_updated": 1798002169,
     "active": true,
     "is_visible": true,
     "_sources": [
@@ -18130,8 +18261,25 @@
     ],
     "terms": [],
     "category": "Other",
-    "date_posted": 1798001381,
-    "date_updated": 1798001381,
+    "date_posted": 1798002169,
+    "date_updated": 1798002169,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "dreamwork-2027"
+    ]
+  },
+  {
+    "company_name": "Baird",
+    "title": "Internship - Business Automation & AI Solutions (Year-Round)",
+    "url": "https://baird.wd1.myworkdayjobs.com/hidden/job/wi-milwaukee/internship---business-automation---ai-solutions--year-round-_r20261262",
+    "locations": [
+      "Milwaukee - 14"
+    ],
+    "terms": [],
+    "category": "Other",
+    "date_posted": 1798001525,
+    "date_updated": 1798001525,
     "active": true,
     "is_visible": true,
     "_sources": [
@@ -18260,6 +18408,23 @@
     ]
   },
   {
+    "company_name": "Booz Allen Hamilton",
+    "title": "Corporate Growth AI & Data Intelligence Intern",
+    "url": "https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/McLean-VA/Corporate-Growth-AI---Data-Intelligence-Intern_R0254911",
+    "locations": [
+      "McLean, VA"
+    ],
+    "terms": [],
+    "category": "Other",
+    "date_posted": 1797993283,
+    "date_updated": 1797993283,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "dreamwork-2027"
+    ]
+  },
+  {
     "company_name": "Heron Power",
     "title": "Electronics Design Engineer Intern",
     "url": "http://jobs.ashbyhq.com/heron-power/2a08ecdc-495f-46d4-be4b-e2dfe1d8fe48/application?embed=true",
@@ -18316,23 +18481,6 @@
     ]
   },
   {
-    "company_name": "Booz Allen Hamilton",
-    "title": "Corporate Growth AI & Data Intelligence Intern",
-    "url": "https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/McLean-VA/Corporate-Growth-AI---Data-Intelligence-Intern_R0254911",
-    "locations": [
-      "McLean, VA"
-    ],
-    "terms": [],
-    "category": "Other",
-    "date_posted": 1797992023,
-    "date_updated": 1797992023,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "dreamwork-2027"
-    ]
-  },
-  {
     "company_name": "Great American Insurance Company",
     "title": "Product Management Intern (Summer 2027)",
     "url": "https://gaig.wd1.myworkdayjobs.com/gaig_external/job/cincinnati-oh-usa/product-management-intern--summer-2027-_r10018",
@@ -18375,8 +18523,8 @@
     ],
     "terms": [],
     "category": "Other",
-    "date_posted": 1797985942,
-    "date_updated": 1797985942,
+    "date_posted": 1797987129,
+    "date_updated": 1797987129,
     "active": true,
     "is_visible": true,
     "_sources": [
@@ -20324,8 +20472,8 @@
     ],
     "terms": [],
     "category": "Other",
-    "date_posted": 1797960539,
-    "date_updated": 1797960539,
+    "date_posted": 1797960907,
+    "date_updated": 1797960907,
     "active": true,
     "is_visible": true,
     "_sources": [
@@ -20471,23 +20619,6 @@
     "is_visible": true,
     "_sources": [
       "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Gdit",
-    "title": "Summer 2027 Software Development Internship",
-    "url": "https://gdit.wd5.myworkdayjobs.com/External_Career_Site/job/USA-VA-Falls-Church/Summer-2027-Software-Development-Internship_RQ228406",
-    "locations": [
-      "USA VA Falls Church"
-    ],
-    "terms": [],
-    "category": "Other",
-    "date_posted": 1797954513,
-    "date_updated": 1797954513,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "dreamwork-2027"
     ]
   },
   {
@@ -21267,6 +21398,23 @@
     ]
   },
   {
+    "company_name": "Cisco",
+    "title": "Site Reliability Engineer I (Intern) - United States",
+    "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/RTP-North-Carolina-US/Site-Reliability-Engineer-I--Intern----United-States_2029867",
+    "locations": [
+      "RTP, North Carolina, US"
+    ],
+    "terms": [],
+    "category": "Other",
+    "date_posted": 1797924809,
+    "date_updated": 1797924809,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "dreamwork-2027"
+    ]
+  },
+  {
     "company_name": "Copart",
     "title": "Software Engineering Intern",
     "url": "https://copart.wd12.myworkdayjobs.com/copart/job/dallas-tx---headquarters/software-engineering-intern_jr113335",
@@ -21294,6 +21442,23 @@
     "category": "Other",
     "date_posted": 1797924615,
     "date_updated": 1797924615,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "dreamwork-2027"
+    ]
+  },
+  {
+    "company_name": "Gdit",
+    "title": "GDIT Summer Internship Program \u2013 Summer 2027 Data Analytics Associate Internship",
+    "url": "https://gdit.wd5.myworkdayjobs.com/External_Career_Site/job/USA-VA-Falls-Church/GDIT-Summer-Internship-Program---Summer-2027-Data-Analytics-Associate-Internship_RQ233985-1",
+    "locations": [
+      "USA VA Falls Church"
+    ],
+    "terms": [],
+    "category": "Other",
+    "date_posted": 1797923876,
+    "date_updated": 1797923876,
     "active": true,
     "is_visible": true,
     "_sources": [
@@ -21511,6 +21676,23 @@
     ]
   },
   {
+    "company_name": "Takeda Pharmaceutical",
+    "title": "2027 Summer Internship Program: Business Excellence Intern",
+    "url": "https://takeda.wd502.myworkdayjobs.com/external/job/USA---IL---Round-Lake-Innovation-Park/XMLNAME-2027-Summer-Internship-Program--Business-Excellence-Intern_R0193739",
+    "locations": [
+      "USA - IL - Round Lake Innovation Park"
+    ],
+    "terms": [],
+    "category": "Other",
+    "date_posted": 1797915767,
+    "date_updated": 1797915767,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "dreamwork-2027"
+    ]
+  },
+  {
     "company_name": "Insulet",
     "title": "Intern, Product Analytics: June-August 2027 (Hybrid)",
     "url": "https://insulet.wd5.myworkdayjobs.com/insuletcareers/job/US---Massachusetts/Intern--Product-Analytics--June-August-2027--Hybrid-_REQ-2026-18171",
@@ -21538,23 +21720,6 @@
     "category": "Other",
     "date_posted": 1797915060,
     "date_updated": 1797915060,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "dreamwork-2027"
-    ]
-  },
-  {
-    "company_name": "Takeda Pharmaceutical",
-    "title": "2027 Summer Internship Program: Business Excellence Intern",
-    "url": "https://takeda.wd502.myworkdayjobs.com/external/job/USA---IL---Round-Lake-Innovation-Park/XMLNAME-2027-Summer-Internship-Program--Business-Excellence-Intern_R0193739",
-    "locations": [
-      "USA - IL - Round Lake Innovation Park"
-    ],
-    "terms": [],
-    "category": "Other",
-    "date_posted": 1797914982,
-    "date_updated": 1797914982,
     "active": true,
     "is_visible": true,
     "_sources": [
@@ -21748,6 +21913,23 @@
     "category": "Other",
     "date_posted": 1797907553,
     "date_updated": 1797907553,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "dreamwork-2027"
+    ]
+  },
+  {
+    "company_name": "Booz Allen Hamilton",
+    "title": "Software Engineer Intern",
+    "url": "https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/McLean-VA/Software-Engineer-Intern_R0255712",
+    "locations": [
+      "McLean, VA"
+    ],
+    "terms": [],
+    "category": "Other",
+    "date_posted": 1797906883,
+    "date_updated": 1797906883,
     "active": true,
     "is_visible": true,
     "_sources": [
@@ -22352,23 +22534,6 @@
     "is_visible": true,
     "_sources": [
       "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Booz Allen Hamilton",
-    "title": "Software Engineer Intern",
-    "url": "https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/McLean-VA/Software-Engineer-Intern_R0255712",
-    "locations": [
-      "McLean, VA"
-    ],
-    "terms": [],
-    "category": "Other",
-    "date_posted": 1797905623,
-    "date_updated": 1797905623,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "dreamwork-2027"
     ]
   },
   {
@@ -24623,6 +24788,23 @@
     ]
   },
   {
+    "company_name": "T-Mobile",
+    "title": "Summer 2027 Product Manager, AI Consumer Services Internship",
+    "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Product-Manager--AI-Consumer-Services-Internship_REQ385137",
+    "locations": [
+      "Bellevue, Washington"
+    ],
+    "terms": [],
+    "category": "Other",
+    "date_posted": 1797871006,
+    "date_updated": 1797871006,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "dreamwork-2027"
+    ]
+  },
+  {
     "company_name": "Westinghouse Electric Company",
     "title": "Summer Intern - Advanced Sensors",
     "url": "https://careers.westinghousenuclear.com/job/Pittsburgh-Summer-Intern-Advanced-Sensors-PA-15122/1460307700/?ats=successfactors",
@@ -24678,23 +24860,6 @@
     "is_visible": true,
     "_sources": [
       "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Gdit",
-    "title": "GDIT Summer Internship Program \u2013 Summer 2027 Data Analytics Associate Internship",
-    "url": "https://gdit.wd5.myworkdayjobs.com/External_Career_Site/job/USA-VA-Falls-Church/GDIT-Summer-Internship-Program---Summer-2027-Data-Analytics-Associate-Internship_RQ233985-1",
-    "locations": [
-      "USA VA Falls Church"
-    ],
-    "terms": [],
-    "category": "Other",
-    "date_posted": 1797868113,
-    "date_updated": 1797868113,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "dreamwork-2027"
     ]
   },
   {
@@ -24932,23 +25097,6 @@
     "is_visible": true,
     "_sources": [
       "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Cisco",
-    "title": "Site Reliability Engineer I (Intern) - United States",
-    "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/RTP-North-Carolina-US/Site-Reliability-Engineer-I--Intern----United-States_2029867",
-    "locations": [
-      "RTP, North Carolina, US"
-    ],
-    "terms": [],
-    "category": "Other",
-    "date_posted": 1797866217,
-    "date_updated": 1797866217,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "dreamwork-2027"
     ]
   },
   {
@@ -25200,23 +25348,6 @@
     ]
   },
   {
-    "company_name": "T-Mobile",
-    "title": "Summer 2027 Product Manager, AI Consumer Services Internship",
-    "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Product-Manager--AI-Consumer-Services-Internship_REQ385137",
-    "locations": [
-      "Bellevue, Washington"
-    ],
-    "terms": [],
-    "category": "Other",
-    "date_posted": 1797846241,
-    "date_updated": 1797846241,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "dreamwork-2027"
-    ]
-  },
-  {
     "company_name": "Alliance",
     "title": "Customer Loyalty Data Analytics Intern - Franklin, TN - Summer 2027",
     "url": "https://alliance.wd3.myworkdayjobs.com/nissanjobs/job/Franklin-Tennessee---United-States-of-America/Customer-Loyalty-Data-Analytics-Intern---Franklin--TN---Summer-2027_R00217433",
@@ -25225,8 +25356,8 @@
     ],
     "terms": [],
     "category": "Other",
-    "date_posted": 1797841898,
-    "date_updated": 1797841898,
+    "date_posted": 1797842839,
+    "date_updated": 1797842839,
     "active": true,
     "is_visible": true,
     "_sources": [
@@ -26061,23 +26192,6 @@
     ]
   },
   {
-    "company_name": "tarte cosmetics",
-    "title": "Spring 2027 Digital Design Internship",
-    "url": "https://apply.workable.com/tarte-inc/j/2BEEC9E089",
-    "locations": [
-      "New York, United States"
-    ],
-    "terms": [],
-    "category": "Other",
-    "date_posted": 1797740901,
-    "date_updated": 1797740901,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "dreamwork-2027"
-    ]
-  },
-  {
     "company_name": "Code Metal",
     "title": "Research Intern, Formal Methods",
     "url": "https://go.vansh.nyc/26d",
@@ -26129,23 +26243,6 @@
     ]
   },
   {
-    "company_name": "Evolv Technologies Holdings",
-    "title": "Front-End Software Engineering Intern (Summer 27')",
-    "url": "https://apply.workable.com/evolv-technology/j/164E81E772",
-    "locations": [
-      "Waltham, Massachusetts, United States"
-    ],
-    "terms": [],
-    "category": "Other",
-    "date_posted": 1797724346,
-    "date_updated": 1797724346,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "dreamwork-2027"
-    ]
-  },
-  {
     "company_name": "T-Mobile",
     "title": "Summer 2027 CSOC Internship",
     "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-CSOC-Internship_REQ386277",
@@ -26156,23 +26253,6 @@
     "category": "Other",
     "date_posted": 1797715408,
     "date_updated": 1797715408,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "dreamwork-2027"
-    ]
-  },
-  {
-    "company_name": "Saint-Gobain",
-    "title": "Manufacturing Data & Business Intelligence Intern",
-    "url": "https://emea9-foc.sabatalentlink.com/syndicated/lay/jsoutputinitrapido.cfm?component=lay9999_jdesc100a&ID=Q2FFK026203F3VBQBLO7V8M1O&nPostingTargetID=334826",
-    "locations": [
-      "New York"
-    ],
-    "terms": [],
-    "category": "Other",
-    "date_posted": 1797715258,
-    "date_updated": 1797715258,
     "active": true,
     "is_visible": true,
     "_sources": [
@@ -26349,23 +26429,6 @@
     ]
   },
   {
-    "company_name": "Chicago Transit Authority",
-    "title": "2027-2028 Yearlong Project and Data Analytics Intern",
-    "url": "https://chicagotransit.taleo.net/careersection/jobdetail.ftl?job=54702",
-    "locations": [
-      "USA - Illinois - Chicago"
-    ],
-    "terms": [],
-    "category": "Other",
-    "date_posted": 1797714575,
-    "date_updated": 1797714575,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "dreamwork-2027"
-    ]
-  },
-  {
     "company_name": "University of Kansas",
     "title": "Communications and Advancement Graphic Design Intern - Student Hourly",
     "url": "https://sjobs.brassring.com/tgnewui/search/home/homewithpreload?partnerid=25752&siteid=5542&pagetype=jobdetails&jobid=5241241",
@@ -26376,23 +26439,6 @@
     "category": "Other",
     "date_posted": 1797711787,
     "date_updated": 1797711787,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "dreamwork-2027"
-    ]
-  },
-  {
-    "company_name": "Chicago Transit Authority",
-    "title": "2027-2028 Yearlong Safety Data Analyst Intern",
-    "url": "https://chicagotransit.taleo.net/careersection/jobdetail.ftl?job=54689",
-    "locations": [
-      "USA - Illinois - Chicago"
-    ],
-    "terms": [],
-    "category": "Other",
-    "date_posted": 1797711049,
-    "date_updated": 1797711049,
     "active": true,
     "is_visible": true,
     "_sources": [
@@ -26436,23 +26482,6 @@
     ]
   },
   {
-    "company_name": "Ls3p",
-    "title": "2027 Summer Intern - Architecture",
-    "url": "https://boards.greenhouse.io/ls3p/jobs/5275286007",
-    "locations": [
-      "Charleston, South Carolina, United States"
-    ],
-    "terms": [],
-    "category": "Other",
-    "date_posted": 1797708605,
-    "date_updated": 1797708605,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "dreamwork-2027"
-    ]
-  },
-  {
     "company_name": "Diablo Tools",
     "title": "Video Production Intern - Summer 2027 - Diablo Tools",
     "url": "https://jobs.smartrecruiters.com/boschgroup/744000167960469",
@@ -26463,210 +26492,6 @@
     "category": "Other",
     "date_posted": 1797707588,
     "date_updated": 1797707588,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "dreamwork-2027"
-    ]
-  },
-  {
-    "company_name": "Ls3p",
-    "title": "2027 Summer Intern - Architecture",
-    "url": "https://boards.greenhouse.io/ls3p/jobs/5320436007",
-    "locations": [
-      "Jacksonville, Florida, United States"
-    ],
-    "terms": [],
-    "category": "Other",
-    "date_posted": 1797707321,
-    "date_updated": 1797707321,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "dreamwork-2027"
-    ]
-  },
-  {
-    "company_name": "Ls3p",
-    "title": "2027 Summer Intern - Architecture",
-    "url": "https://boards.greenhouse.io/ls3p/jobs/5320420007",
-    "locations": [
-      "Greensboro, North Carolina, United States"
-    ],
-    "terms": [],
-    "category": "Other",
-    "date_posted": 1797707294,
-    "date_updated": 1797707294,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "dreamwork-2027"
-    ]
-  },
-  {
-    "company_name": "3 Star Lettuce",
-    "title": "Product Development Intern",
-    "url": "https://3starlettuce.applicantpro.com/jobs/4308783",
-    "locations": [
-      "39 Gonzales River Rd, Gonzales, CA, USA"
-    ],
-    "terms": [],
-    "category": "Other",
-    "date_posted": 1797707270,
-    "date_updated": 1797707270,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "dreamwork-2027"
-    ]
-  },
-  {
-    "company_name": "Chicago Transit Authority",
-    "title": "2027-2028 Yearlong Safety and Security Certification Engineer Intern",
-    "url": "https://chicagotransit.taleo.net/careersection/jobdetail.ftl?job=54639",
-    "locations": [
-      "USA - Illinois - Chicago"
-    ],
-    "terms": [],
-    "category": "Other",
-    "date_posted": 1797707234,
-    "date_updated": 1797707234,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "dreamwork-2027"
-    ]
-  },
-  {
-    "company_name": "Ls3p",
-    "title": "2027 Summer Intern - Architecture",
-    "url": "https://boards.greenhouse.io/ls3p/jobs/5210223007",
-    "locations": [
-      "Greenville, South Carolina, United States"
-    ],
-    "terms": [],
-    "category": "Other",
-    "date_posted": 1797706583,
-    "date_updated": 1797706583,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "dreamwork-2027"
-    ]
-  },
-  {
-    "company_name": "Chicago Transit Authority",
-    "title": "2027-2028 Yearlong Instructional Design and eLearning Intern",
-    "url": "https://chicagotransit.taleo.net/careersection/jobdetail.ftl?job=54638",
-    "locations": [
-      "USA - Illinois - Chicago"
-    ],
-    "terms": [],
-    "category": "Other",
-    "date_posted": 1797705967,
-    "date_updated": 1797705967,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "dreamwork-2027"
-    ]
-  },
-  {
-    "company_name": "Ls3p",
-    "title": "2027 Summer Intern - Architecture",
-    "url": "https://boards.greenhouse.io/ls3p/jobs/5320433007",
-    "locations": [
-      "Columbia, South Carolina, United States"
-    ],
-    "terms": [],
-    "category": "Other",
-    "date_posted": 1797705498,
-    "date_updated": 1797705498,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "dreamwork-2027"
-    ]
-  },
-  {
-    "company_name": "Chicago Transit Authority",
-    "title": "2027-2028 Yearlong Video Production and eLearning Intern",
-    "url": "https://chicagotransit.taleo.net/careersection/jobdetail.ftl?job=54688",
-    "locations": [
-      "USA - Illinois - Chicago"
-    ],
-    "terms": [],
-    "category": "Other",
-    "date_posted": 1797704067,
-    "date_updated": 1797704067,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "dreamwork-2027"
-    ]
-  },
-  {
-    "company_name": "Stout Industrial Technology",
-    "title": "Field Data Collection Intern",
-    "url": "https://stout.applicantpro.com/jobs/4308803",
-    "locations": [
-      "90 Monterey Salinas Highway, Salinas, CA, USA"
-    ],
-    "terms": [],
-    "category": "Other",
-    "date_posted": 1797703357,
-    "date_updated": 1797703357,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "dreamwork-2027"
-    ]
-  },
-  {
-    "company_name": "Hoar",
-    "title": "IT Internship Spring 2026",
-    "url": "https://jobs.jobvite.com/hoar/job/o35fBfwI",
-    "locations": [
-      "Birmingham, Alabama"
-    ],
-    "terms": [],
-    "category": "Other",
-    "date_posted": 1797703041,
-    "date_updated": 1797703041,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "dreamwork-2027"
-    ]
-  },
-  {
-    "company_name": "Ls3p",
-    "title": "2027 Summer Intern - Architecture",
-    "url": "https://boards.greenhouse.io/ls3p/jobs/5320573007",
-    "locations": [
-      "Savannah, Georgia, United States"
-    ],
-    "terms": [],
-    "category": "Other",
-    "date_posted": 1797700842,
-    "date_updated": 1797700842,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "dreamwork-2027"
-    ]
-  },
-  {
-    "company_name": "Chicago Transit Authority",
-    "title": "2027-2028 Yearlong Human Resources Graphic Design Intern",
-    "url": "https://chicagotransit.taleo.net/careersection/jobdetail.ftl?job=54690",
-    "locations": [
-      "USA - Illinois - Chicago"
-    ],
-    "terms": [],
-    "category": "Other",
-    "date_posted": 1797700632,
-    "date_updated": 1797700632,
     "active": true,
     "is_visible": true,
     "_sources": [
@@ -26789,23 +26614,6 @@
     "is_visible": true,
     "_sources": [
       "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Lanteris Space",
-    "title": "Intern, RF Design Engineering",
-    "url": "https://intuitivemachines.wd115.myworkdayjobs.com/lanterisspace/job/san-jose-ca/intern--rf-design-engineering_r24660",
-    "locations": [
-      "San Jose, CA"
-    ],
-    "terms": [],
-    "category": "Other",
-    "date_posted": 1797689148,
-    "date_updated": 1797689148,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "dreamwork-2027"
     ]
   },
   {
@@ -26965,8 +26773,8 @@
     ],
     "terms": [],
     "category": "Other",
-    "date_posted": 1797656905,
-    "date_updated": 1797656905,
+    "date_posted": 1797657387,
+    "date_updated": 1797657387,
     "active": true,
     "is_visible": true,
     "_sources": [
@@ -26988,26 +26796,6 @@
     "is_visible": true,
     "_sources": [
       "dreamwork-2027"
-    ]
-  },
-  {
-    "company_name": "Disney",
-    "title": "Site Reliability Engineering Intern",
-    "url": "https://go.vansh.nyc/25T",
-    "locations": [
-      "Orlando, FL"
-    ],
-    "terms": [
-      "Summer"
-    ],
-    "category": "Other",
-    "date_posted": 1797653205,
-    "date_updated": 1797653500,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
     ]
   },
   {
@@ -29071,6 +28859,23 @@
     ]
   },
   {
+    "company_name": "CACI",
+    "title": "Cyber Engineering Intern - Summer 2027",
+    "url": "https://caci.wd1.myworkdayjobs.com/External/job/Aberdeen-Proving-Ground-MD-US/Cyber-Engineering-Intern---Summer-2027_336283",
+    "locations": [
+      "Aberdeen Proving Ground, MD, US"
+    ],
+    "terms": [],
+    "category": "Other",
+    "date_posted": 1797623369,
+    "date_updated": 1797623369,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "dreamwork-2027"
+    ]
+  },
+  {
     "company_name": "Motorola Solutions",
     "title": "C# Developer Intern",
     "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Glasgow-UK-ZUK118/Intern-C--Developer_R70541",
@@ -29649,6 +29454,23 @@
     ]
   },
   {
+    "company_name": "Leidos",
+    "title": "Network Orchestration and Analytics Engineering Intern",
+    "url": "https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Network-Orchestration-and-Analytics-Engineering-Intern_R-00198788",
+    "locations": [
+      "6314 Remote/Teleworker US"
+    ],
+    "terms": [],
+    "category": "Other",
+    "date_posted": 1797619156,
+    "date_updated": 1797619156,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "dreamwork-2027"
+    ]
+  },
+  {
     "company_name": "Tanium",
     "title": "AI Data Scientist Intern - Summer 2027",
     "url": "https://job-boards.greenhouse.io/tanium/jobs/8176472",
@@ -29663,26 +29485,6 @@
     "is_visible": true,
     "_sources": [
       "dreamwork-2027"
-    ]
-  },
-  {
-    "company_name": "Disney",
-    "title": "AI Software Engineering Intern",
-    "url": "https://go.vansh.nyc/24Y",
-    "locations": [
-      "Orlando, FL"
-    ],
-    "terms": [
-      "Summer"
-    ],
-    "category": "Other",
-    "date_posted": 1797617219,
-    "date_updated": 1797617489,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
     ]
   },
   {
@@ -29801,6 +29603,23 @@
     ]
   },
   {
+    "company_name": "Salesforce",
+    "title": "Summer 2027 Intern - Product & Program Management",
+    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Product---Program-Management_JR372808-1",
+    "locations": [
+      "California - San Francisco; New York - New York"
+    ],
+    "terms": [],
+    "category": "Other",
+    "date_posted": 1797615115,
+    "date_updated": 1797615115,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "dreamwork-2027"
+    ]
+  },
+  {
     "company_name": "Boston Dynamics",
     "title": "Software Intern, General Software - Logistics Robotics, Stretch Team",
     "url": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Software-Intern--General-Software---Logistics-Robotics--Stretch-Team_R3548",
@@ -29811,23 +29630,6 @@
     "category": "Other",
     "date_posted": 1797614838,
     "date_updated": 1797614838,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "dreamwork-2027"
-    ]
-  },
-  {
-    "company_name": "Salesforce",
-    "title": "Summer 2027 Intern - Product & Program Management",
-    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Product---Program-Management_JR372808-1",
-    "locations": [
-      "California - San Francisco; New York - New York"
-    ],
-    "terms": [],
-    "category": "Other",
-    "date_posted": 1797614501,
-    "date_updated": 1797614501,
     "active": true,
     "is_visible": true,
     "_sources": [
@@ -29883,8 +29685,8 @@
     ],
     "terms": [],
     "category": "Other",
-    "date_posted": 1797611411,
-    "date_updated": 1797611411,
+    "date_posted": 1797611552,
+    "date_updated": 1797611552,
     "active": true,
     "is_visible": true,
     "_sources": [
@@ -30434,23 +30236,6 @@
     ]
   },
   {
-    "company_name": "CACI",
-    "title": "Cyber Engineering Intern - Summer 2027",
-    "url": "https://caci.wd1.myworkdayjobs.com/External/job/Aberdeen-Proving-Ground-MD-US/Cyber-Engineering-Intern---Summer-2027_336283",
-    "locations": [
-      "Aberdeen Proving Ground, MD, US"
-    ],
-    "terms": [],
-    "category": "Other",
-    "date_posted": 1797600434,
-    "date_updated": 1797600434,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "dreamwork-2027"
-    ]
-  },
-  {
     "company_name": "Ohiohealth",
     "title": "Customer Insights Intern",
     "url": "https://ohiohealth.wd5.myworkdayjobs.com/ohiohealthjobs/job/HYBRID---BLOM-ADMINISTRATIVE-CAMPUS/Customer-Insights-Intern_JR159438",
@@ -30519,23 +30304,6 @@
     "category": "Other",
     "date_posted": 1797597566,
     "date_updated": 1797597566,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "dreamwork-2027"
-    ]
-  },
-  {
-    "company_name": "Leidos",
-    "title": "Network Orchestration and Analytics Engineering Intern",
-    "url": "https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Network-Orchestration-and-Analytics-Engineering-Intern_R-00198788",
-    "locations": [
-      "6314 Remote/Teleworker US"
-    ],
-    "terms": [],
-    "category": "Other",
-    "date_posted": 1797596427,
-    "date_updated": 1797596427,
     "active": true,
     "is_visible": true,
     "_sources": [
@@ -35652,23 +35420,6 @@
     ]
   },
   {
-    "company_name": "MSD",
-    "title": "2027 Future Talent Program - Global Security and Enterprise Resilience - Intern",
-    "url": "https://msd.wd5.myworkdayjobs.com/searchjobs/job/usa---new-jersey---rahway/xmlname-2027-future-talent-program---global-security-and-enterprise-resilience---intern_r431528",
-    "locations": [
-      "USA - New Jersey - Rahway"
-    ],
-    "terms": [],
-    "category": "Other",
-    "date_posted": 1797493291,
-    "date_updated": 1797493291,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "dreamwork-2027"
-    ]
-  },
-  {
     "company_name": "NVIDIA",
     "title": "Developer Relations Intern, Physical AI",
     "url": "https://go.vansh.nyc/23v",
@@ -35808,23 +35559,6 @@
     ]
   },
   {
-    "company_name": "State Street",
-    "title": "AI Engineering Intern - Full-time Internship (Jan - June 2027)",
-    "url": "https://statestreet.wd1.myworkdayjobs.com/global/job/Cambridge-Massachusetts/AI-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801273",
-    "locations": [
-      "Cambridge, Massachusetts"
-    ],
-    "terms": [],
-    "category": "Other",
-    "date_posted": 1797489367,
-    "date_updated": 1797489367,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "dreamwork-2027"
-    ]
-  },
-  {
     "company_name": "Mouser",
     "title": "Software Development Engineer Intern",
     "url": "https://go.vansh.nyc/22c",
@@ -35910,8 +35644,8 @@
     ],
     "terms": [],
     "category": "Other",
-    "date_posted": 1797482982,
-    "date_updated": 1797482982,
+    "date_posted": 1797483769,
+    "date_updated": 1797483769,
     "active": true,
     "is_visible": true,
     "_sources": [
@@ -35927,8 +35661,8 @@
     ],
     "terms": [],
     "category": "Other",
-    "date_posted": 1797482982,
-    "date_updated": 1797482982,
+    "date_posted": 1797483769,
+    "date_updated": 1797483769,
     "active": true,
     "is_visible": true,
     "_sources": [
@@ -36034,23 +35768,6 @@
     "_sources": [
       "vanshb03-2026",
       "vanshb03-2027"
-    ]
-  },
-  {
-    "company_name": "Lanteris Space",
-    "title": "Intern, Electrical Hardware Engineering - Digital",
-    "url": "https://intuitivemachines.wd115.myworkdayjobs.com/lanterisspace/job/san-jose-ca/intern--electrical-hardware-engineering---digital_r24630",
-    "locations": [
-      "San Jose, CA"
-    ],
-    "terms": [],
-    "category": "Other",
-    "date_posted": 1797479668,
-    "date_updated": 1797479668,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "dreamwork-2027"
     ]
   },
   {
@@ -36532,14 +36249,16 @@
     ]
   },
   {
-    "company_name": "Cvshealth",
-    "title": "Innovation & Technology Internship - Technology & Security \u2013 Summer 2027 (Undergraduate)",
-    "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/Innovation---Technology-Internship---Technology---Security---Summer-2027--Undergraduate-_R1081237",
-    "locations": [],
+    "company_name": "Parsons Corporation",
+    "title": "Data Science Intern (Summer 2027)",
+    "url": "https://parsons.wd5.myworkdayjobs.com/Search/job/US---AL-Huntsville/Data-Science-Intern--Summer-2027-_R189304",
+    "locations": [
+      "US - AL, Huntsville"
+    ],
     "terms": [],
     "category": "Other",
-    "date_posted": 1797470483,
-    "date_updated": 1797470483,
+    "date_posted": 1797470394,
+    "date_updated": 1797470394,
     "active": true,
     "is_visible": true,
     "_sources": [
@@ -37734,8 +37453,8 @@
     ],
     "terms": [],
     "category": "Other",
-    "date_posted": 1797454374,
-    "date_updated": 1797454374,
+    "date_posted": 1797454913,
+    "date_updated": 1797454913,
     "active": true,
     "is_visible": true,
     "_sources": [
@@ -38760,8 +38479,8 @@
     ],
     "terms": [],
     "category": "Other",
-    "date_posted": 1797443680,
-    "date_updated": 1797443680,
+    "date_posted": 1797444083,
+    "date_updated": 1797444083,
     "active": true,
     "is_visible": true,
     "_sources": [
@@ -38843,6 +38562,38 @@
     ]
   },
   {
+    "company_name": "Cvshealth",
+    "title": "Innovation & Technology Internship - Technology & Security \u2013 Summer 2027 (Undergraduate)",
+    "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/Innovation---Technology-Internship---Technology---Security---Summer-2027--Undergraduate-_R1081237",
+    "locations": [],
+    "terms": [],
+    "category": "Other",
+    "date_posted": 1797440877,
+    "date_updated": 1797440877,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "dreamwork-2027"
+    ]
+  },
+  {
+    "company_name": "Jabil Circuit",
+    "title": "Automation Engineer (MDC) Intern",
+    "url": "https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/Clinton-MA/Automation-Engineer--MDC--Intern_J2471651",
+    "locations": [
+      "Clinton, MA"
+    ],
+    "terms": [],
+    "category": "Other",
+    "date_posted": 1797440806,
+    "date_updated": 1797440806,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "dreamwork-2027"
+    ]
+  },
+  {
     "company_name": "Magnet Forensics",
     "title": "Software Developer Co-op",
     "url": "https://go.vansh.nyc/GD",
@@ -38901,6 +38652,23 @@
     "_sources": [
       "vanshb03-2026",
       "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Adobe",
+    "title": "2027 Intern \u2013 Product Designer",
+    "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Francisco/XMLNAME-2027-Intern---Experience-Design_R173804",
+    "locations": [
+      "San Francisco; San Jose"
+    ],
+    "terms": [],
+    "category": "Other",
+    "date_posted": 1797437816,
+    "date_updated": 1797437816,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "dreamwork-2027"
     ]
   },
   {
@@ -38982,23 +38750,6 @@
     "_sources": [
       "vanshb03-2026",
       "vanshb03-2027"
-    ]
-  },
-  {
-    "company_name": "Adobe",
-    "title": "2027 Intern \u2013 Product Designer",
-    "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Francisco/XMLNAME-2027-Intern---Experience-Design_R173804",
-    "locations": [
-      "San Francisco; San Jose"
-    ],
-    "terms": [],
-    "category": "Other",
-    "date_posted": 1797436960,
-    "date_updated": 1797436960,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "dreamwork-2027"
     ]
   },
   {
@@ -39310,23 +39061,6 @@
     ]
   },
   {
-    "company_name": "Parsons Corporation",
-    "title": "Data Science Intern (Summer 2027)",
-    "url": "https://parsons.wd5.myworkdayjobs.com/Search/job/US---AL-Huntsville/Data-Science-Intern--Summer-2027-_R189304",
-    "locations": [
-      "US - AL, Huntsville"
-    ],
-    "terms": [],
-    "category": "Other",
-    "date_posted": 1797432065,
-    "date_updated": 1797432065,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "dreamwork-2027"
-    ]
-  },
-  {
     "company_name": "Molina",
     "title": "Data Analytics Internship (Remote) \u2013 Summer 2027 (Undergraduate)",
     "url": "https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2040160",
@@ -39517,23 +39251,6 @@
     "is_visible": true,
     "_sources": [
       "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Jabil Circuit",
-    "title": "Automation Engineer (MDC) Intern",
-    "url": "https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/Clinton-MA/Automation-Engineer--MDC--Intern_J2471651",
-    "locations": [
-      "Clinton, MA"
-    ],
-    "terms": [],
-    "category": "Other",
-    "date_posted": 1797417093,
-    "date_updated": 1797417093,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "dreamwork-2027"
     ]
   },
   {
@@ -39896,6 +39613,24 @@
     ]
   },
   {
+    "company_name": "Pultegroup",
+    "title": "Product Strategy Intern Summer 2027 (PGP Title)",
+    "url": "https://pultegroup.wd1.myworkdayjobs.com/pgi/job/Coppell-TX/Product-Strategy-Intern-Summer-2027--PGP-Title-_JR9900",
+    "locations": [
+      "Coppell, TX"
+    ],
+    "terms": [],
+    "category": "Other",
+    "date_posted": 1797401850,
+    "date_updated": 1797401850,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "dreamwork-2027",
+      "applyguy-2027"
+    ]
+  },
+  {
     "company_name": "Catholic Charities Of The Archdiocese",
     "title": "Development Analytics Intern, Fund Development",
     "url": "https://go.vansh.nyc/22k",
@@ -40000,21 +39735,20 @@
     ]
   },
   {
-    "company_name": "Pultegroup",
-    "title": "Product Strategy Intern Summer 2027 (PGP Title)",
-    "url": "https://pultegroup.wd1.myworkdayjobs.com/pgi/job/Coppell-TX/Product-Strategy-Intern-Summer-2027--PGP-Title-_JR9900",
+    "company_name": "CrowdStrike",
+    "title": "Threat Intelligence Launch Intern (Summer 2027)",
+    "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Arlington-VA/Threat-Intelligence-Launch-Intern--Summer-2027-_R30616",
     "locations": [
-      "Coppell, TX"
+      "USA - Arlington, VA"
     ],
     "terms": [],
     "category": "Other",
-    "date_posted": 1797401075,
-    "date_updated": 1797401075,
+    "date_posted": 1797400015,
+    "date_updated": 1797400015,
     "active": true,
     "is_visible": true,
     "_sources": [
-      "dreamwork-2027",
-      "applyguy-2027"
+      "dreamwork-2027"
     ]
   },
   {
@@ -40028,23 +39762,6 @@
     "category": "Other",
     "date_posted": 1797399819,
     "date_updated": 1797399819,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "dreamwork-2027"
-    ]
-  },
-  {
-    "company_name": "CrowdStrike",
-    "title": "Threat Intelligence Launch Intern (Summer 2027)",
-    "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Arlington-VA/Threat-Intelligence-Launch-Intern--Summer-2027-_R30616",
-    "locations": [
-      "USA - Arlington, VA"
-    ],
-    "terms": [],
-    "category": "Other",
-    "date_posted": 1797399145,
-    "date_updated": 1797399145,
     "active": true,
     "is_visible": true,
     "_sources": [
@@ -40354,57 +40071,6 @@
     ]
   },
   {
-    "company_name": "Cvshealth",
-    "title": "Analytics Consulting Services Corporate Internship \u2013 Summer 2027 (Undergraduate)",
-    "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/IL---Northbrook/Analytics-Consulting-Services-Corporate-Internship---Summer-2027--Undergraduate-_R1110959",
-    "locations": [
-      "IL - Northbrook"
-    ],
-    "terms": [],
-    "category": "Other",
-    "date_posted": 1797384083,
-    "date_updated": 1797384083,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "dreamwork-2027"
-    ]
-  },
-  {
-    "company_name": "Cvshealth",
-    "title": "Innovation & Technology Internship-Software Engineering:Platform & Applications-Summer2027 Undergrad",
-    "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/AZ---Scottsdale/Innovation-Technology-Internship-Software-Engineering--Platform---Applications-Summer-2027-Undergrad_R1081193",
-    "locations": [
-      "AZ - Scottsdale; TX - Dallas; CT - Hartford; RI - Woonsocket"
-    ],
-    "terms": [],
-    "category": "Other",
-    "date_posted": 1797384083,
-    "date_updated": 1797384083,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "dreamwork-2027"
-    ]
-  },
-  {
-    "company_name": "Cvshealth",
-    "title": "Medicare Business Analytics Corporate Internship \u2013 Summer 2027 (Undergraduate)",
-    "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/CT---Hartford/Medicare-Business-Analytics-Corporate-Internship---Summer-2027--Undergraduate-_R1052378",
-    "locations": [
-      "CT - Hartford"
-    ],
-    "terms": [],
-    "category": "Other",
-    "date_posted": 1797384083,
-    "date_updated": 1797384083,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "dreamwork-2027"
-    ]
-  },
-  {
     "company_name": "Samsung Research America Internship",
     "title": "2027 Summer Intern, Open Innovation, Visual Display Partnerships",
     "url": "https://boards.greenhouse.io/samsungresearchamericainternship/jobs/8981435002",
@@ -40519,6 +40185,23 @@
     ]
   },
   {
+    "company_name": "Invesco",
+    "title": "Early Career Intern \u2013 Offensive Security",
+    "url": "https://invesco.wd1.myworkdayjobs.com/IVZ/job/Houston-Texas/Early-Career-Intern---Offensive-Security_R-16145-1",
+    "locations": [
+      "Houston, Texas"
+    ],
+    "terms": [],
+    "category": "Other",
+    "date_posted": 1797382295,
+    "date_updated": 1797382295,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "dreamwork-2027"
+    ]
+  },
+  {
     "company_name": "GEICO",
     "title": "Software and AI Intern",
     "url": "https://go.vansh.nyc/222",
@@ -40578,23 +40261,6 @@
     "_sources": [
       "vanshb03-2026",
       "vanshb03-2027"
-    ]
-  },
-  {
-    "company_name": "Invesco",
-    "title": "Early Career Intern \u2013 Offensive Security",
-    "url": "https://invesco.wd1.myworkdayjobs.com/IVZ/job/Houston-Texas/Early-Career-Intern---Offensive-Security_R-16145-1",
-    "locations": [
-      "Houston, Texas"
-    ],
-    "terms": [],
-    "category": "Other",
-    "date_posted": 1797381424,
-    "date_updated": 1797381424,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "dreamwork-2027"
     ]
   },
   {
@@ -41660,6 +41326,23 @@
     ]
   },
   {
+    "company_name": "JCI",
+    "title": "Air Handling Product Management & Engineering Intern",
+    "url": "https://jci.wd5.myworkdayjobs.com/JCI/job/York-Pennsylvania-United-States-of-America/Air-Handling-Application---Project-Engineering-Intern_WD30285140",
+    "locations": [
+      "York-Pennsylvania-United States of America"
+    ],
+    "terms": [],
+    "category": "Other",
+    "date_posted": 1797370415,
+    "date_updated": 1797370415,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "dreamwork-2027"
+    ]
+  },
+  {
     "company_name": "Instacart",
     "title": "Machine Learning Engineer, PhD Intern",
     "url": "https://instacart.careers/job/?gh_jid=8487902",
@@ -41687,23 +41370,6 @@
     "category": "Other",
     "date_posted": 1797370095,
     "date_updated": 1797370095,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "dreamwork-2027"
-    ]
-  },
-  {
-    "company_name": "JCI",
-    "title": "Air Handling Product Management & Engineering Intern",
-    "url": "https://jci.wd5.myworkdayjobs.com/JCI/job/York-Pennsylvania-United-States-of-America/Air-Handling-Application---Project-Engineering-Intern_WD30285140",
-    "locations": [
-      "York-Pennsylvania-United States of America"
-    ],
-    "terms": [],
-    "category": "Other",
-    "date_posted": 1797369859,
-    "date_updated": 1797369859,
     "active": true,
     "is_visible": true,
     "_sources": [
@@ -42308,6 +41974,23 @@
     ]
   },
   {
+    "company_name": "Mueller Water Products",
+    "title": "Product Engineering Intern",
+    "url": "https://muellerwaterproducts.wd5.myworkdayjobs.com/Mueller/job/Cleveland-TN/Product-Engineering-Intern_R6979",
+    "locations": [
+      "Cleveland, TN"
+    ],
+    "terms": [],
+    "category": "Other",
+    "date_posted": 1797363223,
+    "date_updated": 1797363223,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "dreamwork-2027"
+    ]
+  },
+  {
     "company_name": "Businessolver",
     "title": "Software Engineer Intern",
     "url": "https://www.businessolver.com/careers/openings/?gh_jid=8487756",
@@ -42400,23 +42083,6 @@
     "is_visible": true,
     "_sources": [
       "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Mueller Water Products",
-    "title": "Product Engineering Intern",
-    "url": "https://muellerwaterproducts.wd5.myworkdayjobs.com/Mueller/job/Cleveland-TN/Product-Engineering-Intern_R6979",
-    "locations": [
-      "Cleveland, TN"
-    ],
-    "terms": [],
-    "category": "Other",
-    "date_posted": 1797362468,
-    "date_updated": 1797362468,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "dreamwork-2027"
     ]
   },
   {
@@ -43006,6 +42672,23 @@
     ]
   },
   {
+    "company_name": "Cvshealth",
+    "title": "Analytics Consulting Services Corporate Internship \u2013 Summer 2027 (Undergraduate)",
+    "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/IL---Northbrook/Analytics-Consulting-Services-Corporate-Internship---Summer-2027--Undergraduate-_R1110959",
+    "locations": [
+      "IL - Northbrook"
+    ],
+    "terms": [],
+    "category": "Other",
+    "date_posted": 1797354477,
+    "date_updated": 1797354477,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "dreamwork-2027"
+    ]
+  },
+  {
     "company_name": "Shield AI",
     "title": "June 2027 Co-Op Software Engineer - Hardware Test - 6381",
     "url": "https://jobs.ashbyhq.com/shield/489116f1-7611-4c12-949e-b03bfc36b333",
@@ -43016,6 +42699,40 @@
     "category": "Other",
     "date_posted": 1797354475,
     "date_updated": 1797354475,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "dreamwork-2027"
+    ]
+  },
+  {
+    "company_name": "Cvshealth",
+    "title": "Medicare Business Analytics Corporate Internship \u2013 Summer 2027 (Undergraduate)",
+    "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/CT---Hartford/Medicare-Business-Analytics-Corporate-Internship---Summer-2027--Undergraduate-_R1052378",
+    "locations": [
+      "CT - Hartford"
+    ],
+    "terms": [],
+    "category": "Other",
+    "date_posted": 1797354474,
+    "date_updated": 1797354474,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "dreamwork-2027"
+    ]
+  },
+  {
+    "company_name": "Cvshealth",
+    "title": "Innovation & Technology Internship-Software Engineering:Platform & Applications-Summer2027 Undergrad",
+    "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/AZ---Scottsdale/Innovation-Technology-Internship-Software-Engineering--Platform---Applications-Summer-2027-Undergrad_R1081193",
+    "locations": [
+      "AZ - Scottsdale; TX - Dallas; CT - Hartford; RI - Woonsocket"
+    ],
+    "terms": [],
+    "category": "Other",
+    "date_posted": 1797354464,
+    "date_updated": 1797354464,
     "active": true,
     "is_visible": true,
     "_sources": [
@@ -43476,23 +43193,6 @@
     ]
   },
   {
-    "company_name": "Savannah River National Laboratory",
-    "title": "ASPIRE Software Developer Undergraduate Intern",
-    "url": "https://ewvl.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2164",
-    "locations": [
-      "Aiken, SC, United States"
-    ],
-    "terms": [],
-    "category": "Other",
-    "date_posted": 1797346593,
-    "date_updated": 1797346593,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "dreamwork-2027"
-    ]
-  },
-  {
     "company_name": "Clarios",
     "title": "Product Engineering: Modeling Intern (Summer 2027)",
     "url": "https://clarios.wd5.myworkdayjobs.com/clarioscareers/job/United-States-Wisconsin-Milwaukee/Product-Engineering--Modeling-Intern--Summer-2027-_WD49904",
@@ -43647,8 +43347,8 @@
     ],
     "terms": [],
     "category": "Other",
-    "date_posted": 1797322216,
-    "date_updated": 1797322216,
+    "date_posted": 1797322625,
+    "date_updated": 1797322625,
     "active": true,
     "is_visible": true,
     "_sources": [
@@ -43693,6 +43393,23 @@
     "_sources": [
       "vanshb03-2026",
       "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Global",
+    "title": "Data Science Intern",
+    "url": "https://global.wd1.myworkdayjobs.com/globalpartnerscareers/job/Newton-Office/Data-Science-Intern_R0032284",
+    "locations": [
+      "Newton Office"
+    ],
+    "terms": [],
+    "category": "Other",
+    "date_posted": 1797321139,
+    "date_updated": 1797321139,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "dreamwork-2027"
     ]
   },
   {
@@ -44060,6 +43777,57 @@
     ]
   },
   {
+    "company_name": "Crowe",
+    "title": "Data Analytics Developer Intern",
+    "url": "https://crowe.wd12.myworkdayjobs.com/External_Careers/job/Chicago-IL-USA/Data-Analytics-Developer-Intern_R-71041",
+    "locations": [
+      "Chicago IL USA"
+    ],
+    "terms": [],
+    "category": "Other",
+    "date_posted": 1797309944,
+    "date_updated": 1797309944,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "dreamwork-2027"
+    ]
+  },
+  {
+    "company_name": "Crowe",
+    "title": "Machine Learning Intern",
+    "url": "https://crowe.wd12.myworkdayjobs.com/External_Careers/job/Chicago-IL-USA/Machine-Learning-Intern_R-71005",
+    "locations": [
+      "Chicago IL USA; Washington DC USA; Tallahassee FL USA; Sarasota FL USA; Hartford CT USA (+31 more)"
+    ],
+    "terms": [],
+    "category": "Other",
+    "date_posted": 1797309944,
+    "date_updated": 1797309944,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "dreamwork-2027"
+    ]
+  },
+  {
+    "company_name": "Crowe",
+    "title": "Risk Technology Intern",
+    "url": "https://crowe.wd12.myworkdayjobs.com/External_Careers/job/Chicago-IL-USA/Risk-Technology-Intern_R-71051",
+    "locations": [
+      "Chicago IL USA; San Francisco CA USA; Los Angeles CA USA; Dallas TX USA; New York NY USA"
+    ],
+    "terms": [],
+    "category": "Other",
+    "date_posted": 1797309944,
+    "date_updated": 1797309944,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "dreamwork-2027"
+    ]
+  },
+  {
     "company_name": "Infleqtion",
     "title": "Embedded Systems Intern - Hardware Acceleration for QEC",
     "url": "https://apply.workable.com/coldquanta/j/588EF5FDD7/apply",
@@ -44123,57 +43891,6 @@
     ]
   },
   {
-    "company_name": "Crowe",
-    "title": "Data Analytics Developer Intern",
-    "url": "https://crowe.wd12.myworkdayjobs.com/External_Careers/job/Chicago-IL-USA/Data-Analytics-Developer-Intern_R-71041",
-    "locations": [
-      "Chicago IL USA"
-    ],
-    "terms": [],
-    "category": "Other",
-    "date_posted": 1797309053,
-    "date_updated": 1797309053,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "dreamwork-2027"
-    ]
-  },
-  {
-    "company_name": "Crowe",
-    "title": "Machine Learning Intern",
-    "url": "https://crowe.wd12.myworkdayjobs.com/External_Careers/job/Chicago-IL-USA/Machine-Learning-Intern_R-71005",
-    "locations": [
-      "Chicago IL USA; Washington DC USA; Tallahassee FL USA; Sarasota FL USA; Hartford CT USA (+31 more)"
-    ],
-    "terms": [],
-    "category": "Other",
-    "date_posted": 1797309053,
-    "date_updated": 1797309053,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "dreamwork-2027"
-    ]
-  },
-  {
-    "company_name": "Crowe",
-    "title": "Risk Technology Intern",
-    "url": "https://crowe.wd12.myworkdayjobs.com/External_Careers/job/Chicago-IL-USA/Risk-Technology-Intern_R-71051",
-    "locations": [
-      "Chicago IL USA; San Francisco CA USA; Los Angeles CA USA; Dallas TX USA; New York NY USA"
-    ],
-    "terms": [],
-    "category": "Other",
-    "date_posted": 1797309053,
-    "date_updated": 1797309053,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "dreamwork-2027"
-    ]
-  },
-  {
     "company_name": "Snap",
     "title": "Machine Learning Engineer Intern, Summer 2027",
     "url": "https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Machine-Learning-Engineer-Intern--Summer-2027_H127SWEMLEI",
@@ -44182,8 +43899,8 @@
     ],
     "terms": [],
     "category": "Other",
-    "date_posted": 1797308229,
-    "date_updated": 1797308229,
+    "date_posted": 1797309088,
+    "date_updated": 1797309088,
     "active": true,
     "is_visible": true,
     "_sources": [
@@ -44577,6 +44294,23 @@
     ]
   },
   {
+    "company_name": "Rehlko",
+    "title": "Product Engineering Intern 2027",
+    "url": "https://rehlko.wd12.myworkdayjobs.com/Reh/job/KohlerWI/Product-Engineering-Intern-2027_R05299",
+    "locations": [
+      "Kohler,WI"
+    ],
+    "terms": [],
+    "category": "Other",
+    "date_posted": 1797300973,
+    "date_updated": 1797300973,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "dreamwork-2027"
+    ]
+  },
+  {
     "company_name": "Skydio",
     "title": "Camera Systems Engineering Intern",
     "url": "https://jobs.ashbyhq.com/skydio/d0434556-f668-45f5-a20f-8cebc9565a52/application?embed=true",
@@ -44634,23 +44368,6 @@
     "_sources": [
       "vanshb03-2026",
       "vanshb03-2027"
-    ]
-  },
-  {
-    "company_name": "Rehlko",
-    "title": "Product Engineering Intern 2027",
-    "url": "https://rehlko.wd12.myworkdayjobs.com/Reh/job/KohlerWI/Product-Engineering-Intern-2027_R05299",
-    "locations": [
-      "Kohler,WI"
-    ],
-    "terms": [],
-    "category": "Other",
-    "date_posted": 1797300274,
-    "date_updated": 1797300274,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "dreamwork-2027"
     ]
   },
   {
@@ -49232,23 +48949,6 @@
     "is_visible": true,
     "_sources": [
       "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Global",
-    "title": "Data Science Intern",
-    "url": "https://global.wd1.myworkdayjobs.com/globalpartnerscareers/job/Newton-Office/Data-Science-Intern_R0032284",
-    "locations": [
-      "Newton Office"
-    ],
-    "terms": [],
-    "category": "Other",
-    "date_posted": 1797253569,
-    "date_updated": 1797253569,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "dreamwork-2027"
     ]
   },
   {
@@ -53956,6 +53656,23 @@
     ]
   },
   {
+    "company_name": "Micron",
+    "title": "Intern - DRAM Test Structure Design and Layout Engineering",
+    "url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---DRAM-Test-Structure-Design-and-Layout-Engineering_JR110341",
+    "locations": [
+      "Boise, ID - Main Site"
+    ],
+    "terms": [],
+    "category": "Other",
+    "date_posted": 1796993728,
+    "date_updated": 1796993728,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "dreamwork-2027"
+    ]
+  },
+  {
     "company_name": "Indianapolis Colts",
     "title": "Business Analytics Intern (2027-2028 Season)",
     "url": "https://jobs.dayforcehcm.com/indianapoliscolts/candidateportal/jobs/2221",
@@ -53990,16 +53707,16 @@
     ]
   },
   {
-    "company_name": "Micron",
-    "title": "Intern - DRAM Test Structure Design and Layout Engineering",
-    "url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---DRAM-Test-Structure-Design-and-Layout-Engineering_JR110341",
+    "company_name": "External Career CBOE",
+    "title": "UX Designer Intern",
+    "url": "https://cboe.wd1.myworkdayjobs.com/External_Career_CBOE/job/Chicago-IL/Software-Engineer-Intern_R-4654",
     "locations": [
-      "Boise, ID - Main Site"
+      "Chicago, IL; Kansas City, MO; New York, NY"
     ],
     "terms": [],
     "category": "Other",
-    "date_posted": 1796992844,
-    "date_updated": 1796992844,
+    "date_posted": 1796992500,
+    "date_updated": 1796992500,
     "active": true,
     "is_visible": true,
     "_sources": [
@@ -54158,23 +53875,6 @@
     "_sources": [
       "vanshb03-2026",
       "vanshb03-2027"
-    ]
-  },
-  {
-    "company_name": "External Career CBOE",
-    "title": "UX Designer Intern",
-    "url": "https://cboe.wd1.myworkdayjobs.com/External_Career_CBOE/job/Chicago-IL/Software-Engineer-Intern_R-4654",
-    "locations": [
-      "Chicago, IL; Kansas City, MO; New York, NY"
-    ],
-    "terms": [],
-    "category": "Other",
-    "date_posted": 1796991418,
-    "date_updated": 1796991418,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "dreamwork-2027"
     ]
   },
   {
@@ -54778,6 +54478,23 @@
     "is_visible": true,
     "_sources": [
       "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "HPE",
+    "title": "Cloud Developer Intern",
+    "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Sunnyvale-California-United-States-of-America/Cloud-Developer-Intern_1214074",
+    "locations": [
+      "Sunnyvale, California, United States of America"
+    ],
+    "terms": [],
+    "category": "Other",
+    "date_posted": 1796974471,
+    "date_updated": 1796974471,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "dreamwork-2027"
     ]
   },
   {
@@ -57704,6 +57421,23 @@
     ]
   },
   {
+    "company_name": "Until",
+    "title": "Hardware Intern, Instrument Fabrication",
+    "url": "https://jobs.lever.co/until/42ef2e0b-9320-40f6-80fd-dfd87bb90d46",
+    "locations": [
+      "Bay Area"
+    ],
+    "terms": [],
+    "category": "Other",
+    "date_posted": 1796929182,
+    "date_updated": 1796929182,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "dreamwork-2027"
+    ]
+  },
+  {
     "company_name": "Whitney Museum of American Art",
     "title": "[Summer 2027] Graphic Design Intern",
     "url": "https://whitneymuseumofamericanart.applytojob.com/apply/e73AXGMBfq/Summer-2027-Graphic-Design-Intern",
@@ -57895,6 +57629,23 @@
     ]
   },
   {
+    "company_name": "Colpipe",
+    "title": "Cyber Intern",
+    "url": "https://colpipe.wd1.myworkdayjobs.com/Search/job/Alpharetta-GA/Cyber-Intern_R0002102",
+    "locations": [
+      "Alpharetta, GA"
+    ],
+    "terms": [],
+    "category": "Other",
+    "date_posted": 1796925005,
+    "date_updated": 1796925005,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "dreamwork-2027"
+    ]
+  },
+  {
     "company_name": "Aon",
     "title": "IT/AI Engineer Intern",
     "url": "https://go.vansh.nyc/dU",
@@ -57975,6 +57726,23 @@
     ]
   },
   {
+    "company_name": "Salesforce",
+    "title": "Summer 2027 Intern - DevOps Engineer - Security & Government",
+    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---DevOps-Engineer---Security---Government_JR364927-2",
+    "locations": [
+      "California - San Francisco; Washington - Bellevue"
+    ],
+    "terms": [],
+    "category": "Other",
+    "date_posted": 1796923915,
+    "date_updated": 1796923915,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "dreamwork-2027"
+    ]
+  },
+  {
     "company_name": "Long-Lewis Career",
     "title": "Corporate - Graphic Design Intern",
     "url": "https://recruiting2.ultipro.com/oai1000oand/jobboard/d6079860-21a1-4f94-97c6-f6905dec5056/opportunitydetail?opportunityid=2512c085-50ae-4ee6-a49a-0c292f22bded",
@@ -57985,23 +57753,6 @@
     "category": "Other",
     "date_posted": 1796923912,
     "date_updated": 1796923912,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "dreamwork-2027"
-    ]
-  },
-  {
-    "company_name": "Salesforce",
-    "title": "Summer 2027 Intern - DevOps Engineer - Security & Government",
-    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---DevOps-Engineer---Security---Government_JR364927-2",
-    "locations": [
-      "California - San Francisco; Washington - Bellevue"
-    ],
-    "terms": [],
-    "category": "Other",
-    "date_posted": 1796923301,
-    "date_updated": 1796923301,
     "active": true,
     "is_visible": true,
     "_sources": [
@@ -58108,40 +57859,6 @@
     "_sources": [
       "vanshb03-2026",
       "vanshb03-2027"
-    ]
-  },
-  {
-    "company_name": "HPE",
-    "title": "Cloud Developer Intern",
-    "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Sunnyvale-California-United-States-of-America/Cloud-Developer-Intern_1214074",
-    "locations": [
-      "Sunnyvale, California, United States of America"
-    ],
-    "terms": [],
-    "category": "Other",
-    "date_posted": 1796921737,
-    "date_updated": 1796921737,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "dreamwork-2027"
-    ]
-  },
-  {
-    "company_name": "Colpipe",
-    "title": "Cyber Intern",
-    "url": "https://colpipe.wd1.myworkdayjobs.com/Search/job/Alpharetta-GA/Cyber-Intern_R0002102",
-    "locations": [
-      "Alpharetta, GA"
-    ],
-    "terms": [],
-    "category": "Other",
-    "date_posted": 1796921484,
-    "date_updated": 1796921484,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "dreamwork-2027"
     ]
   },
   {
@@ -58753,8 +58470,8 @@
     ],
     "terms": [],
     "category": "Other",
-    "date_posted": 1796883503,
-    "date_updated": 1796883503,
+    "date_posted": 1796884291,
+    "date_updated": 1796884291,
     "active": true,
     "is_visible": true,
     "_sources": [
@@ -58770,8 +58487,8 @@
     ],
     "terms": [],
     "category": "Other",
-    "date_posted": 1796883503,
-    "date_updated": 1796883503,
+    "date_posted": 1796884291,
+    "date_updated": 1796884291,
     "active": true,
     "is_visible": true,
     "_sources": [
@@ -58787,8 +58504,8 @@
     ],
     "terms": [],
     "category": "Other",
-    "date_posted": 1796883503,
-    "date_updated": 1796883503,
+    "date_posted": 1796884291,
+    "date_updated": 1796884291,
     "active": true,
     "is_visible": true,
     "_sources": [
@@ -58804,8 +58521,8 @@
     ],
     "terms": [],
     "category": "Other",
-    "date_posted": 1796883503,
-    "date_updated": 1796883503,
+    "date_posted": 1796884291,
+    "date_updated": 1796884291,
     "active": true,
     "is_visible": true,
     "_sources": [
@@ -58821,25 +58538,8 @@
     ],
     "terms": [],
     "category": "Other",
-    "date_posted": 1796883503,
-    "date_updated": 1796883503,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "dreamwork-2027"
-    ]
-  },
-  {
-    "company_name": "NC Careers",
-    "title": "A/V Production Technology Intern",
-    "url": "https://nc.wd108.myworkdayjobs.com/NC_Careers/job/McDowell-County-NC/A-V-Production-Technology-Intern_JR-129840",
-    "locations": [
-      "McDowell County, NC"
-    ],
-    "terms": [],
-    "category": "Other",
-    "date_posted": 1796883503,
-    "date_updated": 1796883503,
+    "date_posted": 1796884291,
+    "date_updated": 1796884291,
     "active": true,
     "is_visible": true,
     "_sources": [
@@ -58855,8 +58555,25 @@
     ],
     "terms": [],
     "category": "Other",
-    "date_posted": 1796883502,
-    "date_updated": 1796883502,
+    "date_posted": 1796884291,
+    "date_updated": 1796884291,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "dreamwork-2027"
+    ]
+  },
+  {
+    "company_name": "NC Careers",
+    "title": "A/V Production Technology Intern",
+    "url": "https://nc.wd108.myworkdayjobs.com/NC_Careers/job/McDowell-County-NC/A-V-Production-Technology-Intern_JR-129840",
+    "locations": [
+      "McDowell County, NC"
+    ],
+    "terms": [],
+    "category": "Other",
+    "date_posted": 1796884291,
+    "date_updated": 1796884291,
     "active": true,
     "is_visible": true,
     "_sources": [
@@ -59146,6 +58863,23 @@
     ]
   },
   {
+    "company_name": "Booz Allen Hamilton",
+    "title": "University, 2027 Summer Games Software Developer Intern - McLean, VA",
+    "url": "https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/McLean-VA/University--2027-Summer-Games-Software-Developer-Intern---McLean--VA_R0255033",
+    "locations": [
+      "McLean, VA"
+    ],
+    "terms": [],
+    "category": "Other",
+    "date_posted": 1796870083,
+    "date_updated": 1796870083,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "dreamwork-2027"
+    ]
+  },
+  {
     "company_name": "Crane Co.",
     "title": "Test Engineer Intern",
     "url": "https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Test-Engineering-Intern_JR103024",
@@ -59200,23 +58934,6 @@
     "is_visible": true,
     "_sources": [
       "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Booz Allen Hamilton",
-    "title": "University, 2027 Summer Games Software Developer Intern - McLean, VA",
-    "url": "https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/McLean-VA/University--2027-Summer-Games-Software-Developer-Intern---McLean--VA_R0255033",
-    "locations": [
-      "McLean, VA"
-    ],
-    "terms": [],
-    "category": "Other",
-    "date_posted": 1796868823,
-    "date_updated": 1796868823,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "dreamwork-2027"
     ]
   },
   {
@@ -59320,8 +59037,8 @@
     ],
     "terms": [],
     "category": "Other",
-    "date_posted": 1796863994,
-    "date_updated": 1796863994,
+    "date_posted": 1796864625,
+    "date_updated": 1796864625,
     "active": true,
     "is_visible": true,
     "_sources": [
@@ -62703,8 +62420,8 @@
     ],
     "terms": [],
     "category": "Other",
-    "date_posted": 1796788117,
-    "date_updated": 1796788117,
+    "date_posted": 1796788983,
+    "date_updated": 1796788983,
     "active": true,
     "is_visible": true,
     "_sources": [
@@ -65398,8 +65115,8 @@
     ],
     "terms": [],
     "category": "Other",
-    "date_posted": 1796741147,
-    "date_updated": 1796741147,
+    "date_posted": 1796742044,
+    "date_updated": 1796742044,
     "active": true,
     "is_visible": true,
     "_sources": [
@@ -65415,8 +65132,8 @@
     ],
     "terms": [],
     "category": "Other",
-    "date_posted": 1796741147,
-    "date_updated": 1796741147,
+    "date_posted": 1796742044,
+    "date_updated": 1796742044,
     "active": true,
     "is_visible": true,
     "_sources": [
@@ -65989,6 +65706,23 @@
     "_sources": [
       "vanshb03-2026",
       "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Modmed",
+    "title": "Security Operations Intern-1",
+    "url": "https://modmed.wd501.myworkdayjobs.com/ModMed12/job/Boca-Raton-FL/Security-Operations-Intern-1_R5359",
+    "locations": [
+      "Boca Raton, FL"
+    ],
+    "terms": [],
+    "category": "Other",
+    "date_posted": 1796712435,
+    "date_updated": 1796712435,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "dreamwork-2027"
     ]
   },
   {
@@ -68575,6 +68309,23 @@
     ]
   },
   {
+    "company_name": "CACI",
+    "title": "Embedded Software Engineering Co-op - Spring 2027",
+    "url": "https://caci.wd1.myworkdayjobs.com/External/job/Danbury-CT-US/Embedded-Software-Engineering-Co-op---Spring-2027_331368",
+    "locations": [
+      "Danbury, CT, US"
+    ],
+    "terms": [],
+    "category": "Other",
+    "date_posted": 1796672969,
+    "date_updated": 1796672969,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "dreamwork-2027"
+    ]
+  },
+  {
     "company_name": "Ralliant",
     "title": "Hardware Engineering Intern (Summer 2027)",
     "url": "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/11206",
@@ -68749,6 +68500,23 @@
     ]
   },
   {
+    "company_name": "Proofpoint",
+    "title": "Software Engineer Intern",
+    "url": "https://proofpoint.wd5.myworkdayjobs.com/ProofpointCareers/job/Draper-UT/Software-Engineer-Intern_R15093",
+    "locations": [
+      "Draper, UT; Toronto, Canada; Pittsburgh, PA"
+    ],
+    "terms": [],
+    "category": "Other",
+    "date_posted": 1796665614,
+    "date_updated": 1796665614,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "dreamwork-2027"
+    ]
+  },
+  {
     "company_name": "Nvidia",
     "title": "Product Management MBA Intern, Nemotron - Summer 2027",
     "url": "https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Nemotron---Summer-2027_JR2030440",
@@ -68759,23 +68527,6 @@
     "category": "Other",
     "date_posted": 1796665314,
     "date_updated": 1796665314,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "dreamwork-2027"
-    ]
-  },
-  {
-    "company_name": "Proofpoint",
-    "title": "Software Engineer Intern",
-    "url": "https://proofpoint.wd5.myworkdayjobs.com/ProofpointCareers/job/Draper-UT/Software-Engineer-Intern_R15093",
-    "locations": [
-      "Draper, UT; Toronto, Canada; Pittsburgh, PA"
-    ],
-    "terms": [],
-    "category": "Other",
-    "date_posted": 1796664786,
-    "date_updated": 1796664786,
     "active": true,
     "is_visible": true,
     "_sources": [
@@ -69450,23 +69201,6 @@
     ]
   },
   {
-    "company_name": "Modmed",
-    "title": "Security Operations Intern-1",
-    "url": "https://modmed.wd501.myworkdayjobs.com/ModMed12/job/Boca-Raton-FL/Security-Operations-Intern-1_R5359",
-    "locations": [
-      "Boca Raton, FL"
-    ],
-    "terms": [],
-    "category": "Other",
-    "date_posted": 1796652330,
-    "date_updated": 1796652330,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "dreamwork-2027"
-    ]
-  },
-  {
     "company_name": "Draper",
     "title": "Systems Concepts & Design Intern (Summer 2027)",
     "url": "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Systems-Concepts---Design-Intern--Summer-2027-_JR003210",
@@ -69477,23 +69211,6 @@
     "category": "Other",
     "date_posted": 1796650947,
     "date_updated": 1796650947,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "dreamwork-2027"
-    ]
-  },
-  {
-    "company_name": "CACI",
-    "title": "Embedded Software Engineering Co-op - Spring 2027",
-    "url": "https://caci.wd1.myworkdayjobs.com/External/job/Danbury-CT-US/Embedded-Software-Engineering-Co-op---Spring-2027_331368",
-    "locations": [
-      "Danbury, CT, US"
-    ],
-    "terms": [],
-    "category": "Other",
-    "date_posted": 1796650034,
-    "date_updated": 1796650034,
     "active": true,
     "is_visible": true,
     "_sources": [
@@ -69821,8 +69538,8 @@
     ],
     "terms": [],
     "category": "Other",
-    "date_posted": 1796604794,
-    "date_updated": 1796604794,
+    "date_posted": 1796605425,
+    "date_updated": 1796605425,
     "active": true,
     "is_visible": true,
     "_sources": [
@@ -72096,8 +71813,8 @@
     ],
     "terms": [],
     "category": "Other",
-    "date_posted": 1796449166,
-    "date_updated": 1796449166,
+    "date_posted": 1796449899,
+    "date_updated": 1796449899,
     "active": true,
     "is_visible": true,
     "_sources": [
@@ -74199,8 +73916,8 @@
     ],
     "terms": [],
     "category": "Other",
-    "date_posted": 1796415769,
-    "date_updated": 1796415769,
+    "date_posted": 1796416403,
+    "date_updated": 1796416403,
     "active": true,
     "is_visible": true,
     "_sources": [
@@ -74529,6 +74246,23 @@
     ]
   },
   {
+    "company_name": "Jll",
+    "title": "Data Analytics Summer 2027 Internship - Atlanta, GA",
+    "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Atlanta-GA/Data-Analytics-Summer-2027-Internship---Atlanta--GA_REQ549413",
+    "locations": [
+      "Atlanta, GA"
+    ],
+    "terms": [],
+    "category": "Other",
+    "date_posted": 1796407899,
+    "date_updated": 1796407899,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "dreamwork-2027"
+    ]
+  },
+  {
     "company_name": "Honeywell",
     "title": "Full Stack Data Engineer (Masters Coop)",
     "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/159301",
@@ -74546,16 +74280,16 @@
     ]
   },
   {
-    "company_name": "Jll",
-    "title": "Data Analytics Summer 2027 Internship - Atlanta, GA",
-    "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Atlanta-GA/Data-Analytics-Summer-2027-Internship---Atlanta--GA_REQ549413",
+    "company_name": "Gentex",
+    "title": "UI/UX Design Summer Intern 2027",
+    "url": "https://gentex.wd5.myworkdayjobs.com/Gentex/job/Zeeland-MI/UI-UX-Design-Summer-Intern-2027_REQ026809",
     "locations": [
-      "Atlanta, GA"
+      "Zeeland, MI"
     ],
     "terms": [],
     "category": "Other",
-    "date_posted": 1796406356,
-    "date_updated": 1796406356,
+    "date_posted": 1796406566,
+    "date_updated": 1796406566,
     "active": true,
     "is_visible": true,
     "_sources": [
@@ -74593,23 +74327,6 @@
     "category": "Other",
     "date_posted": 1796405799,
     "date_updated": 1796405799,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "dreamwork-2027"
-    ]
-  },
-  {
-    "company_name": "Gentex",
-    "title": "UI/UX Design Summer Intern 2027",
-    "url": "https://gentex.wd5.myworkdayjobs.com/Gentex/job/Zeeland-MI/UI-UX-Design-Summer-Intern-2027_REQ026809",
-    "locations": [
-      "Zeeland, MI"
-    ],
-    "terms": [],
-    "category": "Other",
-    "date_posted": 1796405744,
-    "date_updated": 1796405744,
     "active": true,
     "is_visible": true,
     "_sources": [
@@ -75232,6 +74949,23 @@
     ]
   },
   {
+    "company_name": "Gdit",
+    "title": "Security Technical Intern",
+    "url": "https://gdit.wd5.myworkdayjobs.com/External_Career_Site/job/USA-MD-Windsor-Mill----2270-Rolling-Run-Dr-MDS070/Security-Technical-Intern_RQ231525-1",
+    "locations": [
+      "USA MD Windsor Mill - 2270 Rolling Run Dr (MDS070)"
+    ],
+    "terms": [],
+    "category": "Other",
+    "date_posted": 1796368676,
+    "date_updated": 1796368676,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "dreamwork-2027"
+    ]
+  },
+  {
     "company_name": "Synopsys",
     "title": "Software Engineering Intern - Year in Industry",
     "url": "https://synopsys.avature.net/careers/JobDetail/19805",
@@ -75610,6 +75344,23 @@
     ]
   },
   {
+    "company_name": "Intel",
+    "title": "SOC Design Verification Intern (2026 intern)",
+    "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-California-Santa-Clara/SOC-Design-Verification-Intern--2026-intern-_JR0287640",
+    "locations": [
+      "US, California, Santa Clara"
+    ],
+    "terms": [],
+    "category": "Other",
+    "date_posted": 1796347124,
+    "date_updated": 1796347124,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "dreamwork-2027"
+    ]
+  },
+  {
     "company_name": "Bank of Montreal",
     "title": "Data Analyst Co-op",
     "url": "https://go.vansh.nyc/1S4",
@@ -75667,23 +75418,6 @@
     "_sources": [
       "vanshb03-2026",
       "vanshb03-2027"
-    ]
-  },
-  {
-    "company_name": "Intel",
-    "title": "SOC Design Verification Intern (2026 intern)",
-    "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-California-Santa-Clara/SOC-Design-Verification-Intern--2026-intern-_JR0287640",
-    "locations": [
-      "US, California, Santa Clara"
-    ],
-    "terms": [],
-    "category": "Other",
-    "date_posted": 1796346213,
-    "date_updated": 1796346213,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "dreamwork-2027"
     ]
   },
   {
@@ -75778,6 +75512,23 @@
     "is_visible": true,
     "_sources": [
       "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Tri",
+    "title": "Robotics Intern, Research Transfer and Operations",
+    "url": "https://jobs.lever.co/tri/16ca9377-715c-44e2-a0de-494e3d2bb5a3",
+    "locations": [
+      "Los Altos, CA"
+    ],
+    "terms": [],
+    "category": "Other",
+    "date_posted": 1796342639,
+    "date_updated": 1796342639,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "dreamwork-2027"
     ]
   },
   {
@@ -77344,23 +77095,6 @@
     ]
   },
   {
-    "company_name": "NLR",
-    "title": "Graduate (Year-Round) Intern \u2013 Modeling, Real-Time Simulation and Hardware in the Loop (HIL) Testing of Distribution Systems",
-    "url": "https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Graduate--Year-Round--Intern---Modeling--Real-Time-Simulation-and-Hardware-in-the-Loop--HIL--Testing-of-Distribution-Systems_R14676",
-    "locations": [
-      "Golden, CO"
-    ],
-    "terms": [],
-    "category": "Other",
-    "date_posted": 1796327801,
-    "date_updated": 1796327801,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "dreamwork-2027"
-    ]
-  },
-  {
     "company_name": "JPMorgan Chase",
     "title": "2027 Focused Analytics Solutions Team (FAST) Intern Associate Program \u2013 Analytics Solutions",
     "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210774454",
@@ -77892,23 +77626,6 @@
     "is_visible": true,
     "_sources": [
       "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Gdit",
-    "title": "Security Technical Intern",
-    "url": "https://gdit.wd5.myworkdayjobs.com/External_Career_Site/job/USA-MD-Windsor-Mill----2270-Rolling-Run-Dr-MDS070/Security-Technical-Intern_RQ231525-1",
-    "locations": [
-      "USA MD Windsor Mill - 2270 Rolling Run Dr (MDS070)"
-    ],
-    "terms": [],
-    "category": "Other",
-    "date_posted": 1796312913,
-    "date_updated": 1796312913,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "dreamwork-2027"
     ]
   },
   {
@@ -78525,6 +78242,23 @@
     "_sources": [
       "vanshb03-2026",
       "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "NLR",
+    "title": "Graduate (Year-Round) Intern \u2013 Modeling, Real-Time Simulation and Hardware in the Loop (HIL) Testing of Distribution Systems",
+    "url": "https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Graduate--Year-Round--Intern---Modeling--Real-Time-Simulation-and-Hardware-in-the-Loop--HIL--Testing-of-Distribution-Systems_R14676",
+    "locations": [
+      "Golden, CO"
+    ],
+    "terms": [],
+    "category": "Other",
+    "date_posted": 1796301191,
+    "date_updated": 1796301191,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "dreamwork-2027"
     ]
   },
   {
@@ -79775,8 +79509,8 @@
     ],
     "terms": [],
     "category": "Other",
-    "date_posted": 1796272360,
-    "date_updated": 1796272360,
+    "date_posted": 1796273193,
+    "date_updated": 1796273193,
     "active": true,
     "is_visible": true,
     "_sources": [
@@ -79921,6 +79655,23 @@
     ]
   },
   {
+    "company_name": "Booz Allen Hamilton",
+    "title": "Enterprise Cybersecurity Execution Intern",
+    "url": "https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/McLean-VA/Enterprise-Cybersecurity-Education-and-Execution-Intern_R0249071",
+    "locations": [
+      "McLean, VA"
+    ],
+    "terms": [],
+    "category": "Other",
+    "date_posted": 1796265283,
+    "date_updated": 1796265283,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "dreamwork-2027"
+    ]
+  },
+  {
     "company_name": "SK hynix",
     "title": "ECC Design Engineering Intern",
     "url": "https://job-boards.greenhouse.io/skhynixmemorysolutionsamericainc/jobs/4531669009",
@@ -80052,23 +79803,6 @@
     "is_visible": true,
     "_sources": [
       "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Booz Allen Hamilton",
-    "title": "Enterprise Cybersecurity Execution Intern",
-    "url": "https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/McLean-VA/Enterprise-Cybersecurity-Education-and-Execution-Intern_R0249071",
-    "locations": [
-      "McLean, VA"
-    ],
-    "terms": [],
-    "category": "Other",
-    "date_posted": 1796264023,
-    "date_updated": 1796264023,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "dreamwork-2027"
     ]
   },
   {
@@ -82081,8 +81815,25 @@
     ],
     "terms": [],
     "category": "Other",
-    "date_posted": 1796242678,
-    "date_updated": 1796242678,
+    "date_posted": 1796243802,
+    "date_updated": 1796243802,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "dreamwork-2027"
+    ]
+  },
+  {
+    "company_name": "Hubinternational",
+    "title": "Security Vulnerability Intern",
+    "url": "https://hubinternational.wd1.myworkdayjobs.com/HUBInternational/job/Chicago-IL/Security-Vulnerability-Intern_R0039811",
+    "locations": [
+      "Chicago, IL"
+    ],
+    "terms": [],
+    "category": "Other",
+    "date_posted": 1796239185,
+    "date_updated": 1796239185,
     "active": true,
     "is_visible": true,
     "_sources": [
@@ -82617,23 +82368,6 @@
     "category": "Other",
     "date_posted": 1796213338,
     "date_updated": 1796213338,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "dreamwork-2027"
-    ]
-  },
-  {
-    "company_name": "Hubinternational",
-    "title": "Security Vulnerability Intern",
-    "url": "https://hubinternational.wd1.myworkdayjobs.com/HUBInternational/job/Chicago-IL/Security-Vulnerability-Intern_R0039811",
-    "locations": [
-      "Chicago, IL"
-    ],
-    "terms": [],
-    "category": "Other",
-    "date_posted": 1796211518,
-    "date_updated": 1796211518,
     "active": true,
     "is_visible": true,
     "_sources": [
@@ -83268,8 +83002,8 @@
     ],
     "terms": [],
     "category": "Other",
-    "date_posted": 1796181758,
-    "date_updated": 1796181758,
+    "date_posted": 1796182450,
+    "date_updated": 1796182450,
     "active": true,
     "is_visible": true,
     "_sources": [
@@ -83285,8 +83019,8 @@
     ],
     "terms": [],
     "category": "Other",
-    "date_posted": 1796181758,
-    "date_updated": 1796181758,
+    "date_posted": 1796182450,
+    "date_updated": 1796182450,
     "active": true,
     "is_visible": true,
     "_sources": [
@@ -86484,23 +86218,6 @@
     ]
   },
   {
-    "company_name": "United Educators",
-    "title": "Product Management Intern",
-    "url": "https://www.ue.org/about-ue/careers/job-openings?gh_jid=5313569007",
-    "locations": [
-      "Bethesda, Maryland"
-    ],
-    "terms": [],
-    "category": "Other",
-    "date_posted": 1796159863,
-    "date_updated": 1796159863,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "dreamwork-2027"
-    ]
-  },
-  {
     "company_name": "BMO",
     "title": "Junior Cybersecurity Intern",
     "url": "https://go.vansh.nyc/1NZ",
@@ -86549,8 +86266,8 @@
     ],
     "terms": [],
     "category": "Other",
-    "date_posted": 1796158270,
-    "date_updated": 1796158270,
+    "date_posted": 1796159197,
+    "date_updated": 1796159197,
     "active": true,
     "is_visible": true,
     "_sources": [
@@ -86566,8 +86283,8 @@
     ],
     "terms": [],
     "category": "Other",
-    "date_posted": 1796156569,
-    "date_updated": 1796156569,
+    "date_posted": 1796157203,
+    "date_updated": 1796157203,
     "active": true,
     "is_visible": true,
     "_sources": [
@@ -86850,8 +86567,8 @@
     ],
     "terms": [],
     "category": "Other",
-    "date_posted": 1796149350,
-    "date_updated": 1796149350,
+    "date_posted": 1796150007,
+    "date_updated": 1796150007,
     "active": true,
     "is_visible": true,
     "_sources": [
@@ -86996,6 +86713,23 @@
     "_sources": [
       "vanshb03-2026",
       "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Tencent",
+    "title": "Data Science Intern",
+    "url": "https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-California-Palo-Alto/Data-Science-Intern_R108213",
+    "locations": [
+      "US-California-Palo Alto"
+    ],
+    "terms": [],
+    "category": "Other",
+    "date_posted": 1796147245,
+    "date_updated": 1796147245,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "dreamwork-2027"
     ]
   },
   {
@@ -87223,6 +86957,40 @@
     ]
   },
   {
+    "company_name": "External Career Page",
+    "title": "AI Engineering, ERP Intern- Summer 2027",
+    "url": "https://abb.wd3.myworkdayjobs.com/external_career_page/job/USA-NC-Cary/AI-Engineering--ERP-Intern--Summer-2027_JR00048711",
+    "locations": [
+      "USA, NC, Cary"
+    ],
+    "terms": [],
+    "category": "Other",
+    "date_posted": 1796141100,
+    "date_updated": 1796141100,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "dreamwork-2027"
+    ]
+  },
+  {
+    "company_name": "External Career Page",
+    "title": "AI Engineering, Business Systems Intern- Summer 2027",
+    "url": "https://abb.wd3.myworkdayjobs.com/external_career_page/job/USA-NC-Cary/AI-Engineering--Business-Systems-Intern--Summer-2027_JR00048714",
+    "locations": [
+      "USA, NC, Cary"
+    ],
+    "terms": [],
+    "category": "Other",
+    "date_posted": 1796141100,
+    "date_updated": 1796141100,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "dreamwork-2027"
+    ]
+  },
+  {
     "company_name": "Sony Music",
     "title": "Summer 2027 Design and Production Internship, Los Angeles - Onsite",
     "url": "https://job-boards.greenhouse.io/sonymusicinternshipsus/jobs/8966991002",
@@ -87292,40 +87060,6 @@
     "is_visible": true,
     "_sources": [
       "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "External Career Page",
-    "title": "AI Engineering, ERP Intern- Summer 2027",
-    "url": "https://abb.wd3.myworkdayjobs.com/external_career_page/job/USA-NC-Cary/AI-Engineering--ERP-Intern--Summer-2027_JR00048711",
-    "locations": [
-      "USA, NC, Cary"
-    ],
-    "terms": [],
-    "category": "Other",
-    "date_posted": 1796140335,
-    "date_updated": 1796140335,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "dreamwork-2027"
-    ]
-  },
-  {
-    "company_name": "External Career Page",
-    "title": "AI Engineering, Business Systems Intern- Summer 2027",
-    "url": "https://abb.wd3.myworkdayjobs.com/external_career_page/job/USA-NC-Cary/AI-Engineering--Business-Systems-Intern--Summer-2027_JR00048714",
-    "locations": [
-      "USA, NC, Cary"
-    ],
-    "terms": [],
-    "category": "Other",
-    "date_posted": 1796140335,
-    "date_updated": 1796140335,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "dreamwork-2027"
     ]
   },
   {
@@ -87671,8 +87405,8 @@
     ],
     "terms": [],
     "category": "Other",
-    "date_posted": 1796136346,
-    "date_updated": 1796136346,
+    "date_posted": 1796137244,
+    "date_updated": 1796137244,
     "active": true,
     "is_visible": true,
     "_sources": [
@@ -87872,23 +87606,6 @@
     "category": "Other",
     "date_posted": 1796126938,
     "date_updated": 1796126938,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "dreamwork-2027"
-    ]
-  },
-  {
-    "company_name": "Tencent",
-    "title": "Data Science Intern",
-    "url": "https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-California-Palo-Alto/Data-Science-Intern_R108213",
-    "locations": [
-      "US-California-Palo Alto"
-    ],
-    "terms": [],
-    "category": "Other",
-    "date_posted": 1796125032,
-    "date_updated": 1796125032,
     "active": true,
     "is_visible": true,
     "_sources": [
@@ -88499,6 +88216,23 @@
     "is_visible": true,
     "_sources": [
       "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Modmed",
+    "title": "Software Engineering Intern",
+    "url": "https://modmed.wd501.myworkdayjobs.com/ModMed12/job/Boca-Raton-FL/Software-Engineering-Intern_R5148",
+    "locations": [
+      "Boca Raton, FL"
+    ],
+    "terms": [],
+    "category": "Other",
+    "date_posted": 1796107635,
+    "date_updated": 1796107635,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "dreamwork-2027"
     ]
   },
   {
@@ -91587,6 +91321,23 @@
     ]
   },
   {
+    "company_name": "CACI",
+    "title": "Cleared Software Engineer Intern - Summer 2027",
+    "url": "https://caci.wd1.myworkdayjobs.com/External/job/Denver-CO-US/Cleared-Software-Engineer-Intern---Summer-2027_331999",
+    "locations": [
+      "Denver, CO, US; Sterling, VA, US"
+    ],
+    "terms": [],
+    "category": "Other",
+    "date_posted": 1796068169,
+    "date_updated": 1796068169,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "dreamwork-2027"
+    ]
+  },
+  {
     "company_name": "Flint",
     "title": "Engineering Intern",
     "url": "https://go.vansh.nyc/JI",
@@ -92945,23 +92696,6 @@
     ]
   },
   {
-    "company_name": "Modmed",
-    "title": "Software Engineering Intern",
-    "url": "https://modmed.wd501.myworkdayjobs.com/ModMed12/job/Boca-Raton-FL/Software-Engineering-Intern_R5148",
-    "locations": [
-      "Boca Raton, FL"
-    ],
-    "terms": [],
-    "category": "Other",
-    "date_posted": 1796047530,
-    "date_updated": 1796047530,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "dreamwork-2027"
-    ]
-  },
-  {
     "company_name": "Amentum",
     "title": "Immersive Imagery SW/HW Lab Development Intern",
     "url": "https://go.vansh.nyc/1Cr",
@@ -92979,23 +92713,6 @@
     "_sources": [
       "vanshb03-2026",
       "vanshb03-2027"
-    ]
-  },
-  {
-    "company_name": "CACI",
-    "title": "Cleared Software Engineer Intern - Summer 2027",
-    "url": "https://caci.wd1.myworkdayjobs.com/External/job/Denver-CO-US/Cleared-Software-Engineer-Intern---Summer-2027_331999",
-    "locations": [
-      "Denver, CO, US; Sterling, VA, US"
-    ],
-    "terms": [],
-    "category": "Other",
-    "date_posted": 1796045234,
-    "date_updated": 1796045234,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "dreamwork-2027"
     ]
   },
   {
@@ -103215,6 +102932,23 @@
     ]
   },
   {
+    "company_name": "Sambanovasystems",
+    "title": "Machine Learning Engineer Intern",
+    "url": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6271395004",
+    "locations": [
+      "Austin, Texas, United States; San Jose, California, United States"
+    ],
+    "terms": [],
+    "category": "Other",
+    "date_posted": 1795631053,
+    "date_updated": 1795631053,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "dreamwork-2027"
+    ]
+  },
+  {
     "company_name": "CACI",
     "title": "Software Engineer Intern",
     "url": "https://go.vansh.nyc/MU",
@@ -105804,23 +105538,6 @@
     "is_visible": true,
     "_sources": [
       "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "BEUMER Group",
-    "title": "AI Development Intern",
-    "url": "https://jobs.smartrecruiters.com/BEUMERGroup1/744000163483739-ai-development-intern?oga=true",
-    "locations": [
-      "Somerset, New Jersey, United States"
-    ],
-    "terms": [],
-    "category": "Other",
-    "date_posted": 1795533384,
-    "date_updated": 1795533384,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "dreamwork-2027"
     ]
   },
   {
@@ -126759,6 +126476,23 @@
     ]
   },
   {
+    "company_name": "Duetti",
+    "title": "2027 Summer Internship (MBA) - Product",
+    "url": "https://jobs.lever.co/duetti/cbc1ad6f-ec3d-42d8-8a53-9cd2712787b2",
+    "locations": [
+      "New York, NY"
+    ],
+    "terms": [],
+    "category": "Other",
+    "date_posted": 1794849549,
+    "date_updated": 1794849549,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "dreamwork-2027"
+    ]
+  },
+  {
     "company_name": "Datadog",
     "title": "Software Engineer Intern",
     "url": "https://go.vansh.nyc/Mm",
@@ -128282,6 +128016,23 @@
     "_sources": [
       "vanshb03-2026",
       "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Cintas",
+    "title": "IT Intern - SAP OTC",
+    "url": "https://career4.successfactors.com/careers?company=cintasP2&career_ns=job_listing&career_job_req_id=240102",
+    "locations": [
+      "Ohio, United States"
+    ],
+    "terms": [],
+    "category": "Other",
+    "date_posted": 1794787200,
+    "date_updated": 1794787200,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "dreamwork-2027"
     ]
   },
   {
@@ -135323,23 +135074,6 @@
     ]
   },
   {
-    "company_name": "Lightmatter",
-    "title": "Data & AI Platform, Intern - Summer 2027",
-    "url": "https://boards.greenhouse.io/lightmatter/jobs/5474807008?gh_jid=5474807008",
-    "locations": [
-      "Boston, MA"
-    ],
-    "terms": [],
-    "category": "Other",
-    "date_posted": 1794522963,
-    "date_updated": 1794522963,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "dreamwork-2027"
-    ]
-  },
-  {
     "company_name": "Zoox",
     "title": "Data Scientist Intern [Summer 2027]",
     "url": "https://jobs.lever.co/zoox/0f42ac76-3821-4805-8b59-446477d1e1db",
@@ -135928,6 +135662,23 @@
     "_sources": [
       "vanshb03-2026",
       "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Tri",
+    "title": "Robotics Intern, Prototyping and Research Operations",
+    "url": "https://jobs.lever.co/tri/4f1efb39-385b-4ff9-8e82-1459a6b22628",
+    "locations": [
+      "Cambridge, MA"
+    ],
+    "terms": [],
+    "category": "Other",
+    "date_posted": 1794503986,
+    "date_updated": 1794503986,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "dreamwork-2027"
     ]
   },
   {
@@ -140083,6 +139834,23 @@
     "category": "Other",
     "date_posted": 1794427639,
     "date_updated": 1794427639,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "dreamwork-2027"
+    ]
+  },
+  {
+    "company_name": "Yanfeng",
+    "title": "Product Engineering Intern - Summer 2027",
+    "url": "https://fa-epuh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20263793",
+    "locations": [
+      "Holland, MI, United States"
+    ],
+    "terms": [],
+    "category": "Other",
+    "date_posted": 1794427511,
+    "date_updated": 1794427511,
     "active": true,
     "is_visible": true,
     "_sources": [
@@ -150276,23 +150044,6 @@
   },
   {
     "company_name": "Lilasciences",
-    "title": "Co-Op, IT/OT Security Analyst",
-    "url": "https://job-boards.greenhouse.io/lilasciences/jobs/4477308009",
-    "locations": [
-      "Cambridge, MA USA"
-    ],
-    "terms": [],
-    "category": "Other",
-    "date_posted": 1794249076,
-    "date_updated": 1794249076,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "dreamwork-2027"
-    ]
-  },
-  {
-    "company_name": "Lilasciences",
     "title": "Co-op, Software, Applied AI Platform Engineer",
     "url": "https://job-boards.greenhouse.io/lilasciences/jobs/4472540009",
     "locations": [
@@ -150487,6 +150238,23 @@
     "_sources": [
       "vanshb03-2026",
       "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Tri",
+    "title": "Robotics Intern, Teleoperation and Spatial Computing",
+    "url": "https://jobs.lever.co/tri/4ea8d663-1060-4c55-aede-91fd8f945871",
+    "locations": [
+      "Cambridge, MA"
+    ],
+    "terms": [],
+    "category": "Other",
+    "date_posted": 1794242250,
+    "date_updated": 1794242250,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "dreamwork-2027"
     ]
   },
   {
@@ -166616,23 +166384,6 @@
     "_sources": [
       "vanshb03-2026",
       "vanshb03-2027"
-    ]
-  },
-  {
-    "company_name": "Sonos",
-    "title": "User Experience Intern",
-    "url": "https://sonos.wd1.myworkdayjobs.com/Sonos/job/Seattle-WA/User-Experience-Intern_R2883-1",
-    "locations": [
-      "Seattle, WA"
-    ],
-    "terms": [],
-    "category": "Other",
-    "date_posted": 1793735035,
-    "date_updated": 1793735035,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "dreamwork-2027"
     ]
   },
   {
@@ -197549,23 +197300,6 @@
   },
   {
     "company_name": "Highmark Health",
-    "title": "Summer 2027 Enterprise Master Data Management Analyst Graduate Intern",
-    "url": "https://highmarkhealth.wd1.myworkdayjobs.com/Highmark/job/PA-Working-at-Home---Pennsylvania/Summer-2027-Enterprise-Master-Data-Management-Analyst-Graduate-Intern_J289856",
-    "locations": [
-      "PA, Working at Home - Pennsylvania; MD, Working at Home - Maryland; WA, Working at Home - Washington; NC, Working at Home - N Carolina; LA, Working at Home - Louisiana (+46 more)"
-    ],
-    "terms": [],
-    "category": "Other",
-    "date_posted": 1793045397,
-    "date_updated": 1793045397,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "dreamwork-2027"
-    ]
-  },
-  {
-    "company_name": "Highmark Health",
     "title": "Summer 2027 Cyber Risk Management Analyst Undergraduate Intern",
     "url": "https://highmarkhealth.wd1.myworkdayjobs.com/Highmark/job/Camp-Hill-PA-17011-Center-Street-Building-1B/Summer-2027-Cyber-Risk-Management-Analyst-Undergraduate-Intern_J286841",
     "locations": [
@@ -209784,23 +209518,6 @@
     ]
   },
   {
-    "company_name": "CACI",
-    "title": "Software Engineer Intern - Summer 2027",
-    "url": "https://caci.wd1.myworkdayjobs.com/External/job/Omaha-NE-US/Software-Engineer-Intern---Summer-2027_332776",
-    "locations": [
-      "Omaha, NE, US"
-    ],
-    "terms": [],
-    "category": "Other",
-    "date_posted": 1792759205,
-    "date_updated": 1792759205,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "dreamwork-2027"
-    ]
-  },
-  {
     "company_name": "L3Harris Technologies",
     "title": "Systems Engineering Intern",
     "url": "https://jobs.l3harris.com/job/Rochester-Systems-Engineering-Intern-NY-14609/1428445600/?ats=successfactors",
@@ -220255,23 +219972,6 @@
     ]
   },
   {
-    "company_name": "DocuSign",
-    "title": "Security Intern",
-    "url": "https://careers.docusign.com/jobs/30540?lang=en-us",
-    "locations": [
-      "San Francisco, California, United States"
-    ],
-    "terms": [],
-    "category": "Other",
-    "date_posted": 1792504380,
-    "date_updated": 1792504380,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "dreamwork-2027"
-    ]
-  },
-  {
     "company_name": "Intel",
     "title": "AI Data Science / Software Engineering PhD Intern New 2027",
     "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/AI-Data-Science---Software-Engineering-PhD-Intern-New-2027_JR0288136",
@@ -220316,23 +220016,6 @@
     "category": "Other",
     "date_posted": 1792501671,
     "date_updated": 1792501671,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "dreamwork-2027"
-    ]
-  },
-  {
-    "company_name": "Alliance",
-    "title": "AI Autonomous Driving Verification & Validation Intern - Summer 2027 - Santa Clara, CA",
-    "url": "https://alliance.wd3.myworkdayjobs.com/nissanjobs/job/Santa-Clara-California---United-States-of-America/AI-Autonomous-Driving-Verification---Validation-Intern---Summer-2027---Santa-Clara--CA_R00214263",
-    "locations": [
-      "Santa Clara, California - United States of America"
-    ],
-    "terms": [],
-    "category": "Other",
-    "date_posted": 1792500142,
-    "date_updated": 1792500142,
     "active": true,
     "is_visible": true,
     "_sources": [
@@ -234258,23 +233941,6 @@
     ]
   },
   {
-    "company_name": "CACI",
-    "title": "Software Engineering Co-op - Summer & Fall 2027",
-    "url": "https://caci.wd1.myworkdayjobs.com/External/job/Danbury-CT-US/Software-Engineering-Co-op---Summer---Fall-2027_331354",
-    "locations": [
-      "Danbury, CT, US"
-    ],
-    "terms": [],
-    "category": "Other",
-    "date_posted": 1791877606,
-    "date_updated": 1791877606,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "dreamwork-2027"
-    ]
-  },
-  {
     "company_name": "KLA",
     "title": "Algorithm Engineering Intern (GPU/CUDA)",
     "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Algorithm-Engineering-Intern--GPU-CUDA-_2642044",
@@ -238219,40 +237885,6 @@
     "category": "Other",
     "date_posted": 1791579114,
     "date_updated": 1791579114,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "dreamwork-2027"
-    ]
-  },
-  {
-    "company_name": "Sagesure",
-    "title": "Data Scientist Intern",
-    "url": "https://www.sagesure.com/careers/current-job-openings/?gh_jid=4719514006",
-    "locations": [
-      "Cheshire, Connecticut, United States; Jersey City, New Jersey, United States"
-    ],
-    "terms": [],
-    "category": "Other",
-    "date_posted": 1791579105,
-    "date_updated": 1791579105,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "dreamwork-2027"
-    ]
-  },
-  {
-    "company_name": "Sagesure",
-    "title": "Data Ops Engineer Intern",
-    "url": "https://www.sagesure.com/careers/current-job-openings/?gh_jid=4719517006",
-    "locations": [
-      "Cheshire, Connecticut, United States; Jersey City, New Jersey, United States"
-    ],
-    "terms": [],
-    "category": "Other",
-    "date_posted": 1791579059,
-    "date_updated": 1791579059,
     "active": true,
     "is_visible": true,
     "_sources": [
@@ -256388,6 +256020,40 @@
     ]
   },
   {
+    "company_name": "BNY",
+    "title": "2027 BNY Summer Internship Program - Product Management (Lake Mary, FL)",
+    "url": "https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/82784",
+    "locations": [
+      "Lake Mary, FL, United States"
+    ],
+    "terms": [],
+    "category": "Other",
+    "date_posted": 1790883871,
+    "date_updated": 1790883871,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "dreamwork-2027"
+    ]
+  },
+  {
+    "company_name": "BNY",
+    "title": "2027 BNY Summer Internship Program - Product Management (Pittsburgh, PA)",
+    "url": "https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/82782",
+    "locations": [
+      "Pittsburgh, PA, United States"
+    ],
+    "terms": [],
+    "category": "Other",
+    "date_posted": 1790883461,
+    "date_updated": 1790883461,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "dreamwork-2027"
+    ]
+  },
+  {
     "company_name": "PROCON",
     "title": "IT Intern - Local Candidates only",
     "url": "https://jobs.smartrecruiters.com/PROCON/744000153017330-it-intern-local-candidates-only?oga=true",
@@ -257626,6 +257292,23 @@
     "is_visible": true,
     "_sources": [
       "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Oceaneering",
+    "title": "IT/OT CyberSecurity Intern",
+    "url": "https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/11623",
+    "locations": [
+      "Houston, TX, United States"
+    ],
+    "terms": [],
+    "category": "Other",
+    "date_posted": 1790812800,
+    "date_updated": 1790812800,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "dreamwork-2027"
     ]
   },
   {
@@ -259148,23 +258831,6 @@
     "is_visible": true,
     "_sources": [
       "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Thomas & Hutton",
-    "title": "Civil Design Intern",
-    "url": "https://jobs.lever.co/tandh/b27ea15d-4b2e-4b3b-9b89-5ee5fc700886",
-    "locations": [
-      "Myrtle Beach, South Carolina"
-    ],
-    "terms": [],
-    "category": "Other",
-    "date_posted": 1790769681,
-    "date_updated": 1790769681,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "dreamwork-2027"
     ]
   },
   {
@@ -266182,23 +265848,6 @@
     "category": "Other",
     "date_posted": 1790281478,
     "date_updated": 1790281478,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "dreamwork-2027"
-    ]
-  },
-  {
-    "company_name": "Cummins",
-    "title": "Product Functional Test - Summer Internship Positions",
-    "url": "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1005/job/2437749",
-    "locations": [
-      "Columbus, IN, United States"
-    ],
-    "terms": [],
-    "category": "Other",
-    "date_posted": 1790276759,
-    "date_updated": 1790276759,
     "active": true,
     "is_visible": true,
     "_sources": [
@@ -291803,6 +291452,23 @@
     ]
   },
   {
+    "company_name": "TKDA",
+    "title": "2027 Summer Intern - Architecture",
+    "url": "https://jobs.lever.co/tkda/04fde366-f913-40cb-bc85-8233ee6a90b6",
+    "locations": [
+      "Bloomington, Minnesota"
+    ],
+    "terms": [],
+    "category": "Other",
+    "date_posted": 1789395419,
+    "date_updated": 1789395419,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "dreamwork-2027"
+    ]
+  },
+  {
     "company_name": "American Express",
     "title": "Software Engineer Intern - Undergraduate",
     "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26013769",
@@ -303608,23 +303274,6 @@
     ]
   },
   {
-    "company_name": "Thomas & Hutton",
-    "title": "Civil Design Intern",
-    "url": "https://jobs.lever.co/tandh/96e03755-684a-4ffd-975d-72b800f4c5b7",
-    "locations": [
-      "Columbia, South Carolina"
-    ],
-    "terms": [],
-    "category": "Other",
-    "date_posted": 1788954714,
-    "date_updated": 1788954714,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "dreamwork-2027"
-    ]
-  },
-  {
     "company_name": "Zachry Group",
     "title": "Cyber Security Specialist I - Intern",
     "url": "https://fa-evfm-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1029/job/15624",
@@ -304456,23 +304105,6 @@
     "category": "Other",
     "date_posted": 1788911715,
     "date_updated": 1788911715,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "dreamwork-2027"
-    ]
-  },
-  {
-    "company_name": "Coinbase",
-    "title": "People Analytics Intern",
-    "url": "https://www.coinbase.com/careers/positions/8175517?gh_jid=8175517",
-    "locations": [
-      "Hybrid - New York, NY"
-    ],
-    "terms": [],
-    "category": "Other",
-    "date_posted": 1788908720,
-    "date_updated": 1788908720,
     "active": true,
     "is_visible": true,
     "_sources": [
@@ -306513,23 +306145,6 @@
     ]
   },
   {
-    "company_name": "Coinbase",
-    "title": "Analytics Engineer Intern",
-    "url": "https://www.coinbase.com/careers/positions/8175471?gh_jid=8175471",
-    "locations": [
-      "Hybrid - New York, NY"
-    ],
-    "terms": [],
-    "category": "Other",
-    "date_posted": 1788906056,
-    "date_updated": 1788906056,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "dreamwork-2027"
-    ]
-  },
-  {
     "company_name": "Datadog",
     "title": "Software Engineer Intern - Summer",
     "url": "https://careers.datadoghq.com/detail/8052118/?gh_jid=8052118",
@@ -306680,23 +306295,6 @@
     "is_visible": true,
     "_sources": [
       "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Coinbase",
-    "title": "Associate Product Manager Intern",
-    "url": "https://www.coinbase.com/careers/positions/8168322?gh_jid=8168322",
-    "locations": [
-      "Hybrid - San Francisco, CA"
-    ],
-    "terms": [],
-    "category": "Other",
-    "date_posted": 1788905594,
-    "date_updated": 1788905594,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "dreamwork-2027"
     ]
   },
   {
@@ -330734,23 +330332,6 @@
     "is_visible": true,
     "_sources": [
       "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Stokespacetechnologies",
-    "title": "Summer 2027 Internship - Software",
-    "url": "https://job-boards.greenhouse.io/stokespacetechnologies/jobs/6176786004",
-    "locations": [
-      "Kent, Washington"
-    ],
-    "terms": [],
-    "category": "Other",
-    "date_posted": 1788276751,
-    "date_updated": 1788276751,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "dreamwork-2027"
     ]
   },
   {
@@ -441081,6 +440662,53 @@
     "category": "Other",
     "date_posted": 1440108302,
     "date_updated": 1440108302,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "dreamwork-2027"
+    ]
+  },
+  {
+    "company_name": "Novogradac",
+    "title": "Junior Analyst Intern",
+    "url": "https://novoco.wd108.myworkdayjobs.com/novogradac/job/Austin-TX/Junior-Analyst-Intern_JR100656",
+    "locations": [
+      "Austin, TX"
+    ],
+    "terms": [],
+    "category": "Other",
+    "date_posted": 0,
+    "date_updated": 0,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "dreamwork-2027"
+    ]
+  },
+  {
+    "company_name": "Grainger",
+    "title": "GTG Intern - Applied Machine Learning, Summer 2027",
+    "url": "https://career8.successfactors.com/careers?company=Grainger&career_ns=job_listing&career_job_req_id=332750",
+    "locations": [],
+    "terms": [],
+    "category": "Other",
+    "date_posted": 0,
+    "date_updated": 0,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "dreamwork-2027"
+    ]
+  },
+  {
+    "company_name": "Grainger",
+    "title": "Data Science Intern (Summer 2027)",
+    "url": "https://career8.successfactors.com/careers?company=Grainger&career_ns=job_listing&career_job_req_id=337272",
+    "locations": [],
+    "terms": [],
+    "category": "Other",
+    "date_posted": 0,
+    "date_updated": 0,
     "active": true,
     "is_visible": true,
     "_sources": [
