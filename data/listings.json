@@ -261174,7 +261174,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1790633873,
     "date_updated": 1790678702,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -271245,7 +271245,7 @@
     "category": "Software",
     "date_posted": 1790029561,
     "date_updated": 1790040061,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
