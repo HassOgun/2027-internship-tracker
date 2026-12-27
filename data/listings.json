@@ -1,5 +1,44 @@
 [
   {
+    "company_name": "Dare",
+    "title": "Trading Intern",
+    "url": "https://careers.dare.global/jobs/8862519-trading-summer-internship-2027?ats=teamtailor",
+    "locations": [
+      "London, UK"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Quant",
+    "date_posted": 1796827121,
+    "date_updated": 1798383986,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "ENGIE",
+    "title": "Application Development Intern, Grid Scale Renewables GIS",
+    "url": "https://go.vansh.nyc/2ba",
+    "locations": [
+      "Houston, TX"
+    ],
+    "terms": [
+      "Spring"
+    ],
+    "category": "Other",
+    "date_posted": 1798280206,
+    "date_updated": 1798376881,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
     "company_name": "CLEAR",
     "title": "Product Intern - Travel",
     "url": "https://job-boards.greenhouse.io/clear/jobs/8507148",
@@ -148,7 +187,9 @@
     "active": true,
     "is_visible": true,
     "_sources": [
-      "simplify-2026"
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
     ]
   },
   {
@@ -167,7 +208,9 @@
     "active": true,
     "is_visible": true,
     "_sources": [
-      "simplify-2026"
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
     ]
   },
   {
@@ -186,7 +229,9 @@
     "active": true,
     "is_visible": true,
     "_sources": [
-      "simplify-2026"
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
     ]
   },
   {
@@ -204491,6 +204536,27 @@
     ]
   },
   {
+    "company_name": "Atomic Semi",
+    "title": "Infrastructure Software Engineering Intern",
+    "url": "https://go.vansh.nyc/1H",
+    "locations": [
+      "San Francisco, CA",
+      "Austin, TX"
+    ],
+    "terms": [
+      "Fall"
+    ],
+    "category": "Other",
+    "date_posted": 1776894215,
+    "date_updated": 1792903919,
+    "active": false,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
     "company_name": "Ether.fi",
     "title": "GTM Engineer Intern",
     "url": "https://go.vansh.nyc/1J",
@@ -271530,7 +271596,7 @@
     "category": "Software",
     "date_posted": 1790029561,
     "date_updated": 1790040061,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -369862,6 +369928,25 @@
     ]
   },
   {
+    "company_name": "Inizio",
+    "title": "Data and Analytics Intern",
+    "url": "https://job-boards.greenhouse.io/inizio/jobs/8066854",
+    "locations": [
+      "Manchester, UK"
+    ],
+    "terms": [
+      "Fall 2026"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1785834705,
+    "date_updated": 1785834721,
+    "active": false,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
     "company_name": "TikTok",
     "title": "Machine Learning Engineer Intern - Data Search Local Service",
     "url": "https://lifeattiktok.com/search/7668381860191734021",
@@ -404852,44 +404937,6 @@
     ]
   },
   {
-    "company_name": "Kira",
-    "title": "Software Engineering Intern",
-    "url": "https://jobs.ashbyhq.com/kira/d46f8721-f33d-4539-bb78-e07f204e8ee8",
-    "locations": [
-      "New York, NY"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Software Engineering",
-    "date_posted": 1777637847,
-    "date_updated": 1781274515,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Kira",
-    "title": "Software Engineering Intern",
-    "url": "https://jobs.ashbyhq.com/kira/22b09832-e23b-44a4-9c03-46512e14499c",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Software Engineering",
-    "date_posted": 1777637892,
-    "date_updated": 1781274515,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
     "company_name": "SumUp",
     "title": "Trade Marketing Intelligence Analyst Intern",
     "url": "https://sumup.com/careers/positions/8588166002?gh_jid=8588166002",
@@ -410722,44 +410769,6 @@
     ]
   },
   {
-    "company_name": "Vital Lyfe",
-    "title": "Software Engineering Internship",
-    "url": "https://jobs.ashbyhq.com/vital-lyfe/43a79d8f-a8bb-4c57-a411-1bac946128af",
-    "locations": [
-      "Los Angeles, CA"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Software Engineering",
-    "date_posted": 1777637403,
-    "date_updated": 1780659649,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Resolve Tech Solutions",
-    "title": "AI & ML Intern",
-    "url": "https://resolvetech.wd1.myworkdayjobs.com/en-US/rts/job/Addison-TX/AI---ML-Intern_R1225",
-    "locations": [
-      "Addison, TX"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Data Science, AI & Machine Learning",
-    "date_posted": 1777638047,
-    "date_updated": 1780659649,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
     "company_name": "Curtiss-Wright",
     "title": "Software/Electrical Engineering Intern",
     "url": "https://curtisswright.wd1.myworkdayjobs.com/en-US/cw_external_career_site/job/US-PA-Newtown-TTC/Software-Electrical-Engineering-Intern_JR11947-1",
@@ -414726,25 +414735,6 @@
     "category": "Software",
     "date_posted": 1780322627,
     "date_updated": 1780322761,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Resolve Tech Solutions",
-    "title": "Managed Cloud Delivery Intern",
-    "url": "https://resolvetech.wd1.myworkdayjobs.com/en-US/rts/job/Addison-TX/Managed-Cloud-Delivery-Intern_R1226",
-    "locations": [
-      "Addison, TX"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Software Engineering",
-    "date_posted": 1777637337,
-    "date_updated": 1780319640,
     "active": false,
     "is_visible": true,
     "_sources": [
@@ -419692,25 +419682,6 @@
     ]
   },
   {
-    "company_name": "Axway",
-    "title": "Cloud Systems Engineer, Internship",
-    "url": "https://careers-axway.icims.com/jobs/8658/cloud-systems-engineer%2c-internship/job",
-    "locations": [
-      "Scottsdale, AZ"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Software Engineering",
-    "date_posted": 1777637481,
-    "date_updated": 1779698795,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
     "company_name": "ByteDance",
     "title": "Research Scientist Intern - Seed Responsible AI",
     "url": "https://jobs.bytedance.com/en/position/7642762054696896773/detail",
@@ -423152,25 +423123,6 @@
     ]
   },
   {
-    "company_name": "Aptiv",
-    "title": "Software Test Engineering Intern",
-    "url": "https://aptiv.wd5.myworkdayjobs.com/en-US/aptiv_careers/job/Troy-MI---USA/Software-Test-Engineering-Intern_J000685610",
-    "locations": [
-      "Troy, MI"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Software Engineering",
-    "date_posted": 1777637018,
-    "date_updated": 1779287317,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
     "company_name": "Cadent",
     "title": "Data Engineer Intern",
     "url": "https://careers-cadent.icims.com/jobs/1362/data-engineer-intern/job",
@@ -425627,44 +425579,6 @@
     "category": "Product",
     "date_posted": 1778710242,
     "date_updated": 1779113341,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "TMEIC",
-    "title": "Intern - Applications, AI and Machine Learning",
-    "url": "https://apply.workable.com/tmeic-corporation-americas/j/8B7205061B/",
-    "locations": [
-      "Roanoke, VA"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Data Science, AI & Machine Learning",
-    "date_posted": 1777638156,
-    "date_updated": 1779101186,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Cobalt",
-    "title": "Data Science - Agentic AI Intern",
-    "url": "https://job-boards.greenhouse.io/cobaltio/jobs/8512243002",
-    "locations": [
-      "Remote in US"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Data Science, AI & Machine Learning",
-    "date_posted": 1777638524,
-    "date_updated": 1779101186,
     "active": false,
     "is_visible": true,
     "_sources": [
@@ -436637,25 +436551,6 @@
     ]
   },
   {
-    "company_name": "Sharp",
-    "title": "Summer Intern- AI Process Automation, Supply Chain and Operations",
-    "url": "https://careers-sharpusa.icims.com/jobs/8688/summer-intern--ai-process-automation%2c-supply-chain-and-operations/job",
-    "locations": [
-      "Montvale, NJ"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Software Engineering",
-    "date_posted": 1777638578,
-    "date_updated": 1777968910,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
     "company_name": "OBE",
     "title": "AI Intern \u2013 Data, Analytics & AI",
     "url": "https://job-boards.greenhouse.io/oldcastlebuildingenvelope/jobs/4238154009",
@@ -439510,142 +439405,6 @@
     "is_visible": true,
     "_sources": [
       "dreamwork-2027"
-    ]
-  },
-  {
-    "company_name": "Inizio",
-    "title": "Data and Analytics Intern",
-    "url": "https://job-boards.greenhouse.io/inizio/jobs/7874161",
-    "locations": [
-      "Manchester, UK"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "AI/ML/Data",
-    "date_posted": 1777645103,
-    "date_updated": 1777645261,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Fifth Third Bank",
-    "title": "Sales and Trading Intern - Sales and Trading",
-    "url": "https://fifththird.wd5.myworkdayjobs.com/en-US/53careers/job/Cincinnati-OH/Summer-2027-Intern---Sales-and-Trading_R67914",
-    "locations": [
-      "Cincinnati, OH"
-    ],
-    "terms": [
-      "Summer 2027"
-    ],
-    "category": "Quant",
-    "date_posted": 1777644360,
-    "date_updated": 1777644656,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Welocalize",
-    "title": "Data Science Intern",
-    "url": "https://welocalize.wd1.myworkdayjobs.com/welocalize/job/US-remote/Data-Science-Intern_R0007663",
-    "locations": [
-      "Remote in USA"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "AI/ML/Data",
-    "date_posted": 1777644253,
-    "date_updated": 1777644361,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Atomic Semi",
-    "title": "Infrastructure Software Engineering Intern",
-    "url": "https://jobs.ashbyhq.com/atomicsemi/867c67f7-20b5-4726-b9da-85a760d3851e",
-    "locations": [
-      "San Francisco, CA",
-      "Austin, TX"
-    ],
-    "terms": [
-      "Fall 2026"
-    ],
-    "category": "Software Engineering",
-    "date_posted": 1777637736,
-    "date_updated": 1777637736,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026",
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
-    "company_name": "Rainmaker",
-    "title": "Software Engineering Intern",
-    "url": "https://jobs.lever.co/make-rain/b45f954e-19df-45b1-8748-c8ae442a2e8b",
-    "locations": [
-      "El Segundo, CA"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Software Engineering",
-    "date_posted": 1777637277,
-    "date_updated": 1777637277,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Axiomatic AI",
-    "title": "Software Engineering Internship \u2013 Platform/DevOps",
-    "url": "https://job-boards.eu.greenhouse.io/axiomaticai/jobs/4848128101",
-    "locations": [
-      "Boston, MA"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Software Engineering",
-    "date_posted": 1777637166,
-    "date_updated": 1777637166,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Axiomatic AI",
-    "title": "Software Engineering Internship \u2013 AI/Agentic Systems",
-    "url": "https://job-boards.eu.greenhouse.io/axiomaticai/jobs/4848121101",
-    "locations": [
-      "Boston, MA"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Software Engineering",
-    "date_posted": 1777637092,
-    "date_updated": 1777637131,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
     ]
   },
   {

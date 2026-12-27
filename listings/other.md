@@ -1,4 +1,4 @@
-# Other (4060)
+# Other (4061)
 
 [← back to index](../README.md)
 
@@ -27,6 +27,7 @@
 | [MIT Lincoln Laboratory](https://go.vansh.nyc/2ac) | Research Program Intern, AI & Machine Learning Researcher | Lexington, MA | Summer | 2026-12-26 | 1 | vanshb03-2026, vanshb03-2027 |
 | [MIT Lincoln Laboratory](https://go.vansh.nyc/2aa) | Student Technical Assistant Intern, Computational Scientist/Engineer | Lexington, MA | Summer | 2026-12-26 | 1 | vanshb03-2026, vanshb03-2027 |
 | [MIT Lincoln Laboratory](https://go.vansh.nyc/2ab) | Research Program Intern, Embedded and AI Systems | Lexington, MA | Summer | 2026-12-26 | 1 | vanshb03-2026, vanshb03-2027 |
+| [ENGIE](https://go.vansh.nyc/2ba) | Application Development Intern, Grid Scale Renewables GIS | Houston, TX | Spring | 2026-12-26 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Yazaki](https://go.vansh.nyc/2a7) | Software Engineer Intern, EI Software | Canton, MI | Summer | 2026-12-26 | 1 | vanshb03-2026, vanshb03-2027 |
 | [SPX Technologies](https://go.vansh.nyc/2a6) | Software Engineer Intern, Generative AI | Elk Grove Village, IL | Summer | 2026-12-26 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Deloitte](https://go.vansh.nyc/29V) | Tech & Transformation Co-op, Engineering | Montreal, Canada, Toronto, Canada | Winter | 2026-12-25 | 2 | vanshb03-2026, vanshb03-2027 |
