@@ -1,9 +1,11 @@
-# Product Management (336)
+# Product Management (338)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [Canadian Tire](https://canadiantirecorporation.wd3.myworkdayjobs.com/Enterprise_External_Careers_Site/job/Oakville-ON/Digital-Customer-Experience-Student---Summer-2027--4-months-_JR168644) | Digital Customer Experience Student Intern | Oakville, ON, Canada | Summer 2027 | 2026-12-28 | 0 | simplify-2026 |
+| [Bank of Montreal](https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Product-and-Strategy-Intern--Summer-2027--Co-op-Internship----4-months_R260034601-1) | Product and Strategy Intern Co-op | Toronto, ON, Canada | Summer 2027 | 2026-12-28 | 0 | simplify-2026 |
 | [CLEAR](https://job-boards.greenhouse.io/clear/jobs/8507148) | Product Intern - Travel | NYC | Summer 2027 | 2026-12-27 | 1 | simplify-2026 |
 | [CLEAR](https://job-boards.greenhouse.io/clear/jobs/8507034) | Product Intern | NYC | Summer 2027 | 2026-12-27 | 1 | simplify-2026 |
 | [American Society of Anesthesiologists](https://recruiting2.ultipro.com/AME1090ASAN/JobBoard/79dc62ee-25a8-40d7-92fe-8327b8e4afb5/OpportunityDetail?opportunityId=3f0bd9f2-b137-40f6-bc6e-5fe764e75acf) | Quality Summer Intern - Product Management | Schaumburg, IL | Summer 2027 | 2026-12-26 | 2 | simplify-2026 |
