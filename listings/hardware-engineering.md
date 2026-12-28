@@ -1,9 +1,13 @@
-# Hardware Engineering (959)
+# Hardware Engineering (963)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [Leonardo DRS](https://careers.leonardodrs.com/job/Goleta-Embedded-Software-Engineer-Intern-CA-93117/1460438200/?ats=successfactors) | Embedded Software Engineer Intern | Goleta, CA | Summer 2027 | 2026-12-28 | 0 | simplify-2026 |
+| [Ingersoll Rand](https://careers.irco.com/job/Hampton-PTL-Engineering-Intern-2027-NJ-08827/1428129900/?ats=successfactors) | Power Tools and Lifting Engineering Intern | Hampton, NJ | N/A | 2026-12-28 | 0 | simplify-2026 |
+| [KiddeFenwal](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9c811143-29d4-4b53-a728-29426c33870e&jobId=9207647236822_44&requisitionId=9207647236822_44) | Embedded Software Engineering Co-op Intern | Ashland, MA | Spring 2027 | 2026-12-28 | 0 | simplify-2026 |
+| [Spectral AI](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=03f4320e-6e72-4f10-84e0-649e49045824&jobId=9201110025816_6&requisitionId=9201110025816_6) | Hardware Engineering Intern | Dallas, TX | N/A | 2026-12-28 | 0 | simplify-2026 |
 | [Teledyne](https://flir.wd1.myworkdayjobs.com/flircareers/job/US---Woodridge-IL/College-Intern---Technical_REQ38433) | College Intern - Technical | Woodridge, IL | N/A | 2026-12-28 | 0 | simplify-2026 |
 | [HORIBA](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=bbb7835e-3833-44fd-9ad9-e37beab84893&jobId=9200793311320_1&requisitionId=9200793311320_1) | Technical Intern | United States | N/A | 2026-12-27 | 1 | simplify-2026 |
 | [Advantest](https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001243637700) | Electrical Engineer Intern | San Jose, CA | N/A | 2026-12-27 | 1 | simplify-2026 |

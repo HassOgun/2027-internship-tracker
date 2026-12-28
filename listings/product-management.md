@@ -1,9 +1,10 @@
-# Product Management (338)
+# Product Management (339)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [Apex Tool Group](https://careers.apextoolgroup.com/job/Hunt-Valley-Product-Management-Intern-GEARWRENCH-MD-21031/1459668300/?ats=successfactors) | Product Management Intern | Hunt Valley, Cockeysville, MD | Summer 2027 | 2026-12-28 | 0 | simplify-2026 |
 | [Canadian Tire](https://canadiantirecorporation.wd3.myworkdayjobs.com/Enterprise_External_Careers_Site/job/Oakville-ON/Digital-Customer-Experience-Student---Summer-2027--4-months-_JR168644) | Digital Customer Experience Student Intern | Oakville, ON, Canada | Summer 2027 | 2026-12-28 | 0 | simplify-2026 |
 | [Bank of Montreal](https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Product-and-Strategy-Intern--Summer-2027--Co-op-Internship----4-months_R260034601-1) | Product and Strategy Intern Co-op | Toronto, ON, Canada | Summer 2027 | 2026-12-28 | 0 | simplify-2026 |
 | [CLEAR](https://job-boards.greenhouse.io/clear/jobs/8507148) | Product Intern - Travel | NYC | Summer 2027 | 2026-12-27 | 1 | simplify-2026 |
