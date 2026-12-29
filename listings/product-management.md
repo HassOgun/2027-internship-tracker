@@ -1,4 +1,4 @@
-# Product Management (335)
+# Product Management (331)
 
 [← back to index](../README.md)
 
@@ -37,14 +37,11 @@
 | [Henry Ford Health](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017564436) | Product Operations Intern - Government Products | Remote in USA, Troy, MI | Summer 2027 | 2026-12-21 | 8 | simplify-2026 |
 | [SharkNinja](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4731398006) | Product Development Intern | Needham, MA | Summer 2027 | 2026-12-21 | 8 | simplify-2026 |
 | [Sunoco](https://energytransfer.wd503.myworkdayjobs.com/sunoco/job/Calgary-Alberta/IT-Product-Intern---Data-and-Analytics---May-2027--4-Month-Term-_JR101443-1) | IT Product Intern - Data and Analytics | Calgary, AB, Canada | Spring 2027 | 2026-12-21 | 8 | simplify-2026 |
-| [T-Mobile](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Product-Manager--AI-Consumer-Services-Internship_REQ385137) | Product Manager Intern - AI Consumer Services | Bellevue, WA | Summer 2027 | 2026-12-21 | 8 | simplify-2026 |
 | [Santander](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boston/XMLNAME-2027-Digital-Product-Management-Summer-Intern_Req1643005) | Digital Product Management Intern | Boston, MA | Summer 2027 | 2026-12-21 | 8 | simplify-2026 |
 | [Santander](https://santander.wd3.myworkdayjobs.com/santandercareers/job/Boston/XMLNAME-2027-Digital-Product-Management-Summer-Intern_Req1643005) | 2027 Digital Product Management Summer Intern | Boston, MA | Summer | 2026-12-21 | 8 | applyguy-2027 |
-| [Tmobile](https://tmobile.wd1.myworkdayjobs.com/external/job/Bellevue-Washington/Summer-2027-Product-Manager--AI-Consumer-Services-Internship_REQ385137) | Summer 2027 Product Manager, AI Consumer Services Internship | Bellevue, WA | Summer 2027 | 2026-12-21 | 8 | applyguy-2027 |
 | [Rubrik](https://www.rubrik.com/company/careers/departments/job.8394140?gh_jid=8394140) | Product Management Intern - Identity Resilience | Palo Alto, CA | Summer 2027 | 2026-12-18 | 11 | simplify-2026 |
 | [Eulerity](https://job-boards.greenhouse.io/eulerity/jobs/4737530006) | AI-First Product Manager Intern | NYC | Winter 2027 | 2026-12-18 | 11 | simplify-2026 |
 | [Rubrik](https://www.rubrik.com/company/careers/departments/job.8306434?gh_jid=8306434) | Product Management Intern - MBA | Palo Alto, CA | Summer 2027 | 2026-12-18 | 11 | simplify-2026 |
-| [Santander](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/New-York/XMLNAME-2027-Digital-Product-Management---Transformation-Intern_Req1642856) | Digital Product Management & Transformation Intern | Miami, FL, NYC | Summer 2027 | 2026-12-18 | 11 | simplify-2026 |
 | [OpusClip](https://jobs.ashbyhq.com/opusclip/26ae2e7c-2a11-453f-a661-96431051a939/application?embed=true) | Product Manager Intern | Mountain View, CA | N/A | 2026-12-18 | 11 | simplify-2026 |
 | [Salesforce](https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/California---San-Francisco/Summer-2027-Intern---Product---Program-Management_JR372808) | Product & Program Management Intern | SF, NYC | Summer 2027 | 2026-12-18 | 11 | simplify-2026 |
 | [3 M](https://3m.wd1.myworkdayjobs.com/Search/job/US-Minnesota-Maplewood/Internship---2027-MBA-Product-Management-Intern---Transportation---Electronics-Business-Group--TEBG-_R01175747) | Internship - 2027 MBA Product Management Intern - Transportation & Electronics Business Group (TEBG) | Maplewood, MN | 2027 | 2026-12-18 | 11 | applyguy-2027 |
@@ -54,7 +51,6 @@
 | [Rubrik Job Board](https://www.rubrik.com/company/careers/departments/job.8394140?gh_jid=8394140) | Product Management Intern (Identity Resilience), Summer 2027 | Palo Alto, CA | Summer 2027 | 2026-12-18 | 11 | applyguy-2027 |
 | [Rubrik Job Board](https://www.rubrik.com/company/careers/departments/job.8306434?gh_jid=8306434) | Product Management Strategy Intern (MBA), Summer 2027 | Palo Alto, CA | Summer 2027 | 2026-12-18 | 11 | applyguy-2027 |
 | [Rubrik Job Board](https://www.rubrik.com/company/careers/departments/job.8306451?gh_jid=8306451) | Product Management Operations Intern (MBA), Summer 2027 | Palo Alto, CA | Summer 2027 | 2026-12-18 | 11 | applyguy-2027 |
-| [Santander](https://santander.wd3.myworkdayjobs.com/santandercareers/job/New-York/XMLNAME-2027-Digital-Product-Management---Transformation-Intern_Req1642856) | 2027 Digital Product Management & Transformation Summer Intern | New York City, NY | Summer | 2026-12-18 | 11 | applyguy-2027 |
 | [WEG](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4741273) | Product Management Intern | Duluth, GA | Summer 2027 | 2026-12-17 | 12 | simplify-2026 |
 | [3M](https://3m.wd1.myworkdayjobs.com/en-US/Search/job/US-Minnesota-Maplewood/Internship---2027-MBA-Product-Management-Intern---Transportation---Electronics-Business-Group--TEBG-_R01175747) | MBA Product Management Intern - Transportation & Electronics Business Group, TEBG | Maplewood, MN | Summer 2027 | 2026-12-17 | 12 | simplify-2026 |
 | [State Street](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Product-Team---Data-Intelligence---Summer-Internship-2027_R-802496) | Product Intern - Data Intelligence | Boston, MA | Summer 2027 | 2026-12-17 | 12 | simplify-2026 |

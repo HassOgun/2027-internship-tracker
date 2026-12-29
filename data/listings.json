@@ -1,5 +1,125 @@
 [
   {
+    "company_name": "Magma Space",
+    "title": "Embedded Software Engineering Intern",
+    "url": "https://go.vansh.nyc/2co",
+    "locations": [
+      "Washington, DC"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1798549647,
+    "date_updated": 1798549781,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "First Solar (US)",
+    "title": "Data Science Intern, Device Characterization",
+    "url": "https://go.vansh.nyc/H7",
+    "locations": [
+      "Perrysburg, OH"
+    ],
+    "terms": [
+      "Spring"
+    ],
+    "category": "Other",
+    "date_posted": 1791229192,
+    "date_updated": 1798542993,
+    "active": false,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Certa",
+    "title": "Frontend Engineer Intern",
+    "url": "https://go.vansh.nyc/Xa",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1793168940,
+    "date_updated": 1798531958,
+    "active": false,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Xpansiv",
+    "title": "DevOps Intern",
+    "url": "https://go.vansh.nyc/2cn",
+    "locations": [
+      "New York, NY"
+    ],
+    "terms": [
+      "Winter"
+    ],
+    "category": "Other",
+    "date_posted": 1798502400,
+    "date_updated": 1798524430,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Cboe Global Markets",
+    "title": "Data Analyst Co-op, Equities Execution Consulting",
+    "url": "https://go.vansh.nyc/2cm",
+    "locations": [
+      "Toronto, Canada"
+    ],
+    "terms": [
+      "Winter"
+    ],
+    "category": "Other",
+    "date_posted": 1796601600,
+    "date_updated": 1798520704,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "American Family Insurance Group",
+    "title": "Enterprise Data Intern, Enablement, Service & Support",
+    "url": "https://go.vansh.nyc/CE",
+    "locations": [
+      "Madison, WI"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1792022400,
+    "date_updated": 1798517635,
+    "active": false,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
     "company_name": "CNA Insurance",
     "title": "Software Engineering Intern, Technology",
     "url": "https://go.vansh.nyc/1c9",
@@ -1028,7 +1148,7 @@
   {
     "company_name": "Cologix",
     "title": "Data Center AI and Software Development Intern",
-    "url": "https://jobs.lever.co/cologix/c623c1e7-6951-46bf-abd7-9504ccb8c6b9/apply",
+    "url": "https://jobs.lever.co/cologix/c623c1e7-6951-46bf-abd7-9504ccb8c6b9",
     "locations": [
       "Columbus, OH"
     ],
@@ -1041,7 +1161,8 @@
     "active": true,
     "is_visible": true,
     "_sources": [
-      "simplify-2026"
+      "simplify-2026",
+      "applyguy-2027"
     ]
   },
   {
@@ -20446,7 +20567,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1798054765,
     "date_updated": 1798054946,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -27636,7 +27757,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1797894705,
     "date_updated": 1797894810,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -27972,7 +28093,7 @@
     "category": "Product",
     "date_posted": 1797811200,
     "date_updated": 1797883587,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -30048,25 +30169,6 @@
     ]
   },
   {
-    "company_name": "Tmobile",
-    "title": "Summer 2027 Product Manager, AI Consumer Services Internship",
-    "url": "https://tmobile.wd1.myworkdayjobs.com/external/job/Bellevue-Washington/Summer-2027-Product-Manager--AI-Consumer-Services-Internship_REQ385137",
-    "locations": [
-      "Bellevue, WA"
-    ],
-    "terms": [
-      "Summer 2027"
-    ],
-    "category": "Product",
-    "date_posted": 1797811200,
-    "date_updated": 1797811200,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "applyguy-2027"
-    ]
-  },
-  {
     "company_name": "AbbVie",
     "title": "Business Technology Solutions Intern - Data & Software Engineering, Undergraduate",
     "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017553036",
@@ -31094,7 +31196,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1797552000,
     "date_updated": 1797639158,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -31114,7 +31216,7 @@
     "category": "Product",
     "date_posted": 1797552000,
     "date_updated": 1797639157,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -36338,25 +36440,6 @@
     ],
     "terms": [
       "Summer 2027"
-    ],
-    "category": "Product",
-    "date_posted": 1797552000,
-    "date_updated": 1797552000,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "applyguy-2027"
-    ]
-  },
-  {
-    "company_name": "Santander",
-    "title": "2027 Digital Product Management & Transformation Summer Intern",
-    "url": "https://santander.wd3.myworkdayjobs.com/santandercareers/job/New-York/XMLNAME-2027-Digital-Product-Management---Transformation-Intern_Req1642856",
-    "locations": [
-      "New York City, NY"
-    ],
-    "terms": [
-      "Summer"
     ],
     "category": "Product",
     "date_posted": 1797552000,
@@ -51921,7 +52004,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1796882400,
     "date_updated": 1797272878,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -67683,7 +67766,7 @@
     "category": "Hardware",
     "date_posted": 1796688000,
     "date_updated": 1796772961,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026",
@@ -194134,26 +194217,6 @@
     ]
   },
   {
-    "company_name": "Certa",
-    "title": "Frontend Engineer Intern",
-    "url": "https://go.vansh.nyc/Xa",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "terms": [
-      "Summer"
-    ],
-    "category": "Other",
-    "date_posted": 1793168940,
-    "date_updated": 1793171118,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
     "company_name": "Wabtec",
     "title": "Software Engineering Co-op",
     "url": "https://jobs.smartrecruiters.com/Wabtec/3743990016452226",
@@ -194272,7 +194335,7 @@
     "category": "Software",
     "date_posted": 1793168940,
     "date_updated": 1793169011,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -204729,26 +204792,6 @@
     ]
   },
   {
-    "company_name": "First Solar (US)",
-    "title": "Data Science Intern, Device Characterization",
-    "url": "https://go.vansh.nyc/H7",
-    "locations": [
-      "Perrysburg, OH"
-    ],
-    "terms": [
-      "Spring"
-    ],
-    "category": "Other",
-    "date_posted": 1791229192,
-    "date_updated": 1793016276,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
     "company_name": "Tenstorrent",
     "title": "AI Software Intern, Cloud, Infrastructure & Data Centre Deployment",
     "url": "https://go.vansh.nyc/Ha",
@@ -205871,26 +205914,6 @@
     ],
     "category": "Other",
     "date_posted": 1792018295,
-    "date_updated": 1793013503,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
-    "company_name": "American Family Insurance Group",
-    "title": "Enterprise Data Intern, Enablement, Service & Support",
-    "url": "https://go.vansh.nyc/CE",
-    "locations": [
-      "Madison, WI"
-    ],
-    "terms": [
-      "Summer"
-    ],
-    "category": "Other",
-    "date_posted": 1792022400,
     "date_updated": 1793013503,
     "active": true,
     "is_visible": true,
@@ -275021,7 +275044,7 @@
     "category": "Software",
     "date_posted": 1790029561,
     "date_updated": 1790040061,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -318902,7 +318925,7 @@
     "category": "Software",
     "date_posted": 1788393600,
     "date_updated": 1788490875,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
