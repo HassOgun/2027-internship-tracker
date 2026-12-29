@@ -1,14 +1,16 @@
-# Product Management (334)
+# Product Management (335)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [Progress Rail](https://xjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26144&siteid=5496&PageType=JobDetails&jobid=771475) | Product Management Intern - Student Support | La Grange, IL | N/A | 2026-12-29 | 0 | simplify-2026 |
+| [NVIDIA](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Gaming--Content-Creation--and-PC-AI---Summer-2027_JR2028420) | Product Management MBA Intern, Gaming, Content Creation, and PC AI - Summer 2027 | Santa Clara, CA | Summer 2027 | 2026-12-29 | 0 | applyguy-2027 |
 | [Apex Tool Group](https://careers.apextoolgroup.com/job/Hunt-Valley-Product-Management-Intern-GEARWRENCH-MD-21031/1459668300/?ats=successfactors) | Product Management Intern | Hunt Valley, Cockeysville, MD | Summer 2027 | 2026-12-28 | 1 | simplify-2026 |
+| [NVIDIA](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Gaming--Content-Creation--and-PC-AI---Summer-2027_JR2028420) | Product Management MBA Intern - Gaming, Content Creation, And PC AI | United States | Summer 2027 | 2026-12-28 | 1 | simplify-2026 |
 | [Canadian Tire](https://canadiantirecorporation.wd3.myworkdayjobs.com/Enterprise_External_Careers_Site/job/Oakville-ON/Digital-Customer-Experience-Student---Summer-2027--4-months-_JR168644) | Digital Customer Experience Student Intern | Oakville, ON, Canada | Summer 2027 | 2026-12-28 | 1 | simplify-2026 |
 | [Bank of Montreal](https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Product-and-Strategy-Intern--Summer-2027--Co-op-Internship----4-months_R260034601-1) | Product and Strategy Intern Co-op | Toronto, ON, Canada | Summer 2027 | 2026-12-28 | 1 | simplify-2026 |
 | [Arienscompany](https://arienscompany.wd5.myworkdayjobs.com/external/job/WI---Brillion/Product-Management-Intern_R-04353) | Product Management Intern | Brillion, WI | Not specified | 2026-12-28 | 1 | applyguy-2027 |
-| [NVIDIA](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Gaming--Content-Creation--and-PC-AI---Summer-2027_JR2028420) | Product Management MBA Intern, Gaming, Content Creation, and PC AI - Summer 2027 | Santa Clara, CA | Summer 2027 | 2026-12-28 | 1 | applyguy-2027 |
 | [CLEAR](https://job-boards.greenhouse.io/clear/jobs/8507148) | Product Intern - Travel | NYC | Summer 2027 | 2026-12-27 | 2 | simplify-2026 |
 | [CLEAR](https://job-boards.greenhouse.io/clear/jobs/8507034) | Product Intern | NYC | Summer 2027 | 2026-12-27 | 2 | simplify-2026 |
 | [American Society of Anesthesiologists](https://recruiting2.ultipro.com/AME1090ASAN/JobBoard/79dc62ee-25a8-40d7-92fe-8327b8e4afb5/OpportunityDetail?opportunityId=3f0bd9f2-b137-40f6-bc6e-5fe764e75acf) | Quality Summer Intern - Product Management | Schaumburg, IL | Summer 2027 | 2026-12-26 | 3 | simplify-2026 |
@@ -53,7 +55,6 @@
 | [Rubrik Job Board](https://www.rubrik.com/company/careers/departments/job.8306434?gh_jid=8306434) | Product Management Strategy Intern (MBA), Summer 2027 | Palo Alto, CA | Summer 2027 | 2026-12-18 | 11 | applyguy-2027 |
 | [Rubrik Job Board](https://www.rubrik.com/company/careers/departments/job.8306451?gh_jid=8306451) | Product Management Operations Intern (MBA), Summer 2027 | Palo Alto, CA | Summer 2027 | 2026-12-18 | 11 | applyguy-2027 |
 | [Santander](https://santander.wd3.myworkdayjobs.com/santandercareers/job/New-York/XMLNAME-2027-Digital-Product-Management---Transformation-Intern_Req1642856) | 2027 Digital Product Management & Transformation Summer Intern | New York City, NY | Summer | 2026-12-18 | 11 | applyguy-2027 |
-| [Vanguard](https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Malvern-PA/College-to-Corporate-IT-Internship---Technical-Product-Manager_181969) | College to Corporate IT Internship - Technical Product Manager | Malvern, PA | Not specified | 2026-12-18 | 11 | applyguy-2027 |
 | [WEG](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4741273) | Product Management Intern | Duluth, GA | Summer 2027 | 2026-12-17 | 12 | simplify-2026 |
 | [3M](https://3m.wd1.myworkdayjobs.com/en-US/Search/job/US-Minnesota-Maplewood/Internship---2027-MBA-Product-Management-Intern---Transportation---Electronics-Business-Group--TEBG-_R01175747) | MBA Product Management Intern - Transportation & Electronics Business Group, TEBG | Maplewood, MN | Summer 2027 | 2026-12-17 | 12 | simplify-2026 |
 | [State Street](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Product-Team---Data-Intelligence---Summer-Internship-2027_R-802496) | Product Intern - Data Intelligence | Boston, MA | Summer 2027 | 2026-12-17 | 12 | simplify-2026 |
@@ -202,6 +203,7 @@
 | [Badger Meter](https://badgermeter.wd5.myworkdayjobs.com/US_CareerSite/job/US---WI---Milwaukee-HQ/Product-Management-Intern_4676) | Product Management Intern | Milwaukee, WI | Summer 2027 | 2026-11-09 | 50 | simplify-2026 |
 | [TikTok](https://lifeattiktok.com/search/7696000178264361269) | GEO Content Product Manager Intern | San Jose, CA | Summer 2027 | 2026-11-07 | 52 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Honeywell](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159658) | Product Management Intern - MBA | Atlanta, GA | Summer 2027 | 2026-11-06 | 53 | simplify-2026 |
+| [iCIMS](https://icims.pinpointhq.com/en/postings/6b95849e-bb5b-4920-9abd-0cd96da3e24f?ats=pinpointhq) | Product Management Intern - Summer 2027 | Holmdel, NJ | Summer 2027 | 2026-11-06 | 53 | simplify-2026 |
 | [Cummins](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2441495) | Product Manager Intern | Peterborough, UK | Summer 2027 | 2026-11-06 | 53 | simplify-2026 |
 | [TikTok](https://lifeattiktok.com/search/7696000179569854725) | POI Content Product Manager Intern | San Jose, CA | Summer 2027 | 2026-11-06 | 53 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [DwyerOmega](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4645741) | Product Management Intern - Pressure & Force | Michigan City, IN, Sunbury, OH | Summer 2027 | 2026-11-06 | 53 | simplify-2026 |
@@ -277,7 +279,6 @@
 | [Cheiron](https://jobs.ashbyhq.com/cheiron/e193c411-f175-480e-a341-72e7131e009a/application?embed=true) | Technical Product Management Intern | Los Altos, CA | Winter 2026 | 2026-09-16 | 104 | simplify-2026 |
 | [AspenTech](https://aspentech.wd5.myworkdayjobs.com/aspentech/job/Bedford-Massachusetts/Product-Owner-Intern---Product-Management----Summer-2027_R9471) | Product Owner Intern - Product Management | Houston, TX, Bedford, MA | Summer 2027 | 2026-09-16 | 104 | simplify-2026 |
 | [Waymo](https://careers.withwaymo.com/jobs?gh_jid=8198582) | Salesforce Product Owner Intern - MBA | LA | Summer 2027 | 2026-09-15 | 105 | simplify-2026 |
-| [Illinois Tool Works](https://careers.itw.com/global/en/job/JR10105) | Product Management Intern | Troy, OH | Summer 2027 | 2026-09-15 | 105 | simplify-2026 |
 | [NVIDIA](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Data-Center-GPU---Summer-2027_JR2025670-1) | Product Management MBA Intern - Data Center GPU | Santa Clara, CA | Summer 2027 | 2026-09-15 | 105 | simplify-2026 |
 | [Intuit](https://jobs.intuit.com/job/mountain-view/summer-2027-product-manager-intern/27595/100620927632) | Product Manager Intern | Mountain View, CA, San Diego, CA | Summer 2027 | 2026-09-14 | 106 | simplify-2026 |
 | [Lowe's](https://lowes.wd5.myworkdayjobs.com/en-US/LWS_External_CS/job/Lowes-Charlotte-Technology-Hub-3505/Digital-Product-Management---Undergrad-Internship---Summer-2027_JR-02645845) | Digital Product Management Intern | Charlotte, NC | Summer 2026 | 2026-09-14 | 106 | simplify-2026 |
