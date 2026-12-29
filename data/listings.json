@@ -1,22 +1,256 @@
 [
   {
-    "company_name": "Codal",
-    "title": "Full Stack Software Engineer Intern",
-    "url": "https://go.vansh.nyc/2c4",
+    "company_name": "Mobius Logic",
+    "title": "Computational Research & Autonomous Systems Intern",
+    "url": "https://go.vansh.nyc/2c8",
     "locations": [
-      "Chicago, IL"
+      "Remote",
+      "United States"
     ],
     "terms": [
       "Summer"
     ],
     "category": "Other",
-    "date_posted": 1798416000,
-    "date_updated": 1798497585,
+    "date_posted": 1798499017,
+    "date_updated": 1798501026,
     "active": true,
     "is_visible": true,
     "_sources": [
       "vanshb03-2026",
       "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Codal",
+    "title": "Full Stack Software Engineer Intern",
+    "url": "http://codal.jobs/?gh_jid=5520773008",
+    "locations": [
+      "Chicago, IL"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Software",
+    "date_posted": 1798493613,
+    "date_updated": 1798500251,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Lennar",
+    "title": "AI Engineering Intern",
+    "url": "https://go.vansh.nyc/2c5",
+    "locations": [
+      "Irving, TX"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1798304959,
+    "date_updated": 1798499386,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Lennar",
+    "title": "Security Engineer Intern",
+    "url": "https://go.vansh.nyc/2c6",
+    "locations": [
+      "Irving, TX"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1798304959,
+    "date_updated": 1798499386,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Tyler Technologies",
+    "title": "DevOps Engineer Intern",
+    "url": "https://go.vansh.nyc/2c7",
+    "locations": [
+      "Plano, TX"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1798397418,
+    "date_updated": 1798499386,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Boston Children's Hospital",
+    "title": "AI + Healthcare Intern - COACH College Program",
+    "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3767854",
+    "locations": [
+      "Boston, MA"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1798499086,
+    "date_updated": 1798499277,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Boston Children's Hospital",
+    "title": "Machine Learning in Brain Image Analysis Intern - COACH College",
+    "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3767774",
+    "locations": [
+      "Boston, MA"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1798499086,
+    "date_updated": 1798499275,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Boston Children's Hospital",
+    "title": "Software Engineer Intern",
+    "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3777762",
+    "locations": [
+      "Boston, MA"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Software",
+    "date_posted": 1798499086,
+    "date_updated": 1798499273,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Boston Children's Hospital",
+    "title": "People Analytics Intern",
+    "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3767841",
+    "locations": [
+      "Boston, MA"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1798499085,
+    "date_updated": 1798499272,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Mobius Logic",
+    "title": "Computational Research & Autonomous Systems Intern",
+    "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4755845",
+    "locations": [
+      "Remote in USA"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1798499017,
+    "date_updated": 1798499218,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Boston Children's Hospital",
+    "title": "Research Data Quality Intern - College COACH Program",
+    "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3777765",
+    "locations": [
+      "Boston, MA"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1798499085,
+    "date_updated": 1798499161,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Boston Children's Hospital",
+    "title": "Innovation Intern - COACH College Program",
+    "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3778055",
+    "locations": [
+      "Boston, MA"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Software",
+    "date_posted": 1798499085,
+    "date_updated": 1798499161,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Boston Children's Hospital",
+    "title": "Clinical Informatics Intern",
+    "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3767860",
+    "locations": [
+      "Boston, MA"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1798499086,
+    "date_updated": 1798499161,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
     ]
   },
   {
@@ -196,7 +430,9 @@
     "active": true,
     "is_visible": true,
     "_sources": [
-      "simplify-2026"
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
     ]
   },
   {
@@ -310,7 +546,9 @@
     "active": true,
     "is_visible": true,
     "_sources": [
-      "simplify-2026"
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
     ]
   },
   {
@@ -2594,6 +2832,25 @@
       "Not specified"
     ],
     "category": "Software Engineering",
+    "date_posted": 1798416000,
+    "date_updated": 1798416000,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "applyguy-2027"
+    ]
+  },
+  {
+    "company_name": "NVIDIA",
+    "title": "Product Management MBA Intern, Gaming, Content Creation, and PC AI - Summer 2027",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Gaming--Content-Creation--and-PC-AI---Summer-2027_JR2028420",
+    "locations": [
+      "Santa Clara, CA"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "Product",
     "date_posted": 1798416000,
     "date_updated": 1798416000,
     "active": true,
@@ -12300,7 +12557,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1798228278,
     "date_updated": 1798228457,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -14087,7 +14344,7 @@
     "category": "Hardware",
     "date_posted": 1798213363,
     "date_updated": 1798213565,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -14210,7 +14467,7 @@
     "category": "Hardware",
     "date_posted": 1798213341,
     "date_updated": 1798213534,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -14619,7 +14876,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1798213259,
     "date_updated": 1798213417,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -26219,7 +26476,7 @@
     "category": "Software",
     "date_posted": 1797895740,
     "date_updated": 1797895832,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -30115,7 +30372,7 @@
     "category": "Software",
     "date_posted": 1797638221,
     "date_updated": 1797638268,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -69349,7 +69606,7 @@
     "category": "Hardware",
     "date_posted": 1796601600,
     "date_updated": 1796688001,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -69550,25 +69807,6 @@
       "Not specified"
     ],
     "category": "Software Engineering",
-    "date_posted": 1796688000,
-    "date_updated": 1796688000,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "applyguy-2027"
-    ]
-  },
-  {
-    "company_name": "NVIDIA",
-    "title": "Product Management MBA Intern, Gaming, Content Creation, and PC AI - Summer 2027",
-    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Gaming--Content-Creation--and-PC-AI---Summer-2027_JR2029334",
-    "locations": [
-      "Santa Clara, CA"
-    ],
-    "terms": [
-      "Summer 2027"
-    ],
-    "category": "Product",
     "date_posted": 1796688000,
     "date_updated": 1796688000,
     "active": true,
@@ -72519,25 +72757,6 @@
       "Summer 2027"
     ],
     "category": "Product",
-    "date_posted": 1796601600,
-    "date_updated": 1796601600,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "applyguy-2027"
-    ]
-  },
-  {
-    "company_name": "Microsoft",
-    "title": "Software Engineer: Intern Opportunities for University Students, CoreAI, Redmond, WA",
-    "url": "https://apply.careers.microsoft.com/careers/job/1970393557114913",
-    "locations": [
-      "United States, Washington, Redmond"
-    ],
-    "terms": [
-      "Not specified"
-    ],
-    "category": "Software Engineering",
     "date_posted": 1796601600,
     "date_updated": 1796601600,
     "active": true,
@@ -100270,7 +100489,7 @@
     "category": "Software",
     "date_posted": 1794960000,
     "date_updated": 1795826614,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -273798,7 +274017,7 @@
     "category": "Software",
     "date_posted": 1790029561,
     "date_updated": 1790040061,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -274009,7 +274228,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1789948800,
     "date_updated": 1790039717,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -303403,7 +303622,7 @@
     "category": "Software",
     "date_posted": 1788912000,
     "date_updated": 1788993931,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -330373,7 +330592,7 @@
     "category": "Product",
     "date_posted": 1788220800,
     "date_updated": 1788292318,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
