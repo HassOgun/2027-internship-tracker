@@ -1,9 +1,13 @@
-# Other (4038)
+# Other (4042)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [RidgeTech Automation](https://go.vansh.nyc/2ct) | Integrated Software Co-op | Cambridge, Canada | Spring | 2026-12-29 | 0 | vanshb03-2026, vanshb03-2027 |
+| [Co-operators](https://go.vansh.nyc/2cs) | Systems Developer Intern, Digital Technology | Guelph, Canada | Summer | 2026-12-29 | 0 | vanshb03-2026, vanshb03-2027 |
+| [Woven by Toyota](https://go.vansh.nyc/2cr) | Software Engineer Intern, Embedded | Palo Alto, CA, Ann Arbor, MI | Summer | 2026-12-29 | 0 | vanshb03-2026, vanshb03-2027 |
+| [Woven by Toyota](https://go.vansh.nyc/2cq) | Software Engineer Intern, Tooling | Ann Arbor, MI | Summer | 2026-12-29 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Magma Space](https://go.vansh.nyc/2co) | Embedded Software Engineering Intern | Washington, DC | Summer | 2026-12-29 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Oshkosh](https://go.vansh.nyc/2ck) | Digital Technology Intern, Application Development | Roy, UT | Summer | 2026-12-29 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Port Authority NY NJ](https://go.vansh.nyc/2cg) | Customer Service & Data Analytics Intern, E-ZPass | New York, NY | Summer | 2026-12-29 | 0 | vanshb03-2026, vanshb03-2027 |
