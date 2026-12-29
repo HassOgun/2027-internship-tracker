@@ -25,7 +25,7 @@ python scripts/track.py render   # writes APPLICATIONS.md
 
 ## Listings
 
-**9363 active listings** across 6 categories. Last refreshed: 2026-12-29 20:39 UTC.
+**9358 active listings** across 6 categories. Last refreshed: 2026-12-29 22:30 UTC.
 
 Browse by category below, or go straight to **[today's Top 20 picks](TOP20.md)**.
 
@@ -33,7 +33,7 @@ Browse by category below, or go straight to **[today's Top 20 picks](TOP20.md)**
 |---|---|
 | [Data Science, AI & Machine Learning](listings/data-science-ai-machine-learning.md) | 2218 |
 | [Hardware Engineering](listings/hardware-engineering.md) | 977 |
-| [Other](listings/other.md) | 4032 |
+| [Other](listings/other.md) | 4027 |
 | [Product Management](listings/product-management.md) | 329 |
 | [Quantitative Finance](listings/quantitative-finance.md) | 182 |
 | [Software Engineering](listings/software-engineering.md) | 1625 |

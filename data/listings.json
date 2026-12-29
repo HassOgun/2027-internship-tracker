@@ -1,5 +1,106 @@
 [
   {
+    "company_name": "Aptiv",
+    "title": "Cloud Software Engineer Intern",
+    "url": "https://go.vansh.nyc/hZ",
+    "locations": [
+      "Kanata, Canada",
+      "Ottawa, Canada"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1792713600,
+    "date_updated": 1798582365,
+    "active": false,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "ByteDance",
+    "title": "Student Researcher Intern, Seed Model - AI Foundation Models Infrastructure",
+    "url": "https://go.vansh.nyc/15E",
+    "locations": [
+      "Seattle, WA"
+    ],
+    "terms": [
+      "Winter"
+    ],
+    "category": "Other",
+    "date_posted": 1793519707,
+    "date_updated": 1798582365,
+    "active": false,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "ByteDance",
+    "title": "Student Researcher Intern, Seed Model - Infra - Compiler",
+    "url": "https://go.vansh.nyc/148",
+    "locations": [
+      "San Jose, CA"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1793519707,
+    "date_updated": 1798580573,
+    "active": false,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Shield",
+    "title": "Software Engineer Co-op, Hardware Test",
+    "url": "https://go.vansh.nyc/21D",
+    "locations": [
+      "Seattle, WA"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1797354782,
+    "date_updated": 1798580573,
+    "active": false,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Highmark Health",
+    "title": "Enterprise Architecture Software Engineer & Architect Intern",
+    "url": "https://go.vansh.nyc/SS",
+    "locations": [
+      "Pittsburgh, PA"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1793038924,
+    "date_updated": 1798577053,
+    "active": false,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
     "company_name": "CareSource",
     "title": "2027 Summer Internship - Quality and Performance Outcomes",
     "url": "https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---Quality-and-Performance-Outcomes_R14177",
@@ -34,7 +135,9 @@
     "active": true,
     "is_visible": true,
     "_sources": [
-      "simplify-2026"
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
     ]
   },
   {
@@ -53,7 +156,9 @@
     "active": true,
     "is_visible": true,
     "_sources": [
-      "simplify-2026"
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
     ]
   },
   {
@@ -1981,6 +2086,25 @@
     "is_visible": true,
     "_sources": [
       "simplify-2026",
+      "applyguy-2027"
+    ]
+  },
+  {
+    "company_name": "gianteagle",
+    "title": "Front End Lead Trainee",
+    "url": "https://gianteagle.wd503.myworkdayjobs.com/geexternalcareers/job/5878---Howe-Ave---Supermarket/Front-End-Lead-Trainee_397061-1",
+    "locations": [
+      "Front End Lead Trainee"
+    ],
+    "terms": [
+      "Not specified"
+    ],
+    "category": "Software Engineering",
+    "date_posted": 1798502400,
+    "date_updated": 1798502400,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
       "applyguy-2027"
     ]
   },
@@ -4904,25 +5028,6 @@
     ],
     "terms": [
       "Not specified"
-    ],
-    "category": "Software Engineering",
-    "date_posted": 1798416000,
-    "date_updated": 1798416000,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "applyguy-2027"
-    ]
-  },
-  {
-    "company_name": "Intel",
-    "title": "AI Software Engineering Summer Intern",
-    "url": "https://intel.wd1.myworkdayjobs.com/external/job/US-Arizona-Phoenix/AI-Software-Engineering-Summer-Intern_JR0288283",
-    "locations": [
-      "Phoenix, AZ"
-    ],
-    "terms": [
-      "Summer"
     ],
     "category": "Software Engineering",
     "date_posted": 1798416000,
@@ -24042,25 +24147,6 @@
     ],
     "terms": [
       "Summer 2027"
-    ],
-    "category": "Software Engineering",
-    "date_posted": 1797984000,
-    "date_updated": 1797984000,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "applyguy-2027"
-    ]
-  },
-  {
-    "company_name": "gianteagle",
-    "title": "Front End Lead Trainee",
-    "url": "https://gianteagle.wd503.myworkdayjobs.com/geexternalcareers/job/1841---W-Patrick-St---Supermarket/Front-End-Lead-Trainee_399251",
-    "locations": [
-      "Front End Lead Trainee"
-    ],
-    "terms": [
-      "Not specified"
     ],
     "category": "Software Engineering",
     "date_posted": 1797984000,
@@ -46033,26 +46119,6 @@
     "date_posted": 1793667987,
     "date_updated": 1797367185,
     "active": false,
-    "is_visible": true,
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
-    "company_name": "Shield",
-    "title": "Software Engineer Co-op, Hardware Test",
-    "url": "https://go.vansh.nyc/21D",
-    "locations": [
-      "Seattle, WA"
-    ],
-    "terms": [
-      "Summer"
-    ],
-    "category": "Other",
-    "date_posted": 1797354782,
-    "date_updated": 1797366902,
-    "active": true,
     "is_visible": true,
     "_sources": [
       "vanshb03-2026",
@@ -74240,6 +74306,25 @@
     ]
   },
   {
+    "company_name": "Microsoft",
+    "title": "Software Engineer: Intern Opportunities for University Students, CoreAI, Redmond, WA",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557114913",
+    "locations": [
+      "United States, Washington, Redmond"
+    ],
+    "terms": [
+      "Not specified"
+    ],
+    "category": "Software Engineering",
+    "date_posted": 1796601600,
+    "date_updated": 1796601600,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "applyguy-2027"
+    ]
+  },
+  {
     "company_name": "Pinterest",
     "title": "Software Engineer Intern, AI Enablement (USA)",
     "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8443043",
@@ -77783,7 +77868,9 @@
     "active": true,
     "is_visible": true,
     "_sources": [
-      "simplify-2026"
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
     ]
   },
   {
@@ -179196,26 +179283,6 @@
   },
   {
     "company_name": "ByteDance",
-    "title": "Student Researcher Intern, Seed Model - AI Foundation Models Infrastructure",
-    "url": "https://go.vansh.nyc/15E",
-    "locations": [
-      "Seattle, WA"
-    ],
-    "terms": [
-      "Winter"
-    ],
-    "category": "Other",
-    "date_posted": 1793519707,
-    "date_updated": 1793522814,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
-    "company_name": "ByteDance",
     "title": "AI Network Automation Engineer Intern, Global Physical Network Infra",
     "url": "https://go.vansh.nyc/6A",
     "locations": [
@@ -179560,26 +179627,6 @@
     "url": "https://go.vansh.nyc/147",
     "locations": [
       "Seattle, WA"
-    ],
-    "terms": [
-      "Summer"
-    ],
-    "category": "Other",
-    "date_posted": 1793519707,
-    "date_updated": 1793519782,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
-    "company_name": "ByteDance",
-    "title": "Student Researcher Intern, Seed Model - Infra - Compiler",
-    "url": "https://go.vansh.nyc/148",
-    "locations": [
-      "San Jose, CA"
     ],
     "terms": [
       "Summer"
@@ -201583,26 +201630,6 @@
     ]
   },
   {
-    "company_name": "Highmark Health",
-    "title": "Enterprise Architecture Software Engineer & Architect Intern",
-    "url": "https://go.vansh.nyc/SS",
-    "locations": [
-      "Pittsburgh, PA"
-    ],
-    "terms": [
-      "Summer"
-    ],
-    "category": "Other",
-    "date_posted": 1793038924,
-    "date_updated": 1793039764,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
     "company_name": "Two Six Technologies",
     "title": "Research Intern",
     "url": "https://go.vansh.nyc/SO",
@@ -208907,27 +208934,6 @@
     "date_posted": 1792626262,
     "date_updated": 1792903919,
     "active": false,
-    "is_visible": true,
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
-    "company_name": "Aptiv",
-    "title": "Cloud Software Engineer Intern",
-    "url": "https://go.vansh.nyc/hZ",
-    "locations": [
-      "Kanata, Canada",
-      "Ottawa, Canada"
-    ],
-    "terms": [
-      "Summer"
-    ],
-    "category": "Other",
-    "date_posted": 1792713600,
-    "date_updated": 1792903493,
-    "active": true,
     "is_visible": true,
     "_sources": [
       "vanshb03-2026",
@@ -380449,7 +380455,7 @@
   {
     "company_name": "Copart",
     "title": "Software Engineering Intern",
-    "url": "https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR113335",
+    "url": "https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR113572",
     "locations": [
       "Dallas, TX"
     ],
