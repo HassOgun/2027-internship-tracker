@@ -1,9 +1,14 @@
-# Other (4031)
+# Other (4035)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [DC Water](https://go.vansh.nyc/2d4) | Project Management Information Systems Analyst Intern | Washington, DC | Summer | 2026-12-30 | 0 | vanshb03-2026, vanshb03-2027 |
+| [DC Water](https://go.vansh.nyc/2cZ) | Engineering and Technical Services Planning Intern | Washington, DC | Summer | 2026-12-30 | 0 | vanshb03-2026, vanshb03-2027 |
+| [DC Water](https://go.vansh.nyc/2d0) | LFDC Inventory Data Intern | Washington, DC | Summer | 2026-12-30 | 0 | vanshb03-2026, vanshb03-2027 |
+| [DC Water](https://go.vansh.nyc/2d1) | IT-Data and Analytics Intern | Washington, DC | Summer | 2026-12-30 | 0 | vanshb03-2026, vanshb03-2027 |
+| [DC Water](https://go.vansh.nyc/2d3) | Innovation Intern | Washington, DC | Summer | 2026-12-30 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Qualitest](https://go.vansh.nyc/2cO) | Enablement Intern, AI Center of Excellence | Remote, United States | Summer | 2026-12-29 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Glydways](https://go.vansh.nyc/2cQ) | Autonomy Software Engineering Intern | Remote, United States | Summer | 2026-12-29 | 1 | vanshb03-2026, vanshb03-2027 |
 | [PCL Construction](https://go.vansh.nyc/2cD) | Software Developer Intern | Edmonton, Canada | Summer | 2026-12-29 | 1 | vanshb03-2026, vanshb03-2027 |
@@ -3312,7 +3317,6 @@
 | [Walmart](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-ISD-Office---DGTC-AR-BENTONVILLE-Home-Office/Summer-2027-Intern---Data-Science-III_R-2630030) | Summer 2027 Intern:: Data Science III | (USA) ISD Office - DGTC AR BENTONVILLE Home Office |  | 2026-09-29 | 92 | dreamwork-2027 |
 | [RTX (Raytheon)](https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-IA-CEDAR-RAPIDS-166--855-35Th-St-NE--BLDG-166/Cyber-Research-Internship--Summer-2027----Onsite_01872177) | Cyber Research Internship (Summer 2027) - Onsite | US-IA-CEDAR RAPIDS-166 ~ 855 35Th St NE ~ BLDG 166 |  | 2026-09-29 | 92 | dreamwork-2027 |
 | [Myhrabc](https://myhrabc.wd5.myworkdayjobs.com/Global/job/Conshohocken-PA/Intern--Business-Analyst_R2613712) | Intern, Business Analyst | Conshohocken, PA |  | 2026-09-29 | 92 | dreamwork-2027 |
-| [Thrivent](https://go.vansh.nyc/DU) | Application Engineer Intern, Investments | Minneapolis, MN | Summer | 2026-09-29 | 92 | vanshb03-2026, vanshb03-2027 |
 | [Risepoint](https://go.vansh.nyc/DV) | Analytics Engineering Co-op | Remote, United States | Winter | 2026-09-29 | 92 | vanshb03-2026, vanshb03-2027 |
 | [Hermeus](https://go.vansh.nyc/fR) | Flight Software Engineering Intern, Simulation/Hardware-In-The-Loop | Los Angeles, CA | Summer | 2026-09-29 | 92 | vanshb03-2026, vanshb03-2027 |
 | [Oceaneering](https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/11594) | CyberSecurity SOC Intern | Houston, TX, United States |  | 2026-09-29 | 92 | dreamwork-2027 |

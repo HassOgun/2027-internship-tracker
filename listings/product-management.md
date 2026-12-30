@@ -1,4 +1,4 @@
-# Product Management (330)
+# Product Management (328)
 
 [← back to index](../README.md)
 
@@ -55,9 +55,7 @@
 | [Rubrik Job Board](https://www.rubrik.com/company/careers/departments/job.8306451?gh_jid=8306451) | Product Management Operations Intern (MBA), Summer 2027 | Palo Alto, CA | Summer 2027 | 2026-12-18 | 12 | applyguy-2027 |
 | [WEG](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4741273) | Product Management Intern | Duluth, GA | Summer 2027 | 2026-12-17 | 13 | simplify-2026 |
 | [3M](https://3m.wd1.myworkdayjobs.com/en-US/Search/job/US-Minnesota-Maplewood/Internship---2027-MBA-Product-Management-Intern---Transportation---Electronics-Business-Group--TEBG-_R01175747) | MBA Product Management Intern - Transportation & Electronics Business Group, TEBG | Maplewood, MN | Summer 2027 | 2026-12-17 | 13 | simplify-2026 |
-| [State Street](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Product-Team---Data-Intelligence---Summer-Internship-2027_R-802496) | Product Intern - Data Intelligence | Boston, MA | Summer 2027 | 2026-12-17 | 13 | simplify-2026 |
 | [Trimble](https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Software-Product-Manager--Summer-2027-_R58286) | Software Product Manager Intern | Westminster, CO | Summer 2027 | 2026-12-16 | 14 | simplify-2026 |
-| [Genentech](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Data-and-Digital-Catalysts_202612-132043) | Data and Digital Catalysts Intern | South SF | Summer 2027 | 2026-12-16 | 14 | simplify-2026 |
 | [Caterpillar](https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Peterborough-United-Kingdom/Product-Management---12-Month-Placement-Scheme_R0000388673) | Product Management Intern | Peterborough, UK | Summer 2027 | 2026-12-16 | 14 | simplify-2026 |
 | [Gevernova](https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Schenectady/Product-Management-Leadership-Program---Summer-Internship_R5061936-3) | Product Management Leadership Program - Summer Internship | Schenectady, NY | Summer | 2026-12-16 | 14 | applyguy-2027 |
 | [NVIDIA](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Industrial-Automation-and-Simulation-Intern--Omniverse-Product-Management---Summer-2027_JR2030977) | Industrial Automation and Simulation Intern, Omniverse Product Management - Summer 2027 | Santa Clara, CA | Summer 2027 | 2026-12-16 | 14 | applyguy-2027 |
