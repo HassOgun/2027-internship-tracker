@@ -1,4 +1,4 @@
-# Data Science, AI & Machine Learning (2215)
+# Data Science, AI & Machine Learning (2214)
 
 [← back to index](../README.md)
 
@@ -18,7 +18,7 @@
 | [DC Water](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2402) | Summer Intern - Pumping Data Analytics | Washington, DC | Summer 2027 | 2026-12-30 | 0 | simplify-2026 |
 | [DC Water](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2390) | Summer Intern - IT-Data and Analytics | Washington, DC | Summer 2027 | 2026-12-30 | 0 | simplify-2026 |
 | [ENGIE](https://jobs.engie.com/job/IOWA-CITY-Intern_Utility-Performance-Engineer-IA-52240/1382628755/?ats=successfactors) | Utility Performance Engineer Intern | Iowa City, IA | Winter 2027 | 2026-12-30 | 0 | simplify-2026 |
-| [Haemonetics](https://haemonetics.wd5.myworkdayjobs.com/HAE/job/Boston-MA/Service-Org-Analytics-Intern--Hybrid--Boston-_R11354) | Service Org Analytics Intern | Boston, MA | Summer 2027 | 2026-12-30 | 0 | simplify-2026 |
+| [Haemonetics](https://haemonetics.wd5.myworkdayjobs.com/HAE/job/Boston-MA/Service-Org-Analytics-Intern--Hybrid--Boston-_R11354) | Service Org Analytics Intern | Boston, MA | Summer 2027 | 2026-12-30 | 0 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Analytical Mechanics Associates](https://amainc.wd12.myworkdayjobs.com/ama_careers/job/Hampton-VA/MARVL--NXSS-Fellow_R-100905) | Fellow | Hampton, VA | Winter 2027 | 2026-12-30 | 0 | simplify-2026 |
 | [SWD INC](https://swdinc.applytojob.com/apply/hbeJU2d74L/Data-AnalyticsBusiness-Intelligence-Intern-Spring-2027) | Data Analytics/Business Intelligence Intern | Addison, IL | Spring 2027 | 2026-12-29 | 1 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [CareSource](https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---Quality-and-Performance-Outcomes_R14177) | 2027 Summer Internship - Quality and Performance Outcomes | Remote in USA | Summer 2027 | 2026-12-29 | 1 | simplify-2026 |
@@ -1443,7 +1443,6 @@
 | [Atlassian](https://campus-americas.icims.com/jobs/26246/ai-researcher-%28phd%29%2c-2027-graduate-u.s./job) | AI Researcher Intern | Seattle, WA, SF | N/A | 2026-10-26 | 65 | simplify-2026 |
 | [Atlassian](https://campus-americas.icims.com/jobs/26269/ai-research-intern-%28phd%29%2c-2027-summer-u.s./job) | AI Research Intern | SF | Summer 2027 | 2026-10-26 | 65 | simplify-2026 |
 | [Highmark Health](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/Pittsburgh-PA-15222-PAP-Penn-Avenue-Place/Summer-2027-Enterprise-Data-Warehouse-Systems-enGen-Undergraduate-Intern_J289826) | Enterprise Data Warehouse Systems Engineering Intern | Pittsburgh, PA | Summer 2027 | 2026-10-26 | 65 | simplify-2026 |
-| [Danaher](https://danaher.wd1.myworkdayjobs.com/danaherjobs/job/USA---Indianapolis---Multiple-OpCo/Computer-Science-Data-AI-Co-op-Supply-Chain_R1320599) | Supply Chain AI Co-op | Indiana | N/A | 2026-10-26 | 65 | simplify-2026 |
 | [Federal Home Loan Bank of Indianapolis](https://fhlbi.wd1.myworkdayjobs.com/FHLBI_Careers/job/Indianapolis/Business-Intelligence-Intern_R637) | Business Intelligence Intern | Indianapolis, IN | Summer 2027 | 2026-10-26 | 65 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [AtkinsRéalis](https://slihrms.wd3.myworkdayjobs.com/careers/job/CAQCMontral455-boul-Ren-Lvesque-Ouest/Stagiaire-en-intelligence-d-affaires--Digital_R-166691) | Business Intelligence Intern - Digital | Montreal, QC, Canada | Summer 2027 | 2026-10-26 | 65 | simplify-2026 |
 | [Arizona State University](https://asuep.wd5.myworkdayjobs.com/ASUEP/job/Scottsdale-AZ/Student-Assistant---Data-Science_R1568) | Student Assistant Intern - Data Science | Scottsdale, AZ | N/A | 2026-10-26 | 65 | simplify-2026 |
@@ -2214,8 +2213,8 @@
 | [University of Arkansas](https://uasys.wd5.myworkdayjobs.com/uasys/job/Little-Rock/COSMOS---Graduate-Research-Assistant--ML-AI-_R0053896) | Graduate Research Assistant Intern - ML/AI | Little Rock, AR | N/A | 2026-05-16 | 228 | simplify-2026 |
 | [Medpace, Inc.](https://careers.medpace.com/jobs/12729?lang=en-us&icims=1) | AI Engineer Intern | Cincinnati, OH | Fall 2026 | 2026-05-14 | 230 | simplify-2026 |
 | [Neuralink](https://boards.greenhouse.io/neuralink/jobs/6594261003) | Machine Learning Engineer Intern | Fremont, CA | Summer 2026 | 2026-05-12 | 232 | simplify-2026 |
+| [Pennsylvania State University](https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/CSE-Part-Time-Researcher-Narayanan--V_REQ_0000078336-1) | CSE Researcher-Narayanan Intern - V | State College, PA | N/A | 2026-05-11 | 233 | simplify-2026 |
 | [Eluvio](https://apply.workable.com/eluvio/j/F70F3473E7/apply) | AI Machine Learning Intern - Gen AI - Multimodal | Berkeley, CA | Summer 2026 | 2026-05-09 | 235 | simplify-2026 |
 | [Huawei](https://huaweicanada.recruitee.com/o/intern-researcher-physical-ai) | Physical AI Researcher Intern | Markham, ON, Canada | N/A | 2026-05-08 | 236 | simplify-2026 |
 | [Huawei](https://huaweicanada.recruitee.com/o/intern-researcher-llms-agentic-ai-and-rl) | LLM Researcher Intern - Agentic AI - RL | Markham, ON, Canada | N/A | 2026-05-08 | 236 | simplify-2026 |
 | [Cole Engineering Services](https://jobs-cesi.icims.com/jobs/10965/ai-intern/job) | AI Intern | Hanover, MD | Summer 2026 | 2026-05-07 | 237 | simplify-2026 |
-| [Pennsylvania State University](https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/CSE-Part-Time-Researcher-Narayanan--V_REQ_0000078135-1) | CSE Researcher-Narayanan Intern - V | State College, PA | N/A | 2026-05-04 | 240 | simplify-2026 |
