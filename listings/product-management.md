@@ -1,9 +1,11 @@
-# Product Management (329)
+# Product Management (330)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [Muon Space](https://job-boards.greenhouse.io/muonspace/jobs/5341005007) | Product Management Intern - Information Systems | San Jose, CA | Summer 2027 | 2026-12-30 | 0 | simplify-2026 |
+| [Muon Space](https://job-boards.greenhouse.io/muonspace/jobs/5341005007) | Product Management Intern-Information Systems (Summer 2027) | San Jose, CA | Summer 2027 | 2026-12-30 | 0 | applyguy-2027 |
 | [Just Born](https://justborn.csod.com/ux/ats/careersite/1/requisition/373/application?c=justborn) | Innovation Intern - Summer 2027 | Bethlehem, PA | Summer 2027 | 2026-12-29 | 1 | simplify-2026 |
 | [Progress Rail](https://xjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26144&siteid=5496&PageType=JobDetails&jobid=771475) | Product Management Intern - Student Support | La Grange, IL | N/A | 2026-12-29 | 1 | simplify-2026 |
 | [Salesforce](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Product-Management--Enterprise-Security_JR353085) | Product Management Intern - Enterprise Security | Seattle, WA, SF, Bellevue, WA | Summer 2027 | 2026-12-29 | 1 | simplify-2026 |
@@ -139,7 +141,6 @@
 | [Blueorigin](https://blueorigin.wd5.myworkdayjobs.com/blueorigin/job/Kent-WA/Summer-2027-Terawave-Product-Management-Internship---MBA_R74200) | Summer 2027 TeraWave Product Management Internship - MBA | Kent, WA | Summer 2027 | 2026-12-01 | 29 | applyguy-2027 |
 | [Insulet](https://insulet.wd5.myworkdayjobs.com/insuletcareers/job/US---Massachusetts/Intern--Product-Management--June---August-2027--Hybrid-_REQ-2026-18170) | Intern, Product Management: June - August 2027 (Hybrid) | Massachusetts, MA | 2027 | 2026-12-01 | 29 | applyguy-2027 |
 | [Philips](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/San-Diego-California-United-States/Intern---Upstream-Marketing-MBA-Intern---San-Diego--CA---Summer-2027_592933) | Upstream Marketing MBA Intern | San Diego, CA | Summer 2027 | 2026-11-30 | 30 | simplify-2026 |
-| [Stbancorp](https://stbancorp.wd5.myworkdayjobs.com/st_bank_careers/job/Main-Office/Intern-Systems-Product-Management_R-1809) | Intern-Systems Product Management | Main Office | Not specified | 2026-11-30 | 30 | applyguy-2027 |
 | [Intercept](https://intercept.bamboohr.com/careers/48/) | Product Co-op | Toronto, ON, Canada | Summer 2027 | 2026-11-27 | 33 | simplify-2026 |
 | [Total Quality Logistics](https://tql.avature.net/en_US/TQLexternalcareers/JobDetail/19765) | Product Management Intern | Cincinnati, OH | Summer 2027 | 2026-11-25 | 35 | simplify-2026 |
 | [Total Quality Logistics](https://tql.avature.net/en_US/TQLexternalcareers/JobDetail/19757) | AI Product Intern | Cincinnati, OH | Summer 2027 | 2026-11-25 | 35 | simplify-2026 |
