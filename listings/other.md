@@ -1,9 +1,10 @@
-# Other (4007)
+# Other (4006)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [Microsoft](https://go.vansh.nyc/2dO) | Research Intern, Azure Research - Systems | Redmond, WA | Summer | 2026-12-31 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Brown & Brown Insurance](https://go.vansh.nyc/2dE) | Technology Solutions Intern | Plano, TX | Summer | 2026-12-31 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Qualitest](https://go.vansh.nyc/2dy) | Software Development Intern | Remote, United States | Summer | 2026-12-30 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Univera Healthcare](https://go.vansh.nyc/2dq) | AI Engineering Intern | Rochester, NY, De Witt, NY, Utica, NY, Albany, NY, Binghamton, NY, Buffalo, NY | Spring | 2026-12-30 | 1 | vanshb03-2026, vanshb03-2027 |
@@ -1874,7 +1875,6 @@
 | [Ralliant](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10491) | Hardware Verification Engineer Co-op (Summer 2027) | Solon, OH, United States |  | 2026-11-16 | 45 | dreamwork-2027 |
 | [Toyota Research Institute](https://go.vansh.nyc/1Au) | Robotics Intern, World Models, Multimodal Sensing | Cambridge, MA | Summer | 2026-11-16 | 45 | vanshb03-2026, vanshb03-2027 |
 | [Nabors](https://fa-eyem-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1002017) | Intern - IT Cybersecurity | Houston, TX, United States |  | 2026-11-16 | 45 | dreamwork-2027 |
-| [ICONIQ Capital](https://go.vansh.nyc/1KP) | Engineering Intern | San Francisco, CA | Summer | 2026-11-16 | 45 | vanshb03-2026, vanshb03-2027 |
 | [Pacific Fusion](https://go.vansh.nyc/1Ao) | HPC/DevOps Engineering Intern | San Leandro, CA | Summer | 2026-11-16 | 45 | vanshb03-2026, vanshb03-2027 |
 | [PTC](https://go.vansh.nyc/1Bl) | Onshape Performance Engineering Intern | Boston, MA | Summer | 2026-11-16 | 45 | vanshb03-2026, vanshb03-2027 |
 | [M3 USA](https://go.vansh.nyc/1An) | Quality Engineering Intern, SDET | Lawrenceville, GA | Summer | 2026-11-16 | 45 | vanshb03-2026, vanshb03-2027 |
@@ -2107,7 +2107,6 @@
 | [Peripheral](https://go.vansh.nyc/1rj) | Robotics Engineering Intern, Capture Systems | Toronto, Canada | Summer | 2026-11-10 | 51 | vanshb03-2026, vanshb03-2027 |
 | [Peripheral](https://go.vansh.nyc/1rk) | Embedded Systems Engineering Intern, Capture Systems | Toronto, Canada | Spring | 2026-11-10 | 51 | vanshb03-2026, vanshb03-2027 |
 | [Peripheral](https://go.vansh.nyc/1rl) | ML Research Intern, Reconstruction | Toronto, Canada | Spring | 2026-11-10 | 51 | vanshb03-2026, vanshb03-2027 |
-| [Uplimit](https://go.vansh.nyc/1rm) | Software Engineer Intern | United States | Summer | 2026-11-10 | 51 | vanshb03-2026, vanshb03-2027 |
 | [Addepar](https://go.vansh.nyc/1rX) | AI Engineering Intern | New York, NY | Summer | 2026-11-10 | 51 | vanshb03-2026, vanshb03-2027 |
 | [Addepar](https://go.vansh.nyc/1rW) | Software Engineering Intern | New York, NY | Summer | 2026-11-10 | 51 | vanshb03-2026, vanshb03-2027 |
 | [Addepar1](https://job-boards.greenhouse.io/addepar1/jobs/8927543002) | AI Engineering Intern - Summer 2027 | New York, NY |  | 2026-11-10 | 51 | dreamwork-2027 |
