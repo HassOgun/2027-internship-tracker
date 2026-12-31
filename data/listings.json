@@ -1,5 +1,185 @@
 [
   {
+    "company_name": "CVS Health",
+    "title": "Data Science Intern, Innovation & Technology",
+    "url": "https://go.vansh.nyc/fm",
+    "locations": [
+      "New York, NY"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1792627200,
+    "date_updated": 1798755204,
+    "active": false,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "CVS Health",
+    "title": "Software Engineering: Data & Intelligence Intern, Innovation & Technology",
+    "url": "https://go.vansh.nyc/fn",
+    "locations": [
+      "New York, NY"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1792627200,
+    "date_updated": 1798755204,
+    "active": false,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Marvell",
+    "title": "Firmware Engineer Intern",
+    "url": "https://go.vansh.nyc/Ej",
+    "locations": [
+      "Ottawa, Canada"
+    ],
+    "terms": [
+      "Winter"
+    ],
+    "category": "Other",
+    "date_posted": 1790899200,
+    "date_updated": 1798755204,
+    "active": false,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "EP Wealth Advisors",
+    "title": "Data AI Engineering Intern",
+    "url": "https://go.vansh.nyc/1F4",
+    "locations": [
+      "Torrance, CA",
+      "Austin, TX"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1794427639,
+    "date_updated": 1798749814,
+    "active": false,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "EP Wealth Advisors",
+    "title": "Cybersecurity Intern",
+    "url": "https://go.vansh.nyc/1F5",
+    "locations": [
+      "Torrance, CA"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1794428003,
+    "date_updated": 1798749814,
+    "active": false,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Overwatch Imaging",
+    "title": "Computer Vision Intern, Computer Vision/AI",
+    "url": "https://go.vansh.nyc/2dW",
+    "locations": [
+      "Hood River, OR"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1798748150,
+    "date_updated": 1798749421,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Hypertherm Associates",
+    "title": "Product Marketing Co-op Intern - Laser Business",
+    "url": "https://hypertherm.wd503.myworkdayjobs.com/hypertherm-careers/job/Hanover-NH/Product-Marketing-Summer-Fall-Internship---Laser-Business--6-month-Co-Op-_R4221",
+    "locations": [
+      "Lebanon, NH",
+      "Hanover, NH"
+    ],
+    "terms": [
+      "Summer 2027",
+      "Fall 2027"
+    ],
+    "category": "Product",
+    "date_posted": 1798675200,
+    "date_updated": 1798748481,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Overwatch Imaging",
+    "title": "Computer Vision Intern - Computer Vision/AI",
+    "url": "https://overwatchimaging.bamboohr.com/careers/102/",
+    "locations": [
+      "Hood River, OR"
+    ],
+    "terms": [
+      "N/A"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1798748150,
+    "date_updated": 1798748291,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Loblaw Companies",
+    "title": "Master Data Analyst Co-op",
+    "url": "https://myview.wd3.myworkdayjobs.com/paradox_careers/job/2-Fraser-Ave-Toronto-ON/Master-Data-Analyst--Co-Op_R2000745437",
+    "locations": [
+      "Toronto, ON, Canada"
+    ],
+    "terms": [
+      "N/A"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1798675200,
+    "date_updated": 1798748118,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
     "company_name": "ICCU",
     "title": "Software Development Intern",
     "url": "https://go.vansh.nyc/2dU",
@@ -37,6 +217,82 @@
     "_sources": [
       "vanshb03-2026",
       "vanshb03-2027"
+    ]
+  },
+  {
+    "company_name": "Samsung Research America",
+    "title": "Information-Theoretic Foundations of On-Device Intelligence Intern",
+    "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8993715002",
+    "locations": [
+      "Plano, TX"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1798731291,
+    "date_updated": 1798747769,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Samsung Research America",
+    "title": "Summer Intern - AI Wireless Research",
+    "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/9001225002",
+    "locations": [
+      "Plano, TX"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1798734438,
+    "date_updated": 1798747767,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Microsoft",
+    "title": "Research Intern - Azure Research, Systems",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557168499",
+    "locations": [
+      "United States"
+    ],
+    "terms": [
+      "N/A"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1798747462,
+    "date_updated": 1798747585,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Greenheck Group",
+    "title": "Product Application Engineer Co-op",
+    "url": "https://greenheckgroup.myworkdayjobs.com/External/job/Schofield-WI/Product-Application-Engineer-Co-op-Opportunities_JR105141",
+    "locations": [
+      "Schofield, WI"
+    ],
+    "terms": [
+      "Spring 2027"
+    ],
+    "category": "Product",
+    "date_posted": 1796947200,
+    "date_updated": 1798747406,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
     ]
   },
   {
@@ -1243,6 +1499,25 @@
     ],
     "terms": [
       "Summer 2027"
+    ],
+    "category": "Software Engineering",
+    "date_posted": 1798675200,
+    "date_updated": 1798675200,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "applyguy-2027"
+    ]
+  },
+  {
+    "company_name": "Ttmtech",
+    "title": "Front End Engineering Apprentice - 1st Shift",
+    "url": "https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Santa-Ana-CA/Front-End-Engineering-Apprentice---1st-Shift_R20019",
+    "locations": [
+      "Santa Ana, CA"
+    ],
+    "terms": [
+      "Apprenticeship"
     ],
     "category": "Software Engineering",
     "date_posted": 1798675200,
@@ -77561,6 +77836,25 @@
     ]
   },
   {
+    "company_name": "Microsoft",
+    "title": "Software Engineer: Intern Opportunities for University Students, CoreAI, Redmond, WA",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557114913",
+    "locations": [
+      "United States, Washington, Redmond"
+    ],
+    "terms": [
+      "Not specified"
+    ],
+    "category": "Software Engineering",
+    "date_posted": 1796601600,
+    "date_updated": 1796601600,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "applyguy-2027"
+    ]
+  },
+  {
     "company_name": "Pinterest",
     "title": "Software Engineer Intern, AI Enablement (USA)",
     "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8443043",
@@ -97010,25 +97304,6 @@
     "is_visible": true,
     "_sources": [
       "dreamwork-2027"
-    ]
-  },
-  {
-    "company_name": "Blueorigin",
-    "title": "Summer 2027 TeraWave Product Management Internship - MBA",
-    "url": "https://blueorigin.wd5.myworkdayjobs.com/blueorigin/job/Kent-WA/Summer-2027-Terawave-Product-Management-Internship---MBA_R74200",
-    "locations": [
-      "Kent, WA"
-    ],
-    "terms": [
-      "Summer 2027"
-    ],
-    "category": "Product",
-    "date_posted": 1796083200,
-    "date_updated": 1796083200,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "applyguy-2027"
     ]
   },
   {
@@ -121849,47 +122124,6 @@
     "date_posted": 1794439309,
     "date_updated": 1795213090,
     "active": false,
-    "is_visible": true,
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
-    "company_name": "EP Wealth Advisors",
-    "title": "Data AI Engineering Intern",
-    "url": "https://go.vansh.nyc/1F4",
-    "locations": [
-      "Torrance, CA",
-      "Austin, TX"
-    ],
-    "terms": [
-      "Summer"
-    ],
-    "category": "Other",
-    "date_posted": 1794427639,
-    "date_updated": 1795212901,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
-    "company_name": "EP Wealth Advisors",
-    "title": "Cybersecurity Intern",
-    "url": "https://go.vansh.nyc/1F5",
-    "locations": [
-      "Torrance, CA"
-    ],
-    "terms": [
-      "Summer"
-    ],
-    "category": "Other",
-    "date_posted": 1794428003,
-    "date_updated": 1795212901,
-    "active": true,
     "is_visible": true,
     "_sources": [
       "vanshb03-2026",
@@ -207428,26 +207662,6 @@
     ]
   },
   {
-    "company_name": "Marvell",
-    "title": "Firmware Engineer Intern",
-    "url": "https://go.vansh.nyc/Ej",
-    "locations": [
-      "Ottawa, Canada"
-    ],
-    "terms": [
-      "Winter"
-    ],
-    "category": "Other",
-    "date_posted": 1790899200,
-    "date_updated": 1793015500,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
     "company_name": "Micron Technology",
     "title": "HBM Memory Design Engineer Intern",
     "url": "https://go.vansh.nyc/Ev",
@@ -218187,46 +218401,6 @@
     "url": "https://go.vansh.nyc/fa",
     "locations": [
       "Kanata, Canada"
-    ],
-    "terms": [
-      "Summer"
-    ],
-    "category": "Other",
-    "date_posted": 1792627200,
-    "date_updated": 1792717375,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
-    "company_name": "CVS Health",
-    "title": "Data Science Intern, Innovation & Technology",
-    "url": "https://go.vansh.nyc/fm",
-    "locations": [
-      "New York, NY"
-    ],
-    "terms": [
-      "Summer"
-    ],
-    "category": "Other",
-    "date_posted": 1792627200,
-    "date_updated": 1792717375,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
-    "company_name": "CVS Health",
-    "title": "Software Engineering: Data & Intelligence Intern, Innovation & Technology",
-    "url": "https://go.vansh.nyc/fn",
-    "locations": [
-      "New York, NY"
     ],
     "terms": [
       "Summer"
@@ -307700,7 +307874,7 @@
     "category": "Quant",
     "date_posted": 1788967271,
     "date_updated": 1788967471,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"

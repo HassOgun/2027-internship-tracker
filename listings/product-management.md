@@ -1,9 +1,10 @@
-# Product Management (329)
+# Product Management (330)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [Hypertherm Associates](https://hypertherm.wd503.myworkdayjobs.com/hypertherm-careers/job/Hanover-NH/Product-Marketing-Summer-Fall-Internship---Laser-Business--6-month-Co-Op-_R4221) | Product Marketing Co-op Intern - Laser Business | Lebanon, NH, Hanover, NH | Summer 2027, Fall 2027 | 2026-12-31 | 0 | simplify-2026 |
 | [TE Connectivity](https://careers.te.com/job/MIDDLETOWN-Product-Manager-Intern-PA-_/1461925800/?ats=successfactors) | Product Manager Intern | Middletown, PA | Summer 2027 | 2026-12-30 | 1 | simplify-2026 |
 | [Brooks Running](https://careers.brooksrunning.com/us/en/job/P-100094) | Footwear Product Line Management Intern | Seattle, WA | Summer 2027 | 2026-12-30 | 1 | simplify-2026 |
 | [Muon Space](https://job-boards.greenhouse.io/muonspace/jobs/5341005007) | Product Management Intern - Information Systems | San Jose, CA | Summer 2027 | 2026-12-30 | 1 | simplify-2026 |
@@ -90,6 +91,7 @@
 | [TikTok](https://lifeattiktok.com/search/7717548092419442949) | AI Product Manager Intern | San Jose, CA | Summer 2027 | 2026-12-11 | 20 | simplify-2026 |
 | [Allianz](https://internal-careers.allianz.com/job/Richmond-Digital-Platforms-Intern-VA-23233/1460033333/?ats=successfactors) | Digital Platforms Intern | Richmond, VA | Summer 2027 | 2026-12-11 | 20 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Vontier](https://jobs.dayforcehcm.com/en-US/vontier/CANDIDATEPORTAL/jobs/987) | Product Owner Intern | Raleigh, NC | Summer 2027 | 2026-12-11 | 20 | simplify-2026 |
+| [Greenheck Group](https://greenheckgroup.myworkdayjobs.com/External/job/Schofield-WI/Product-Application-Engineer-Co-op-Opportunities_JR105141) | Product Application Engineer Co-op | Schofield, WI | Spring 2027 | 2026-12-11 | 20 | simplify-2026 |
 | [Lloyds Bank](https://lbg.wd3.myworkdayjobs.com/Undergraduate_careers/job/Leeds-Wellington-Place/Product---Partnerships-Industrial-Placement---Leeds-_163483-1) | Product and Partnerships Industrial Placement Intern | Cardiff, UK, Leeds, UK, Chester, UK, Manchester, UK, Watford, UK | N/A | 2026-12-11 | 20 | simplify-2026 |
 | [Lloyds Bank](https://lbg.wd3.myworkdayjobs.com/Undergraduate_careers/job/Chester/Product---Partnerships-Industrial-Placement---Chester-_163488-1) | Product and Partnerships Intern | Chester, UK | N/A | 2026-12-11 | 20 | simplify-2026 |
 | [Lloyds Bank](https://lbg.wd3.myworkdayjobs.com/Undergraduate_careers/job/Manchester/Product---Partnerships-Industrial-Placement---Manchester-_163467-1) | Product & Partnerships Industrial Placement Intern | Manchester, UK | N/A | 2026-12-11 | 20 | simplify-2026 |
@@ -139,7 +141,6 @@
 | [Insulet](https://insulet.wd5.myworkdayjobs.com/insuletcareers/job/US---Massachusetts/Intern--Product-Management--June---August-2027--Hybrid-_REQ-2026-18170) | Product Management Intern | Massachusetts | Summer 2027 | 2026-12-01 | 30 | simplify-2026 |
 | [Veradigm](https://veradigm.wd12.myworkdayjobs.com/VR/job/Raleigh-NC/Product-Management-Intern---Payerpath_JR11252) | Product Management Intern | Raleigh, NC | Spring 2027 | 2026-12-01 | 30 | simplify-2026 |
 | [Lennox International](https://uscareers-lennox.icims.com/jobs/59838/product-management-intern/job) | Product Management Intern | Richardson, TX | N/A | 2026-12-01 | 30 | simplify-2026, applyguy-2027 |
-| [Blueorigin](https://blueorigin.wd5.myworkdayjobs.com/blueorigin/job/Kent-WA/Summer-2027-Terawave-Product-Management-Internship---MBA_R74200) | Summer 2027 TeraWave Product Management Internship - MBA | Kent, WA | Summer 2027 | 2026-12-01 | 30 | applyguy-2027 |
 | [Philips](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/San-Diego-California-United-States/Intern---Upstream-Marketing-MBA-Intern---San-Diego--CA---Summer-2027_592933) | Upstream Marketing MBA Intern | San Diego, CA | Summer 2027 | 2026-11-30 | 31 | simplify-2026 |
 | [Intercept](https://intercept.bamboohr.com/careers/48/) | Product Co-op | Toronto, ON, Canada | Summer 2027 | 2026-11-27 | 34 | simplify-2026 |
 | [Total Quality Logistics](https://tql.avature.net/en_US/TQLexternalcareers/JobDetail/19765) | Product Management Intern | Cincinnati, OH | Summer 2027 | 2026-11-25 | 36 | simplify-2026 |

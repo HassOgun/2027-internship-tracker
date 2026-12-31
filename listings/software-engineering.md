@@ -1,4 +1,4 @@
-# Software Engineering (1601)
+# Software Engineering (1603)
 
 [← back to index](../README.md)
 
@@ -7,6 +7,7 @@
 | [UBS](https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=355773) | AI & Automation Intern | Birmingham, MI | N/A | 2026-12-31 | 0 | simplify-2026 |
 | [gianteagle](https://gianteagle.wd503.myworkdayjobs.com/geexternalcareers/job/6504---Sawmill---Market-District/Front-End-Lead-Trainee_399478) | Front End Lead Trainee | Front End Lead Trainee | Not specified | 2026-12-31 | 0 | applyguy-2027 |
 | [Nuro](https://nuro.ai/careersitem?gh_jid=8470421) | 2027 Summer Intern, Embedded Software Engineer | Mountain View, CA | Summer 2027 | 2026-12-31 | 0 | applyguy-2027 |
+| [Ttmtech](https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Santa-Ana-CA/Front-End-Engineering-Apprentice---1st-Shift_R20019) | Front End Engineering Apprentice - 1st Shift | Santa Ana, CA | Apprenticeship | 2026-12-31 | 0 | applyguy-2027 |
 | [Qualitest](https://careers.quality-ai.com/job/Santa-Clara-Internship-%C2%A0Software-Development-Intern-CA-95054/62740044/?ats=successfactors) | Software Development Intern | Remote in USA | N/A | 2026-12-30 | 1 | simplify-2026 |
 | [ROC](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=bffbc02a-0a2a-4349-8940-5403dfad1135&jobId=9202055532357_1&requisitionId=9202055532357_1) | SDK Engineering Intern | Denver, CO | N/A | 2026-12-30 | 1 | simplify-2026 |
 | [Sungrow](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=c2e0ba67-e6f9-439e-b8a3-0d734568eac2&jobId=9201306470227_21&requisitionId=9201306470227_21) | Service Innovation & Development Intern | Houston, TX | N/A | 2026-12-30 | 1 | simplify-2026 |
@@ -588,6 +589,7 @@
 | [Cranecompany](https://cranecompany.wd5.myworkdayjobs.com/careers/job/Saddle-Brook-New-Jersey/Software-Engineer-Intern_JR103045) | Software Engineer Intern | Saddle Brook, NJ | Not specified | 2026-12-07 | 24 | applyguy-2027 |
 | [Fireflyspace](https://fireflyspace.wd115.myworkdayjobs.com/Firefly/job/Cedar-Park-TX/Internship---Software-Engineering---Summer-2027_JR100491) | Internship - Software Engineering - Summer 2027 | Cedar Park, TX | Summer 2027 | 2026-12-07 | 24 | applyguy-2027 |
 | [Heartflow](https://job-boards.greenhouse.io/heartflowinc/jobs/6282222004) | Software Development Intern (Reporting and Visualization), Summer 2027 | San Francisco, CA | Summer 2027 | 2026-12-07 | 24 | applyguy-2027 |
+| [Microsoft](https://apply.careers.microsoft.com/careers/job/1970393557114913) | Software Engineer: Intern Opportunities for University Students, CoreAI, Redmond, WA | United States, Washington, Redmond | Not specified | 2026-12-07 | 24 | applyguy-2027 |
 | [Pinterest](https://www.pinterestcareers.com/jobs/?gh_jid=8443043) | Software Engineer Intern, AI Enablement (USA) | San Francisco, CA | Not specified | 2026-12-07 | 24 | applyguy-2027 |
 | [Proofpoint](https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Draper-UT/Software-Engineer-Intern_R15093) | Software Engineer Intern | Draper, UT | Not specified | 2026-12-07 | 24 | applyguy-2027 |
 | [RAVE Aerospace LLC](https://jobs.workable.com/view/638fGs7EeJi722DLM7kJVf/intern---software-engineering-in-brea-at-rave-aerospace-llc) | Intern - Software Engineering | Brea, CA | Not specified | 2026-12-07 | 24 | applyguy-2027 |
