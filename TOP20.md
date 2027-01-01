@@ -1,10 +1,10 @@
-# MIS Internship Top 20 — 2026-12-31
+# MIS Internship Top 20 — 2027-01-01
 
 Ranked by MIS role relevance, posting freshness, and location (Greater Houston, US remote, other Texas, then nationwide).
 
 > Verify application status, graduation-date eligibility, internship term, and remote-work restrictions on the employer site. Unknown posting dates receive no freshness bonus.
 
-**20 matches selected** from 763 relevant active records (before recommendation deduplication).
+**20 matches selected** from 761 relevant active records (before recommendation deduplication).
 
 | # | Company | Role | Category | Location | Location status | Posted | Apply |
 |---|---|---|---|---|---|---|---|
@@ -13,9 +13,9 @@ Ranked by MIS role relevance, posting freshness, and location (Greater Houston, 
 | 3 | Kinder Morgan | Information Technology Intern - Application Development | IT / Information Systems | Houston, TX | Houston area | 2026-09-01 | [Apply](https://careers.kindermorgan.com/jobs/6032?icims=1) |
 | 4 | Kinder Morgan | Information Technology Intern, Application Development | IT / Information Systems | Houston, TX | Houston area | 2026-09-01 | [Apply](https://go.vansh.nyc/LX) |
 | 5 | ENGIE | Performance Reporting Intern | Data / BI | Houston, TX | Houston area | 2026-12-26 | [Apply](https://jobs.engie.com/job/HOUSTON-Intern,-Performance-Reporting-TX-77056/1379774355?ats=successfactors) |
-| 6 | Vallourec North America | Data Analyst Intern | Data / BI | Houston, Texas, 77042, United States | Houston area | 2026-12-24 | [Apply](https://recruiting.ultipro.com/vms1001vms/jobboard/9388a390-4cce-4189-9528-ced5c42967a6/opportunitydetail?opportunityid=eeef7438-8630-4a18-a189-c8309848149b) |
-| 7 | Vallourec | Data Analyst Intern | Data / BI | Houston, TX | Houston area | 2026-12-23 | [Apply](https://recruiting.ultipro.com/VMS1001VMS/JobBoard/9388a390-4cce-4189-9528-ced5c42967a6/OpportunityDetail?opportunityId=eeef7438-8630-4a18-a189-c8309848149b) |
-| 8 | Vallourec | Supply Chain Planning & Business Intelligence Intern | Data / BI | Houston, TX | Houston area | 2026-12-22 | [Apply](https://recruiting.ultipro.com/VMS1001VMS/JobBoard/9388a390-4cce-4189-9528-ced5c42967a6/OpportunityDetail?opportunityId=a035e5a8-6884-4478-8d10-10c9497cfa42) |
+| 6 | Vallourec | Data Analyst Intern | Data / BI | Houston, TX | Houston area | 2026-12-23 | [Apply](https://recruiting.ultipro.com/VMS1001VMS/JobBoard/9388a390-4cce-4189-9528-ced5c42967a6/OpportunityDetail?opportunityId=eeef7438-8630-4a18-a189-c8309848149b) |
+| 7 | Vallourec | Supply Chain Planning & Business Intelligence Intern | Data / BI | Houston, TX | Houston area | 2026-12-22 | [Apply](https://recruiting.ultipro.com/VMS1001VMS/JobBoard/9388a390-4cce-4189-9528-ced5c42967a6/OpportunityDetail?opportunityId=a035e5a8-6884-4478-8d10-10c9497cfa42) |
+| 8 | Vallourec North America | Data Analyst Intern | Data / BI | Houston, Texas, 77042, United States | Houston area | 2026-12-24 | [Apply](https://recruiting.ultipro.com/vms1001vms/jobboard/9388a390-4cce-4189-9528-ced5c42967a6/opportunitydetail?opportunityid=eeef7438-8630-4a18-a189-c8309848149b) |
 | 9 | Constellation Energy | Powerfolio Data Analyst Intern | Data / BI | Houston, TX | Houston area | 2026-11-20 | [Apply](https://jobs.constellationenergy.com/jobs/143909?icims=1&lang=en-us) |
 | 10 | Vibrantz Technologies | Business Intelligence Intern | Data / BI | Houston, TX | Houston area | 2026-11-19 | [Apply](https://vibrantz.wd503.myworkdayjobs.com/vibrantzcareers/job/Houston-TX/Intern---Business-Intelligence_REQ269127) |
 | 11 | AspenTech | Product Owner Intern - Product Management | Product | Houston, TX, Bedford, MA | Houston area | 2026-09-16 | [Apply](https://aspentech.wd5.myworkdayjobs.com/aspentech/job/Bedford-Massachusetts/Product-Owner-Intern---Product-Management----Summer-2027_R9471) |
@@ -29,4 +29,4 @@ Ranked by MIS role relevance, posting freshness, and location (Greater Houston, 
 | 19 | Biogen | Real World Data Analytics Intern | Data / BI | Remote in USA | US remote | 2026-12-18 | [Apply](https://biibhr.wd3.myworkdayjobs.com/external/job/Remote-USA/Intern--Real-World-Data-Analytics_REQ24750) |
 | 20 | Centene Corporation | Undergraduate Data Analyst Intern | Data / BI | Remote, United States | US remote | 2026-12-01 | [Apply](https://go.vansh.nyc/1O9) |
 
-*Generated 2026-12-31 22:22 UTC.*
+*Generated 2027-01-01 01:46 UTC.*
