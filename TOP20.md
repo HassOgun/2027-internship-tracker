@@ -4,7 +4,7 @@ Ranked by MIS role relevance, posting freshness, and location (Greater Houston, 
 
 > Verify application status, graduation-date eligibility, internship term, and remote-work restrictions on the employer site. Unknown posting dates receive no freshness bonus.
 
-**20 matches selected** from 761 relevant active records (before recommendation deduplication).
+**20 matches selected** from 759 relevant active records (before recommendation deduplication).
 
 | # | Company | Role | Category | Location | Location status | Posted | Apply |
 |---|---|---|---|---|---|---|---|
@@ -23,10 +23,10 @@ Ranked by MIS role relevance, posting freshness, and location (Greater Houston, 
 | 13 | Boardwalk Pipelines | Innovation & Product Management Intern | Product | Houston, TX | Houston area | 2026-12-14 | [Apply](https://jobs.dayforcehcm.com/en-US/bwp/CANDIDATEPORTAL/jobs/8585) |
 | 14 | Hewlett Packard Enterprise | Product Management Intern | Product | Andover, MA, Bloomington, MN, San Jose, CA, Spring, TX, Durham, NC, Westford, MA, Chippewa Falls, WI, Fort Collins, CO, Sunnyvale, CA, Roseville, CA | Houston area | 2026-08-28 | [Apply](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Spring-Texas-United-States-of-America/Product-Management-Intern--Master-s-MBA-_1213634) |
 | 15 | HPE | Product Management Intern (Master's/MBA) | Product | Spring, Texas, United States of America; Westford, Massachusetts, United States of America; Ft. Collins, Colorado, United States of America; Chippewa Falls, Wisconsin, United States of America; Durham, North Carolina, United States of America (+5 more) | Houston area | 2026-08-28 | [Apply](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Spring-Texas-United-States-of-America/Product-Management-Intern--Master-s-MBA-_1213634) |
-| 16 | Publishers Circulation Fulfillment | IT Intern - Software Development | IT / Information Systems | Remote in USA | US remote | 2026-12-18 | [Apply](https://paycomonline.net/v4/ats/web.php/portal/e8325f5d37d043c6762058039b63b706/jobs/196470) |
-| 17 | Susquehanna International Group | Technical Business Analyst Co-op | Business Analysis | Remote (US) | US remote | 2026-10-15 | [Apply](https://go.vansh.nyc/a6) |
-| 18 | Modine | Engineering/Program Management Intern | IT Project Management | Remote in USA | US remote | 2026-12-26 | [Apply](https://careers.modine.com/job/Remote-EngineeringProgram-Management-Intern/1440080900?ats=successfactors) |
-| 19 | Biogen | Real World Data Analytics Intern | Data / BI | Remote in USA | US remote | 2026-12-18 | [Apply](https://biibhr.wd3.myworkdayjobs.com/external/job/Remote-USA/Intern--Real-World-Data-Analytics_REQ24750) |
-| 20 | Centene Corporation | Undergraduate Data Analyst Intern | Data / BI | Remote, United States | US remote | 2026-12-01 | [Apply](https://go.vansh.nyc/1O9) |
+| 16 | Susquehanna International Group | Technical Business Analyst Co-op | Business Analysis | Remote (US) | US remote | 2026-10-15 | [Apply](https://go.vansh.nyc/a6) |
+| 17 | Modine | Engineering/Program Management Intern | IT Project Management | Remote in USA | US remote | 2026-12-26 | [Apply](https://careers.modine.com/job/Remote-EngineeringProgram-Management-Intern/1440080900?ats=successfactors) |
+| 18 | Biogen | Real World Data Analytics Intern | Data / BI | Remote in USA | US remote | 2026-12-18 | [Apply](https://biibhr.wd3.myworkdayjobs.com/external/job/Remote-USA/Intern--Real-World-Data-Analytics_REQ24750) |
+| 19 | Centene Corporation | Undergraduate Data Analyst Intern | Data / BI | Remote, United States | US remote | 2026-12-01 | [Apply](https://go.vansh.nyc/1O9) |
+| 20 | Lifeway | Summer Internship - Business Intelligence | Data / BI | Remote in USA | US remote | 2026-11-23 | [Apply](https://hq-lifeway.icims.com/jobs/27218/job?mobile=true&needsRedirect=false) |
 
-*Generated 2027-01-01 01:46 UTC.*
+*Generated 2027-01-01 13:59 UTC.*
