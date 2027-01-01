@@ -1,10 +1,11 @@
-# Other (3950)
+# Other (3951)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
 | [Adidas](https://go.vansh.nyc/2e3) | AI & Automation Engineering Intern, Software Engineering | Portland, OR | Summer | 2027-01-01 | 0 | vanshb03-2026, vanshb03-2027 |
+| [NVIDIA](https://go.vansh.nyc/2e5) | Technical Program Management Intern | Santa Clara, CA | Summer | 2027-01-01 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Dollar Tree](https://go.vansh.nyc/2e4) | Merchandising Co-op, Advanced Analytics | Chesapeake, VA | Summer | 2027-01-01 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Overwatch Imaging](https://go.vansh.nyc/2dW) | Computer Vision Intern, Computer Vision/AI | Hood River, OR | Summer | 2026-12-31 | 1 | vanshb03-2026, vanshb03-2027 |
 | [ICCU](https://go.vansh.nyc/2dU) | Software Development Intern | Meridian, ID | Summer | 2026-12-31 | 1 | vanshb03-2026, vanshb03-2027 |

@@ -1,5 +1,25 @@
 [
   {
+    "company_name": "NVIDIA",
+    "title": "Technical Program Management Intern",
+    "url": "https://go.vansh.nyc/2e5",
+    "locations": [
+      "Santa Clara, CA"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1798761600,
+    "date_updated": 1798821315,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
     "company_name": "Dollar Tree",
     "title": "Merchandising Co-op, Advanced Analytics",
     "url": "https://go.vansh.nyc/2e4",
@@ -16419,7 +16439,7 @@
     "category": "Product",
     "date_posted": 1796256000,
     "date_updated": 1798284247,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -38039,7 +38059,7 @@
     "category": "AI/ML/Data",
     "date_posted": 1797552000,
     "date_updated": 1797624384,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -61071,7 +61091,7 @@
     "category": "Product",
     "date_posted": 1796947200,
     "date_updated": 1797032736,
-    "active": true,
+    "active": false,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -88857,25 +88877,6 @@
     ]
   },
   {
-    "company_name": "Panduit",
-    "title": "Product Management Intern",
-    "url": "https://panduit.wd1.myworkdayjobs.com/interncoop/job/USA-IL-Tinley-Park-WHQ/Product-Management-Intern_R-30438",
-    "locations": [
-      "Tinley Park WHQ, IL"
-    ],
-    "terms": [
-      "Not specified"
-    ],
-    "category": "Product",
-    "date_posted": 1796256000,
-    "date_updated": 1796256000,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "applyguy-2027"
-    ]
-  },
-  {
     "company_name": "rivian-vw-tech",
     "title": "Software Engineering Intern - Connected Systems (May/June - December 2027)",
     "url": "https://jobs.ashbyhq.com/rivianvw.tech/220a440e-5298-4450-a00d-a4fb6391c1d6",
@@ -92222,25 +92223,6 @@
     "is_visible": true,
     "_sources": [
       "dreamwork-2027"
-    ]
-  },
-  {
-    "company_name": "Minitab",
-    "title": "DevOps Software Engineering Intern",
-    "url": "https://job-boards.greenhouse.io/minitab/jobs/8222281003",
-    "locations": [
-      "State College, PA"
-    ],
-    "terms": [
-      "Not specified"
-    ],
-    "category": "Software Engineering",
-    "date_posted": 1796169600,
-    "date_updated": 1796169600,
-    "active": true,
-    "is_visible": true,
-    "_sources": [
-      "applyguy-2027"
     ]
   },
   {
@@ -277315,7 +277297,7 @@
     "category": "Software",
     "date_posted": 1790029561,
     "date_updated": 1790040061,
-    "active": false,
+    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
@@ -306332,6 +306314,25 @@
     "category": "Software",
     "date_posted": 1788912000,
     "date_updated": 1788994294,
+    "active": false,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "D2L",
+    "title": "Software Developer Co-op",
+    "url": "https://www.d2l.com/careers/jobs/?job_id=8174229&gh_jid=8174229",
+    "locations": [
+      "Kitchener, ON, Canada"
+    ],
+    "terms": [
+      "Winter 2027"
+    ],
+    "category": "Software",
+    "date_posted": 1788993024,
+    "date_updated": 1788994290,
     "active": false,
     "is_visible": true,
     "_sources": [
@@ -406976,6 +406977,25 @@
     ]
   },
   {
+    "company_name": "Kinaxis",
+    "title": "Software Developer Co-op/Intern - Core Algorithms",
+    "url": "https://careers-kinaxis.icims.com/jobs/34962/job?mobile=true&needsRedirect=false",
+    "locations": [
+      "Ottawa, ON, Canada"
+    ],
+    "terms": [
+      "Fall 2026"
+    ],
+    "category": "Software",
+    "date_posted": 1781820304,
+    "date_updated": 1781820730,
+    "active": false,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
     "company_name": "TDS",
     "title": "GIS Intern",
     "url": "https://external-telecom-teldta.icims.com/jobs/29516/job?mobile=true&needsRedirect=false",
@@ -440436,311 +440456,6 @@
     "category": "AI/ML/Data",
     "date_posted": 1778104995,
     "date_updated": 1778105161,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "D2L",
-    "title": "Software Developer Co-op",
-    "url": "https://www.d2l.com/careers/jobs/?job_id=7890294&gh_jid=7890294",
-    "locations": [
-      "Kitchener, ON, Canada"
-    ],
-    "terms": [
-      "Fall 2026"
-    ],
-    "category": "Software",
-    "date_posted": 1778077212,
-    "date_updated": 1778079253,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Apple",
-    "title": "Camera Engineer Intern",
-    "url": "https://jobs.apple.com/en-us/details/200635194",
-    "locations": [
-      "San Diego, CA"
-    ],
-    "terms": [
-      "N/A"
-    ],
-    "category": "Hardware",
-    "date_posted": 1778076917,
-    "date_updated": 1778079053,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Apple",
-    "title": "Privacy-Preserving Machine Learning Privacy Engineering Rotation Intern",
-    "url": "https://jobs.apple.com/en-us/details/200658504",
-    "locations": [
-      "Cupertino, CA"
-    ],
-    "terms": [
-      "N/A"
-    ],
-    "category": "Software",
-    "date_posted": 1778076619,
-    "date_updated": 1778078920,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Apple",
-    "title": "Hardware Systems Engineering Intern",
-    "url": "https://jobs.apple.com/en-us/details/200647863",
-    "locations": [
-      "Austin, TX"
-    ],
-    "terms": [
-      "N/A"
-    ],
-    "category": "Hardware",
-    "date_posted": 1778076813,
-    "date_updated": 1778078882,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Sparksoft",
-    "title": "Data Analysis Intern",
-    "url": "https://job-boards.greenhouse.io/sparksoftcorporation/jobs/5128913007",
-    "locations": [
-      "Maryland"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "AI/ML/Data",
-    "date_posted": 1778077067,
-    "date_updated": 1778078726,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Apple",
-    "title": "Early Career CAD Tools Optimisation Engineer Intern - Design Verification",
-    "url": "https://jobs.apple.com/en-us/details/200650800",
-    "locations": [
-      "Cambridge, MA"
-    ],
-    "terms": [
-      "N/A"
-    ],
-    "category": "Hardware",
-    "date_posted": 1778076788,
-    "date_updated": 1778078607,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "RTX",
-    "title": "Engine Control System Simulation Developer Intern - Engine Control System Simulation Developer",
-    "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/CA-QC-LONGUEUIL-J01--1000-Blvd-Marie-Victorin--J01-BLDG/Stage---Automne-2026---Developpeur-de-simulation-de-systemes-de-controle-moteur---Internship---Fall-2026---Engine-Control-System-Simulation-Developer_01842886",
-    "locations": [
-      "Longueuil, QC, Canada"
-    ],
-    "terms": [
-      "Fall 2026",
-      "Summer 2026"
-    ],
-    "category": "Software",
-    "date_posted": 1778076592,
-    "date_updated": 1778078562,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Papa John's",
-    "title": "Culinary Innovation Intern",
-    "url": "https://papajohns.wd1.myworkdayjobs.com/papajohnscareers/job/HQ_Atlanta/Culinary-Innovation-Summer-Intern--8-weeks-only-_R26_0000001795",
-    "locations": [
-      "Atlanta, GA"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Product",
-    "date_posted": 1778076369,
-    "date_updated": 1778078470,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Apple",
-    "title": "Software Engineer Intern - Visual Intelligence",
-    "url": "https://jobs.apple.com/en-us/details/200604470",
-    "locations": [
-      "Seattle, WA"
-    ],
-    "terms": [
-      "N/A"
-    ],
-    "category": "Hardware",
-    "date_posted": 1778076529,
-    "date_updated": 1778078409,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Northrop Grumman",
-    "title": "Systems Engineer Industrial Placement Intern",
-    "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-Kingdom-New-Malden/Systems-Engineer-Industrial-Placement_R10214355",
-    "locations": [
-      "Hammersmith, London, UK"
-    ],
-    "terms": [
-      "N/A"
-    ],
-    "category": "Hardware",
-    "date_posted": 1778076377,
-    "date_updated": 1778078397,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Royal Bank of Canada",
-    "title": "LLM Intern - Law",
-    "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2026-Summer---LAW--LLM-Intern--2-Months-_R-0000163121",
-    "locations": [
-      "Toronto, ON, Canada"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "AI/ML/Data",
-    "date_posted": 1778076497,
-    "date_updated": 1778077269,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Kinaxis",
-    "title": "Software Developer Co-op/Intern - Core Algorithms",
-    "url": "https://careers-kinaxis.icims.com/jobs/34701/job?mobile=true&needsRedirect=false",
-    "locations": [
-      "Ottawa, ON, Canada"
-    ],
-    "terms": [
-      "Fall 2026"
-    ],
-    "category": "Software",
-    "date_posted": 1778076358,
-    "date_updated": 1778076763,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Becton Dickinson",
-    "title": "Product Engineering Intern",
-    "url": "https://bdx.wd1.myworkdayjobs.com/EXTERNAL_CAREER_SITE_USA/job/USA-GA---Covington-BMD/Intern---Product-Engineering_R-545078",
-    "locations": [
-      "Monroe, GA"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Software",
-    "date_posted": 1778076365,
-    "date_updated": 1778076711,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Canon",
-    "title": "Canon Insights Internship Technology/Computer Science Intern",
-    "url": "https://external-canoncareers.icims.com/jobs/34383/job?mobile=true&needsRedirect=false",
-    "locations": [
-      "Plainview, NY"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "AI/ML/Data",
-    "date_posted": 1778076246,
-    "date_updated": 1778076627,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Metropolitan Transportation Authority",
-    "title": "Data Analyst \u2013 Emerging Talent Intern - Automatic Camera Enforcement - Ace",
-    "url": "https://jobs.jobvite.com/metropolitantransportationauthority/job/o1u5zfwT?nl=1&nl=1&fr=false",
-    "locations": [
-      "NYC"
-    ],
-    "terms": [
-      "Fall 2026"
-    ],
-    "category": "AI/ML/Data",
-    "date_posted": 1778076502,
-    "date_updated": 1778076541,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "AMERICAN SYSTEMS",
-    "title": "Modeling and Simulation Intern",
-    "url": "https://careers-americansystems.icims.com/jobs/4404/job?mobile=true&needsRedirect=false",
-    "locations": [
-      "Arlington, VA"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "AI/ML/Data",
-    "date_posted": 1778076356,
-    "date_updated": 1778076361,
     "active": false,
     "is_visible": true,
     "_sources": [

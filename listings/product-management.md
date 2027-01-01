@@ -1,4 +1,4 @@
-# Product Management (328)
+# Product Management (325)
 
 [← back to index](../README.md)
 
@@ -97,7 +97,6 @@
 | [Lloyds Bank](https://lbg.wd3.myworkdayjobs.com/Undergraduate_careers/job/Chester/Product---Partnerships-Industrial-Placement---Chester-_163488-1) | Product and Partnerships Intern | Chester, UK | N/A | 2026-12-11 | 21 | simplify-2026 |
 | [Lloyds Bank](https://lbg.wd3.myworkdayjobs.com/Undergraduate_careers/job/Manchester/Product---Partnerships-Industrial-Placement---Manchester-_163467-1) | Product & Partnerships Industrial Placement Intern | Manchester, UK | N/A | 2026-12-11 | 21 | simplify-2026 |
 | [Lloyds Bank](https://lbg.wd3.myworkdayjobs.com/Undergraduate_careers/job/Cardiff-John-Street/Product---Partnerships-Industrial-Placement---Cardiff-_163479-1) | Product & Partnerships Industrial Placement Intern | Cardiff, UK | N/A | 2026-12-11 | 21 | simplify-2026 |
-| [Western Governors University](https://wgu.wd5.myworkdayjobs.com/External/job/Salt-Lake-City-UT/Technical-Intern_JR-026378) | Software Product Intern | Salt Lake City, UT | N/A | 2026-12-11 | 21 | simplify-2026 |
 | [UMB](https://umb.wd1.myworkdayjobs.com/umbexternal/job/Kansas-City-MO/Data-Product-Management-Intern_R-9900-1) | Data Product Management Intern | Kansas City, MO | Summer 2027 | 2026-12-10 | 22 | simplify-2026, applyguy-2027 |
 | [Cigna Group](https://cigna.wd5.myworkdayjobs.com/cignacareers/job/United-States-Work-at-Home/Managed-Care-Resident---Evernorth---Remote-Hybrid--Product-Strategy---Development-_26015016) | Managed Care Pharmacy Resident - Product Strategy & Development | Bloomington, MN, Remote in USA, Morris Plains, NJ, St. Louis, MO | N/A | 2026-12-10 | 22 | simplify-2026 |
 | [Danaher](https://danaher.wd1.myworkdayjobs.com/danaherjobs/job/Logan-Utah-United-States/Product-Management-Intern_R1322584) | Product Management Intern | Logan, UT | Not specified | 2026-12-10 | 22 | applyguy-2027 |
@@ -132,9 +131,7 @@
 | [TE Connectivity](https://careers.te.com/job/Middletown-Product-Management-Intern-PA-_/1455657400/?ats=successfactors) | Product Management Intern | Middletown, PA | Summer 2027 | 2026-12-03 | 29 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Schneider Electric](https://se.jibeapply.com/jobs/142117?icims=1&lang=en-us) | Product & Marketing Intern | Boston, MA, Nashville, TN | Summer 2027 | 2026-12-03 | 29 | simplify-2026 |
 | [WoodmenLife](https://jobs.dayforcehcm.com/en-US/woodmenlife/CANDIDATEPORTAL/jobs/3009) | Product Owner Intern | Omaha, NE | Summer 2027 | 2026-12-03 | 29 | simplify-2026 |
-| [Panduit](https://panduit.wd1.myworkdayjobs.com/InternCoOp/job/USA-IL-Tinley-Park-WHQ/Product-Management-Intern_R-30438) | Product Management Intern | Tinley Park, IL | Summer 2027 | 2026-12-03 | 29 | simplify-2026 |
 | [Lennox International](https://uscareers-lennox.icims.com/jobs/59840/product-management-intern/job) | Product Management Intern | Columbia, SC | N/A | 2026-12-03 | 29 | simplify-2026, applyguy-2027 |
-| [Panduit](https://panduit.wd1.myworkdayjobs.com/interncoop/job/USA-IL-Tinley-Park-WHQ/Product-Management-Intern_R-30438) | Product Management Intern | Tinley Park WHQ, IL | Not specified | 2026-12-03 | 29 | applyguy-2027 |
 | [Staples](https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/78289) | Print & Marketing Services Intern | Framingham, MA | Summer 2027 | 2026-12-02 | 30 | simplify-2026 |
 | [Philips](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/San-Diego-California-United-States/Intern---MBA-Marketing---San-Diego--CA---Summer-2027_593270) | MBA Marketing Intern | San Diego, CA | Summer 2027 | 2026-12-02 | 30 | simplify-2026 |
 | [Podium](https://job-boards.greenhouse.io/podium81/jobs/8395930) | Product Intern | Lehi, UT | Spring 2027, Summer 2027 | 2026-12-01 | 31 | simplify-2026 |
