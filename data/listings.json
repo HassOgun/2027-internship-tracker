@@ -1,5 +1,25 @@
 [
   {
+    "company_name": "Applied Technical Services",
+    "title": "Cyber Security Intern",
+    "url": "https://go.vansh.nyc/2e9",
+    "locations": [
+      "Colorado Springs, CO"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "category": "Other",
+    "date_posted": 1798717148,
+    "date_updated": 1798835715,
+    "active": true,
+    "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
     "company_name": "Asbury Automotive Group",
     "title": "Software Development Intern",
     "url": "https://jobs.dayforcehcm.com/en-US/asburyauto/ASBURYCAREERSITE/jobs/88983",

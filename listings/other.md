@@ -1,4 +1,4 @@
-# Other (3980)
+# Other (3981)
 
 [← back to index](../README.md)
 
@@ -29,6 +29,7 @@
 | [PODS](https://recruiting.ultipro.com/pod1000podse/jobboard/9d07ea8d-f781-41bb-9e04-740ffea710c1/opportunitydetail?opportunityid=58a16c11-3291-4fe1-9751-949b5cd83b1b) | Intern - IT Data Analytics & Application Integration (SUMMER 2027) | Clearwater, Florida, 33762, United States |  | 2026-12-31 | 1 | dreamwork-2027 |
 | [Ats Family](https://paycomonline.net/v4/ats/web.php/portal/1821c6983d9ba3adedfe39848c720b8f/jobs/421449) | Summer Internship - Cyber Security (58871) | 4628 NORTHPARK DR COLORADO SPRINGS, Colorado, 80918 United States |  | 2026-12-31 | 1 | dreamwork-2027 |
 | [Atlanta Flooring Design Centers](https://paycomonline.net/v4/ats/web.php/portal/f5a1ef3271f09bbafebe7398b7d5a6ea/jobs/398503) | Design Intern | 3665 Swiftwater Park Drive Suwanee, Georgia, 30024 United States |  | 2026-12-31 | 1 | dreamwork-2027 |
+| [Applied Technical Services](https://go.vansh.nyc/2e9) | Cyber Security Intern | Colorado Springs, CO | Summer | 2026-12-31 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Applied Technical Services](https://paycomonline.net/v4/ats/web.php/portal/d1b7897110ff4b711e6764b6108ef2be/jobs/421449) | Summer Internship - Cyber Security (58871) | 4628 NORTHPARK DR COLORADO SPRINGS, Colorado, 80918 United States |  | 2026-12-31 | 1 | dreamwork-2027 |
 | [Dalio Family Office](https://boards.greenhouse.io/dforeferrals/jobs/6307411004) | Data Intern - Summer 2027 | Westport, CT |  | 2026-12-31 | 1 | dreamwork-2027 |
 | [Haemonetics](https://haemonetics.wd5.myworkdayjobs.com/hae/job/boston-ma/service-org-analytics-intern--hybrid--boston-_r11354) | Service Org Analytics Intern (Hybrid, Boston) | Boston, MA, US |  | 2026-12-31 | 1 | dreamwork-2027 |
