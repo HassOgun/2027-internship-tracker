@@ -422671,25 +422671,6 @@
     ]
   },
   {
-    "company_name": "Sandisk",
-    "title": "Agentic AI Intern \u2013 Consumer",
-    "url": "https://jobs.smartrecruiters.com/Sandisk/5e80aa84-8a0e-4e0d-a45e-d7603034332a",
-    "locations": [
-      "Milpitas, CA"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Data Science, AI & Machine Learning",
-    "date_posted": 1778159749,
-    "date_updated": 1779873153,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
     "company_name": "Meshy",
     "title": "Data Infra Engineer Intern",
     "url": "https://jobs.ashbyhq.com/meshy/2f33b2eb-b76d-4618-b299-497471f263b9",
@@ -423894,6 +423875,25 @@
     ],
     "category": "AI/ML/Data",
     "date_posted": 1779228432,
+    "date_updated": 1779831905,
+    "active": false,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Pennsylvania State University",
+    "title": "R&D Engineer Intern",
+    "url": "https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/R-D-Engineer-Intern_REQ_0000078696-2",
+    "locations": [
+      "State College, PA"
+    ],
+    "terms": [
+      "Summer 2026"
+    ],
+    "category": "AI/ML/Data",
+    "date_posted": 1779228605,
     "date_updated": 1779831905,
     "active": false,
     "is_visible": true,
@@ -428968,26 +428968,6 @@
     ]
   },
   {
-    "company_name": "Triumph",
-    "title": "Software Engineer Intern",
-    "url": "https://jobs.ashbyhq.com/triumph-arcade/89d82fc2-c2dd-439d-bbc2-e3dcb298fffc",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "terms": [
-      "Summer 2026",
-      "Fall 2026"
-    ],
-    "category": "Software Engineering",
-    "date_posted": 1778159448,
-    "date_updated": 1779287317,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
     "company_name": "TheGuarantors",
     "title": "Software Engineer Intern",
     "url": "https://ats.rippling.com/theguarantors-open-positions/jobs/d78ec000-5f8b-43d3-9590-4eb51970e49b",
@@ -431412,25 +431392,6 @@
     ]
   },
   {
-    "company_name": "Volaris Group",
-    "title": "AI Software Enablement Intern",
-    "url": "https://volarisgroup.wd3.myworkdayjobs.com/en-US/volaris/job/United-States---TX/AI-Software-Enablement-Intern_R66797",
-    "locations": [
-      "Dallas, TX"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Data Science, AI & Machine Learning",
-    "date_posted": 1778157957,
-    "date_updated": 1779101186,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
     "company_name": "Quest Global",
     "title": "Junior Software Engineer",
     "url": "https://careers.quest-global.com/global/en/job/P-118812",
@@ -431877,6 +431838,25 @@
     "category": "AI/ML/Data",
     "date_posted": 1778941097,
     "date_updated": 1778941261,
+    "active": false,
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "company_name": "Ensemble Health Partners",
+    "title": "Software Engineer Intern",
+    "url": "https://ensemblehp.wd5.myworkdayjobs.com/ensemblehealthpartnerscareers/job/Software-Engineer-Intern_R041331",
+    "locations": [
+      "Remote in USA"
+    ],
+    "terms": [
+      "Summer 2026"
+    ],
+    "category": "Software",
+    "date_posted": 1778941069,
+    "date_updated": 1778941081,
     "active": false,
     "is_visible": true,
     "_sources": [
@@ -435865,44 +435845,6 @@
     ]
   },
   {
-    "company_name": "General Dynamics Mission Systems",
-    "title": "Intern - (Systems, Software, Electrical Engineer)",
-    "url": "https://careers-gdms.icims.com/jobs/72459/intern---%28systems%2c-software%2c-electrical-engineer%29/job",
-    "locations": [
-      "Wahiawa, HI"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Software Engineering",
-    "date_posted": 1778159489,
-    "date_updated": 1778679388,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Patterson Companies",
-    "title": "Azure AI Developer & DevOps Engineer Intern",
-    "url": "https://pattersoncompanies.wd501.myworkdayjobs.com/en-US/pdco/job/Effingham-IL/Azure-AI-Developer---DevOps-Engineer-Intern_R110727",
-    "locations": [
-      "Effingham, IL"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Data Science, AI & Machine Learning",
-    "date_posted": 1778159655,
-    "date_updated": 1778679388,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
     "company_name": "Pindrop",
     "title": "Artificial Intelligence Engineer Intern - Artificial Intelligence",
     "url": "https://www.pindrop.com/careers/job-title/?gh_jid=7899137",
@@ -439650,141 +439592,6 @@
     "date_posted": 1778191370,
     "date_updated": 1778191381,
     "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Entrust",
-    "title": "Firmware Engineer Intern",
-    "url": "https://entrust.wd1.myworkdayjobs.com/entrustcareers/job/United-States---Shakopee-MN-GHQ/Firmware-Engineer-Intern_R004159",
-    "locations": [
-      "Shakopee, MN"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Hardware",
-    "date_posted": 1778162927,
-    "date_updated": 1778163661,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Legal & General",
-    "title": "Data Analyst Apprentice - Data Analyst",
-    "url": "https://jobs.smartrecruiters.com/LegalAndGeneral/744000125134013",
-    "locations": [
-      "Brighton, UK"
-    ],
-    "terms": [
-      "Fall 2026"
-    ],
-    "category": "AI/ML/Data",
-    "date_posted": 1778162725,
-    "date_updated": 1778163093,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Nasdaq",
-    "title": "Verafin \u2013 Software Development Student Intern",
-    "url": "https://nasdaq.wd1.myworkdayjobs.com/Global_External_Site/job/Canada---St-Johns---Newfoundland--Labrador/Verafin---Software-Development-Student--September-2026-_R0026054",
-    "locations": [
-      "Toronto, ON, Canada",
-      "St. John's, NL, Canada"
-    ],
-    "terms": [
-      "N/A"
-    ],
-    "category": "Software",
-    "date_posted": 1778162700,
-    "date_updated": 1778162953,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Pennsylvania State University",
-    "title": "R&D Engineer Intern",
-    "url": "https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/R-D-Engineer-Intern_REQ_0000078128-1",
-    "locations": [
-      "State College, PA"
-    ],
-    "terms": [
-      "Fall 2026",
-      "Spring 2027"
-    ],
-    "category": "Hardware",
-    "date_posted": 1778162922,
-    "date_updated": 1778162941,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Sharecare",
-    "title": "Data Analyst Intern",
-    "url": "https://sharecare.wd1.myworkdayjobs.com/Sharecare_Careers/job/BAM---Atlanta-GA/Data-Analyst-Intern---Remote_R-101873",
-    "locations": [
-      "Atlanta, GA"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "AI/ML/Data",
-    "date_posted": 1778162686,
-    "date_updated": 1778162761,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Ensemble Health Partners",
-    "title": "Software Engineer Intern",
-    "url": "https://ensemblehp.wd5.myworkdayjobs.com/ensemblehealthpartnerscareers/job/Remote---Nationwide/Engineering-Excellence-Intern_R040778",
-    "locations": [
-      "Remote in USA"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Software",
-    "date_posted": 1778162707,
-    "date_updated": 1778162761,
-    "active": false,
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "company_name": "Cole Engineering Services",
-    "title": "AI Intern",
-    "url": "https://jobs-cesi.icims.com/jobs/10965/ai-intern/job",
-    "locations": [
-      "Hanover, MD"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Data Science, AI & Machine Learning",
-    "date_posted": 1778158094,
-    "date_updated": 1778158094,
-    "active": true,
     "is_visible": true,
     "_sources": [
       "simplify-2026"
