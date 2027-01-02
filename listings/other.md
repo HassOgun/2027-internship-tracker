@@ -1,4 +1,4 @@
-# Other (3982)
+# Other (3980)
 
 [← back to index](../README.md)
 
@@ -6,6 +6,7 @@
 |---|---|---|---|---|---|---|
 | [Pollen](https://go.vansh.nyc/2e8) | Software Engineering Intern | New York, NY | Winter | 2027-01-01 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Adidas](https://go.vansh.nyc/2e3) | AI & Automation Engineering Intern, Software Engineering | Portland, OR | Summer | 2027-01-01 | 1 | vanshb03-2026, vanshb03-2027 |
+| [Textron](https://go.vansh.nyc/2ed) | Data Analyst Intern, Sales | Wichita, KS | Summer | 2027-01-01 | 1 | vanshb03-2026, vanshb03-2027 |
 | [City of Atlanta](https://ehxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/34663) | DWM Intern - 2027 College Student Summer Internship – Office of Safety Security and Emergency Management | Atlanta, GA, United States |  | 2027-01-01 | 1 | dreamwork-2027 |
 | [NVIDIA](https://go.vansh.nyc/2e5) | Technical Program Management Intern | Santa Clara, CA | Summer | 2027-01-01 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Dollar Tree](https://go.vansh.nyc/2e4) | Merchandising Co-op, Advanced Analytics | Chesapeake, VA | Summer | 2027-01-01 | 1 | vanshb03-2026, vanshb03-2027 |
@@ -229,7 +230,6 @@
 | [MIT Lincoln Laboratory](https://go.vansh.nyc/2af) | Research Program Intern, AI and Geospatial Analysis for Natural Hazards | Lexington, MA | Summer | 2026-12-26 | 7 | vanshb03-2026, vanshb03-2027 |
 | [MIT Lincoln Laboratory](https://go.vansh.nyc/2ad) | Research Program Intern, Air Traffic Control Systems | Lexington, MA | Summer | 2026-12-26 | 7 | vanshb03-2026, vanshb03-2027 |
 | [MIT Lincoln Laboratory](https://go.vansh.nyc/2ae) | Research Program Intern, Homeland Sensors and Analytics | Lexington, MA | Summer | 2026-12-26 | 7 | vanshb03-2026, vanshb03-2027 |
-| [MIT Lincoln Laboratory](https://go.vansh.nyc/2ac) | Research Program Intern, AI & Machine Learning Researcher | Lexington, MA | Summer | 2026-12-26 | 7 | vanshb03-2026, vanshb03-2027 |
 | [MIT Lincoln Laboratory](https://go.vansh.nyc/2aa) | Student Technical Assistant Intern, Computational Scientist/Engineer | Lexington, MA | Summer | 2026-12-26 | 7 | vanshb03-2026, vanshb03-2027 |
 | [MIT Lincoln Laboratory](https://go.vansh.nyc/2ab) | Research Program Intern, Embedded and AI Systems | Lexington, MA | Summer | 2026-12-26 | 7 | vanshb03-2026, vanshb03-2027 |
 | [ENGIE](https://go.vansh.nyc/2ba) | Application Development Intern, Grid Scale Renewables GIS | Houston, TX | Spring | 2026-12-26 | 7 | vanshb03-2026, vanshb03-2027 |
@@ -267,7 +267,6 @@
 | [Co-operators](https://go.vansh.nyc/29f) | Full-Stack Developer Co-op | Kitchener, Canada | Winter | 2026-12-25 | 8 | vanshb03-2026, vanshb03-2027 |
 | [CCU](https://recruiting2.ultipro.com/con1054conco/jobboard/a658f01c-f89f-4b34-9b92-d0362df70fb4/opportunitydetail?opportunityid=a1e6fd72-2a71-4c5d-8920-562d85dd54fa) | Digital Platforms Intern - Summer 2027 | Lake Forest, Illinois, 60045, United States |  | 2026-12-25 | 8 | dreamwork-2027 |
 | [MIT Lincoln Laboratory](https://go.vansh.nyc/2bd) | Research Program Intern, CI Cybersecurity, Energy Systems | Lexington, MA | Summer | 2026-12-25 | 8 | vanshb03-2026, vanshb03-2027 |
-| [MIT Lincoln Laboratory](https://go.vansh.nyc/2be) | Cyber Security Co-op | Lexington, MA | Winter | 2026-12-25 | 8 | vanshb03-2026, vanshb03-2027 |
 | [Meijer](https://meijer.wd5.myworkdayjobs.com/Meijer/job/Grand-Rapids-MI/Data-Science-Intern---Summer-2027_R000699579) | Data Science Intern - Summer 2027 | Grand Rapids, MI |  | 2026-12-25 | 8 | dreamwork-2027 |
 | [Summit Credit Union Career](https://recruiting.ultipro.com/sum1007sumcu/jobboard/e30746ba-96e7-4dbb-8472-b4993f78eb75/opportunitydetail?opportunityid=5be5edf2-807b-4b50-94ea-b60118282351) | Summer 2027 - Data Analyst Internship | Cottage Grove, Wisconsin, 53527, United States |  | 2026-12-25 | 8 | dreamwork-2027 |
 | [Phlux Technologies](https://go.vansh.nyc/29d) | Software Engineer Co-op | Pittsburgh, PA | Winter | 2026-12-25 | 8 | vanshb03-2026, vanshb03-2027 |
@@ -2806,7 +2805,6 @@
 | [Gafsgi](https://gafsgi.wd5.myworkdayjobs.com/GAF_Careers/job/Parsippany-NJ/R-D-Product-Development-Engineer-Co-Op_26449) | R&D Product Development Engineer Co-Op | Parsippany, NJ |  | 2026-10-23 | 71 | dreamwork-2027 |
 | [John Deere](https://go.vansh.nyc/1mU) | Software Engineer Intern, Product Engineering | Waterloo, IA, Cary, NC | Summer | 2026-10-23 | 71 | vanshb03-2026, vanshb03-2027 |
 | [Microsoft](https://go.vansh.nyc/hN) | Software Engineer Intern, Security & Identity | United States | Summer | 2026-10-23 | 71 | vanshb03-2026, vanshb03-2027 |
-| [Multiply Labs](https://go.vansh.nyc/hG) | Software Intern | San Francisco, CA | Summer | 2026-10-23 | 71 | vanshb03-2026, vanshb03-2027 |
 | [Scout AI](https://go.vansh.nyc/hV) | AI Engineer Intern, Fury Team | Sunnyvale, CA | Summer | 2026-10-23 | 71 | vanshb03-2026, vanshb03-2027 |
 | [Intercontinental Exchange](https://go.vansh.nyc/1n7) | Software Engineer Intern, Java | Jacksonville, FL | Summer | 2026-10-23 | 71 | vanshb03-2026, vanshb03-2027 |
 | [Hook Music](https://jobs.ashbyhq.com/hookmusic/47054fff-7117-4c31-9298-7698c79999af) | Data Intern | New York City |  | 2026-10-23 | 71 | dreamwork-2027 |

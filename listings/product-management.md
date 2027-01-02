@@ -1,4 +1,4 @@
-# Product Management (325)
+# Product Management (322)
 
 [← back to index](../README.md)
 
@@ -45,8 +45,6 @@
 | [Gaig](https://gaig.wd1.myworkdayjobs.com/gaig_external/job/Cincinnati-OH-USA/Product-Management-Intern--Summer-2027-_R10018) | Product Management Intern (Summer 2027) | Cincinnati, OH | Summer 2027 | 2026-12-22 | 11 | applyguy-2027 |
 | [Henry Ford Health](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017564436) | Product Operations Intern - Government Products | Remote in USA, Troy, MI | Summer 2027 | 2026-12-21 | 12 | simplify-2026 |
 | [SharkNinja](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4731398006) | Product Development Intern | Needham, MA | Summer 2027 | 2026-12-21 | 12 | simplify-2026 |
-| [Santander](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boston/XMLNAME-2027-Digital-Product-Management-Summer-Intern_Req1643005) | Digital Product Management Intern | Boston, MA | Summer 2027 | 2026-12-21 | 12 | simplify-2026 |
-| [Santander](https://santander.wd3.myworkdayjobs.com/santandercareers/job/Boston/XMLNAME-2027-Digital-Product-Management-Summer-Intern_Req1643005) | 2027 Digital Product Management Summer Intern | Boston, MA | Summer | 2026-12-21 | 12 | applyguy-2027 |
 | [Rubrik](https://www.rubrik.com/company/careers/departments/job.8394140?gh_jid=8394140) | Product Management Intern - Identity Resilience | Palo Alto, CA | Summer 2027 | 2026-12-18 | 15 | simplify-2026 |
 | [Eulerity](https://job-boards.greenhouse.io/eulerity/jobs/4737530006) | AI-First Product Manager Intern | NYC | Winter 2027 | 2026-12-18 | 15 | simplify-2026 |
 | [Rubrik](https://www.rubrik.com/company/careers/departments/job.8306434?gh_jid=8306434) | Product Management Intern - MBA | Palo Alto, CA | Summer 2027 | 2026-12-18 | 15 | simplify-2026 |
@@ -130,7 +128,6 @@
 | [Honeywell](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/160518) | Product Management Intern | Richardson, TX | N/A | 2026-12-03 | 30 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [TE Connectivity](https://careers.te.com/job/Middletown-Product-Management-Intern-PA-_/1455657400/?ats=successfactors) | Product Management Intern | Middletown, PA | Summer 2027 | 2026-12-03 | 30 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Schneider Electric](https://se.jibeapply.com/jobs/142117?icims=1&lang=en-us) | Product & Marketing Intern | Boston, MA, Nashville, TN | Summer 2027 | 2026-12-03 | 30 | simplify-2026 |
-| [WoodmenLife](https://jobs.dayforcehcm.com/en-US/woodmenlife/CANDIDATEPORTAL/jobs/3009) | Product Owner Intern | Omaha, NE | Summer 2027 | 2026-12-03 | 30 | simplify-2026 |
 | [Lennox International](https://uscareers-lennox.icims.com/jobs/59840/product-management-intern/job) | Product Management Intern | Columbia, SC | N/A | 2026-12-03 | 30 | simplify-2026, applyguy-2027 |
 | [Staples](https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/78289) | Print & Marketing Services Intern | Framingham, MA | Summer 2027 | 2026-12-02 | 31 | simplify-2026 |
 | [Philips](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/San-Diego-California-United-States/Intern---MBA-Marketing---San-Diego--CA---Summer-2027_593270) | MBA Marketing Intern | San Diego, CA | Summer 2027 | 2026-12-02 | 31 | simplify-2026 |
